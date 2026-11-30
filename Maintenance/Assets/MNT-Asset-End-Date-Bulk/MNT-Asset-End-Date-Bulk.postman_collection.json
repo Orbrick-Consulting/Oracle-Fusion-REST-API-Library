@@ -1,0 +1,72 @@
+{
+  "info": {
+    "_postman_id": "af334781-0bb4-42c4-81c6-1e9c196b6f0c",
+    "name": "Maintenance Asset End Date Bulk",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-12-07T18:34:49.000Z",
+    "updatedAt": "2025-12-07T18:35:07.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-af334781-0bb4-42c4-81c6-1e9c196b6f0c"
+  },
+  "item": [
+    {
+      "name": "Emicool Maintenance Asset End Date",
+      "id": "cce151fa-86aa-47a3-835d-03903c5563b0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ActiveEndDate\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetId}}",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetId}}"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "AssetNumber=EMC-DIP1-CH-0008_End_Date",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-12-07T18:35:07.000Z",
+      "updatedAt": "2025-12-07T18:35:16.000Z",
+      "uid": "29798274-cce151fa-86aa-47a3-835d-03903c5563b0"
+    }
+  ]
+}

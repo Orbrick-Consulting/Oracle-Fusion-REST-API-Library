@@ -1,0 +1,178 @@
+{
+  "info": {
+    "_postman_id": "68343091-7907-464a-84e1-204e6c443d45",
+    "name": "Carriers",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-11-29T07:33:37.000Z",
+    "updatedAt": "2024-01-01T11:35:02.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-68343091-7907-464a-84e1-204e6c443d45"
+  },
+  "item": [
+    {
+      "name": "Assign Carrier to Child Organization",
+      "id": "24fac45d-76a6-4018-b773-df87c7cde583",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"HSA117\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/carriers/000400000001590000000EACED00057708000110D931BE22CD00000007425920524F4144000000014E/child/shippingMethods/52/child/organizationAssociations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "carriers",
+            "000400000001590000000EACED00057708000110D931BE22CD00000007425920524F4144000000014E",
+            "child",
+            "shippingMethods",
+            "52",
+            "child",
+            "organizationAssociations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-11-29T07:33:40.000Z",
+      "updatedAt": "2023-11-29T07:33:40.000Z",
+      "uid": "29798274-24fac45d-76a6-4018-b773-df87c7cde583"
+    },
+    {
+      "name": "Assign Carriers to child orgs",
+      "id": "5b912599-eb62-4226-b1bc-8b0cc111bea2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"OrganizationCode\" : \"ISP616\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/carriers/000400000001590000000EACED00057708000110D961A5625800000004524F4144000000014E/child/shippingMethods/12001/child/organizationAssociations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "carriers",
+            "000400000001590000000EACED00057708000110D961A5625800000004524F4144000000014E",
+            "child",
+            "shippingMethods",
+            "12001",
+            "child",
+            "organizationAssociations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-01-01T05:44:06.000Z",
+      "updatedAt": "2024-01-01T05:44:06.000Z",
+      "uid": "29798274-5b912599-eb62-4226-b1bc-8b0cc111bea2"
+    },
+    {
+      "name": "Bulk Upload Item Default",
+      "id": "c1242553-026a-4421-9eb7-8a11743faac7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "welcome123$",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "eka.srivastava",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"SKGH_MDW\",\r\n    \"ItemNumber\": \"{{A}}\",\r\n    \"SubinventoryCode\": \"MAINSTORE\",\r\n    \"Locator\": \"{{B}}\",\r\n    \"DefaultType\": \"2\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemTransactionDefaults",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemTransactionDefaults"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-01-01T11:35:02.000Z",
+      "updatedAt": "2024-01-01T11:36:33.000Z",
+      "uid": "29798274-c1242553-026a-4421-9eb7-8a11743faac7"
+    }
+  ]
+}

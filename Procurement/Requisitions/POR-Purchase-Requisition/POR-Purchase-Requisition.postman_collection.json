@@ -1,0 +1,416 @@
+{
+  "info": {
+    "_postman_id": "3e7025a8-6291-4a50-8e49-6e05dd30d14b",
+    "name": "Purchase Requisition",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-03-06T18:01:21.000Z",
+    "updatedAt": "2025-10-31T07:06:43.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-3e7025a8-6291-4a50-8e49-6e05dd30d14b"
+  },
+  "item": [
+    {
+      "name": "Get PR",
+      "id": "39f369a4-1fb3-4d81-b365-e8b422d918fd",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/?q=Requisition=ISA-PR-1191",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Requisition=ISA-PR-1191"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-03-06T18:01:29.000Z",
+      "updatedAt": "2025-11-26T14:10:46.000Z",
+      "uid": "29798274-39f369a4-1fb3-4d81-b365-e8b422d918fd"
+    },
+    {
+      "name": "Get PR Lines",
+      "id": "3a8d3ac5-7432-494a-ba8c-17d9c92ebfbd",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"cancelReason\": \"RESTAPI\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/20008/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            "20008",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-03-06T18:02:16.000Z",
+      "updatedAt": "2024-03-06T18:03:14.000Z",
+      "uid": "29798274-3a8d3ac5-7432-494a-ba8c-17d9c92ebfbd"
+    },
+    {
+      "name": "Cancel PR Lines",
+      "id": "64ef3b7d-605f-46a8-b8ff-e2cf2cd9e809",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"cancelReason\": \"REST API\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/20008/child/lines/26051/action/cancel",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            "20008",
+            "child",
+            "lines",
+            "26051",
+            "action",
+            "cancel"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-03-06T18:06:55.000Z",
+      "updatedAt": "2024-03-06T18:06:55.000Z",
+      "uid": "29798274-64ef3b7d-605f-46a8-b8ff-e2cf2cd9e809"
+    },
+    {
+      "name": "Create PR",
+      "id": "9c90f795-22dd-4cd3-bf5a-208ae4e6c4e1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"RequisitioningBU\": \"Emicool North\",\r\n    \"PreparerEmail\": \"fusionsupport@emicool.com\",\r\n    //\"DocumentStatusCode\": \"INCOMPLETE\",\r\n    \"Description\": \"REST\",\r\n    // \"CreatedBy\": \"fusionsupport@emicool.com\"\r\n    \"ExternallyManagedFlag\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Requisition=EMN-PR-25-00080",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-03T08:54:13.000Z",
+      "updatedAt": "2025-07-03T08:54:13.000Z",
+      "uid": "29798274-9c90f795-22dd-4cd3-bf5a-208ae4e6c4e1"
+    },
+    {
+      "name": "Add PR Header Dffs",
+      "id": "b2f98c85-4e5c-43a6-a3df-6391d17bfca9",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"department\": \"Infra and Data control\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/300000024448339/child/DFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            "300000024448339",
+            "child",
+            "DFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-03T08:54:32.000Z",
+      "updatedAt": "2025-07-03T08:54:32.000Z",
+      "uid": "29798274-b2f98c85-4e5c-43a6-a3df-6391d17bfca9"
+    },
+    {
+      "name": "Create PR Lines Draft",
+      "id": "36551630-6102-48bd-8015-023b232e7e88",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"LineNumber\": 1,\r\n    \"LineTypeCode\": \"Goods\",\r\n    \"Item\": \"02-22-00134\",\r\n    \"Quantity\": 100,\r\n    \"UnitPrice\": 100,\r\n    \"CurrencyCode\": \"AED\",\r\n    \"UOMCode\": \"Ea\",\r\n    \"Price\": 100,\r\n    // \"LineStatus\": \"INCOMPLETE\",\r\n    \"RequesterEmail\": \"yunus@emicool.com\",\r\n    \"RequestedDeliveryDate\": \"2025-07-11\",\r\n    \"DestinationTypeCode\": \"INVENTORY\",\r\n    \"DestinationOrganizationCode\": \"EMN\",\r\n    \"DeliverToLocationCode\": \"DCP-08\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/300000024448339/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            "300000024448339",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-03T09:09:13.000Z",
+      "updatedAt": "2025-07-03T09:09:13.000Z",
+      "uid": "29798274-36551630-6102-48bd-8015-023b232e7e88"
+    },
+    {
+      "name": "Create one Distribution",
+      "id": "7bb9f366-eef4-47d5-aa05-0936aeb51585",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \r\n    \"DistributionNumber\":1,\r\n    \"Quantity\":2\r\n   // \"ChargeAccount\": \"01-510-7530-0000-000\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseRequisitions/300000084723674/child/lines/300000084723676/child/distributions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseRequisitions",
+            "300000084723674",
+            "child",
+            "lines",
+            "300000084723676",
+            "child",
+            "distributions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-31T07:06:43.000Z",
+      "updatedAt": "2025-10-31T07:06:43.000Z",
+      "uid": "29798274-7bb9f366-eef4-47d5-aa05-0936aeb51585"
+    }
+  ]
+}

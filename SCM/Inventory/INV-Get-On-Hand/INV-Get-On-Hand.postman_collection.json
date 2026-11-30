@@ -1,0 +1,168 @@
+{
+  "info": {
+    "_postman_id": "7f276c4f-387e-45db-a785-31ad0e6230d2",
+    "name": "Get On Hand",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2025-09-25T09:36:53.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-7f276c4f-387e-45db-a785-31ad0e6230d2"
+  },
+  "item": [
+    {
+      "name": "Get On Hand Prod",
+      "id": "02c52929-73dd-4710-a111-066336b93554",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?q=OrganizationCode=HSM248",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryOnhandBalances"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrganizationCode=HSM248"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-02c52929-73dd-4710-a111-066336b93554"
+    },
+    {
+      "name": "Get On Hand Lot wise",
+      "id": "f9a52ab3-1992-4c6a-9692-0974c970e5e5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/onhandQuantityDetails?q=ItemNumber=111710021;OrganizationId=300000775698821;SubinventoryCode=RM",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "onhandQuantityDetails"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=111710021;OrganizationId=300000775698821;SubinventoryCode=RM"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-03-04T06:55:14.000Z",
+      "updatedAt": "2024-03-04T06:55:14.000Z",
+      "uid": "29798274-f9a52ab3-1992-4c6a-9692-0974c970e5e5"
+    },
+    {
+      "name": "Get On Hand by Item Number",
+      "id": "0d227739-e2be-464f-9af8-a4556312a795",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/onhandQuantityDetails/?q=ItemNumber=02-22-0017",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "onhandQuantityDetails",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=02-22-0017"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-25T09:36:53.000Z",
+      "updatedAt": "2025-09-25T09:36:53.000Z",
+      "uid": "29798274-0d227739-e2be-464f-9af8-a4556312a795"
+    }
+  ]
+}

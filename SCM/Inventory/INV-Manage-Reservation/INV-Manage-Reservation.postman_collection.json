@@ -1,0 +1,156 @@
+{
+  "info": {
+    "_postman_id": "0089e0a2-dd03-45d1-9783-93c803a821c3",
+    "name": "Manage Reservation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-0089e0a2-dd03-45d1-9783-93c803a821c3"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReservations/?q=ItemNumber=CFLA0-050X040-1000X120",
+      "id": "a6b80e03-b802-4a0d-ac04-d118d42eed80",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReservations/?q=ItemNumber=CFLA0-050X040-1000X120",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryReservations",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=CFLA0-050X040-1000X120"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-a6b80e03-b802-4a0d-ac04-d118d42eed80"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReservations/1740075",
+      "id": "4e861b70-4b9c-468e-8782-3a3d5d041109",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReservations/1740075",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryReservations",
+            "1740075"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-4e861b70-4b9c-468e-8782-3a3d5d041109"
+    },
+    {
+      "name": "Create Reservation",
+      "id": "28b3b788-6651-48d0-a24e-de39229feb2e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\t\"OrganizationId\" :300000004819449,\r\n\t\"ItemNumber\" : \"PTX050-31122209584\",\r\n\t\"DemandSourceType\": \"Transfer order\",\r\n\t\"DemandSourceHeaderNumber\": \"3058110\",\r\n\t\"DemandSourceLineNumber\": \"1\",\r\n\t\"SupplySourceType\": \"Work order\",\r\n\t\"SupplySourceHeaderNumber\": \"7920\",\r\n\t\"PrimaryReservationQuantity\": 10,\r\n\t\"PrimaryUOMCode\": \"EA\",\r\n\t\"PrimaryUnitOfMeasure\": \"Each\",\r\n\t\"ReservationQuantity\": 10,\r\n\t\"ReservationUOMCode\": \"EA\",\r\n\t\"ReservationUnitOfMeasure\": \"Each\"\r\n\t}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReservations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryReservations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-28b3b788-6651-48d0-a24e-de39229feb2e"
+    }
+  ]
+}

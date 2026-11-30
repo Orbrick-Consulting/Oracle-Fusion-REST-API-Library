@@ -1,0 +1,71 @@
+{
+  "info": {
+    "_postman_id": "a43024d2-3051-48e6-a0f0-40926d7842ec",
+    "name": "Quality Inspection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-a43024d2-3051-48e6-a0f0-40926d7842ec"
+  },
+  "item": [
+    {
+      "name": "Create Inspection Plan",
+      "id": "3422cdb6-2295-407d-a7a0-52fbb407418f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "default",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Name\": \"CSV_RECEIVING\",\r\n    \"Type\": \"RECEIVING\",\r\n    \"OrganizationCode\": \"HSA101\",\r\n    \"CatalogName\": \"Inventory\",\r\n    \"CategoryId\": 300000004773072,\r\n    \"VersionNumber\": 1,\r\n    \"EffectiveStartDate\": \"2023-07-10T07:15:32+00:00\",\r\n    \"Status\": \"NEW\",\r\n    \"InspectionLevelName\": \"2%\",\r\n    \"OptionalFlag\": \"N\",\r\n    \"Owner\": \"107480@ziic.net\",\r\n    \"specifications\": [\r\n        {\r\n            \"UserSequence\": 10,\r\n            \"CharacteristicName\": \"Inspection\"\r\n        }\r\n    ],\r\n    \"criteria\": [\r\n        {\r\n            \"DocumentType\": \"PO\",\r\n            \"EnabledFlag\": \"Y\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inspectionPlans",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inspectionPlans"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-3422cdb6-2295-407d-a7a0-52fbb407418f"
+    }
+  ]
+}

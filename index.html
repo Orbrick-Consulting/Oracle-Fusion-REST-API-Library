@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oracle Fusion REST API Library | Orbrick</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=PT+Sans:wght@400;700&family=Solway:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Orbrick Brand Tokens */
+      --surface-page: #faf9f5;
+      --surface-card: #ffffff;
+      --surface-subtle: #f1eee6;
+      --surface-dark: #141413;
+      --ink-primary: #141413;
+      --ink-secondary: #4a4843;
+      --ink-on-dark: #faf9f5;
+      --border-subtle: #d8d3c8;
+      --border-strong: #b8b1a3;
+
+      --accent-orange: #f08519;
+      --accent-orange-hover: #d6710c;
+      --accent-orange-tint: #fef3e6;
+      --accent-purple: #5B2A86;
+      --accent-purple-tint: #f3ecfa;
+
+      --method-get-fg: #0b5345;
+      --method-get-bg: #e6f4f1;
+      --method-post-fg: #8c4300;
+      --method-post-bg: #fff0de;
+      --method-patch-fg: #5B2A86;
+      --method-patch-bg: #f3ecfa;
+      --method-delete-fg: #8f1d1d;
+      --method-delete-bg: #fde8e8;
+
+      --font-display: 'Solway', Georgia, serif;
+      --font-body: 'PT Sans', Tahoma, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 10px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--surface-page);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Brand Bar */
+    .masthead {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      border-bottom: 3px solid var(--accent-orange);
+      padding: 1.25rem 1.5rem;
+    }
+
+    .masthead-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-orange);
+      margin-bottom: 0.25rem;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.2;
+      color: var(--ink-on-dark);
+    }
+
+    .masthead-stats {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+      color: #d6d1c7;
+    }
+
+    .masthead-stats strong {
+      color: var(--ink-on-dark);
+      font-weight: 700;
+    }
+
+    /* Search & Filter Toolbar */
+    .toolbar {
+      background-color: var(--surface-card);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .toolbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 320px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.65rem 2.75rem 0.65rem 0.9rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--ink-primary);
+      background-color: var(--surface-page);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--accent-purple);
+      outline-offset: 1px;
+      border-color: var(--accent-purple);
+    }
+
+    .kbd-hint {
+      position: absolute;
+      right: 0.7rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-subtle);
+      background: var(--surface-card);
+      padding: 0.1rem 0.4rem;
+      border-radius: var(--radius-sm);
+      pointer-events: none;
+    }
+
+    .method-select {
+      padding: 0.65rem 0.85rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--ink-primary);
+      background-color: var(--surface-page);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+    }
+
+    .method-select:focus {
+      outline: 2px solid var(--accent-purple);
+      outline-offset: 1px;
+    }
+
+    .result-counter {
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      margin-left: auto;
+    }
+
+    .module-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pill-btn {
+      appearance: none;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--surface-page);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--accent-purple);
+      background-color: var(--accent-purple-tint);
+    }
+
+    .pill-btn[aria-pressed="true"] {
+      background-color: var(--surface-dark);
+      color: var(--ink-on-dark);
+      border-color: var(--surface-dark);
+    }
+
+    .pill-btn:focus-visible {
+      outline: 2px solid var(--accent-purple);
+      outline-offset: 2px;
+    }
+
+    /* Main Workspace Split */
+    .workspace {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem 2.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(360px, 46%);
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    /* Collection List */
+    .collection-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .collection-row {
+      width: 100%;
+      text-align: left;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      transition: border-color 0.12s ease, background-color 0.12s ease;
+    }
+
+    .collection-row:hover {
+      border-color: var(--border-strong);
+      background-color: var(--surface-subtle);
+    }
+
+    .collection-row[aria-selected="true"] {
+      border-color: var(--accent-orange);
+      box-shadow: inset 0 0 0 1px var(--accent-orange);
+      background-color: var(--accent-orange-tint);
+    }
+
+    .collection-row:focus-visible {
+      outline: 2px solid var(--accent-purple);
+      outline-offset: 2px;
+    }
+
+    .col-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-purple);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.15rem;
+    }
+
+    .col-title {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      word-break: break-word;
+    }
+
+    .col-folder {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      margin-top: 0.2rem;
+      word-break: break-all;
+    }
+
+    .req-badge {
+      flex-shrink: 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--surface-subtle);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    /* Endpoint Inspector Panel */
+    .inspector {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      position: sticky;
+      top: 7.25rem;
+      max-height: calc(100vh - 8.5rem);
+      overflow-y: auto;
+    }
+
+    .inspector-header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .inspector-path {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent-purple);
+      word-break: break-all;
+      margin-bottom: 0.35rem;
+    }
+
+    .inspector h2 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      color: var(--ink-primary);
+    }
+
+    .inspector-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: var(--accent-orange);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      border: 1px solid #c96a0a;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-orange-hover);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--surface-page);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 700;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-subtle);
+    }
+
+    /* Request Items inside Inspector */
+    .req-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .req-card {
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 0.75rem 0.85rem;
+      background-color: var(--surface-page);
+    }
+
+    .req-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .req-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+    }
+
+    .method-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 0.15rem 0.45rem;
+      border-radius: var(--radius-sm);
+      flex-shrink: 0;
+    }
+
+    .m-GET { color: var(--method-get-fg); background: var(--method-get-bg); }
+    .m-POST { color: var(--method-post-fg); background: var(--method-post-bg); }
+    .m-PATCH, .m-PUT { color: var(--method-patch-fg); background: var(--method-patch-bg); }
+    .m-DELETE { color: var(--method-delete-fg); background: var(--method-delete-bg); }
+
+    .req-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.25rem 0.55rem;
+      border: 1px solid var(--border-strong);
+      background-color: var(--surface-card);
+      color: var(--ink-primary);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--accent-purple);
+      color: var(--accent-purple);
+    }
+
+    .req-url {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.4rem 0.55rem;
+      word-break: break-all;
+      line-height: 1.4;
+    }
+
+    .empty-state {
+      padding: 2rem;
+      text-align: center;
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      color: var(--ink-secondary);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+
+    @media (max-width: 920px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+      .inspector {
+        position: static;
+        max-height: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body data-nsd-anchor="type-and-color-field">
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <div class="brand-eyebrow">Orbrick Oracle Cloud Practice</div>
+        <h1>Oracle Fusion REST API Library</h1>
+      </div>
+      <div class="masthead-stats" id="mastheadStats">
+        <span><strong id="statCols">0</strong> collections</span>
+        <span><strong id="statReqs">0</strong> endpoints</span>
+        <span><strong id="statMods">0</strong> modules</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="toolbar" aria-label="Filter collections">
+    <div class="toolbar-inner">
+      <div class="search-row">
+        <div class="search-wrap">
+          <label for="searchInput" class="sr-only">Search collections or endpoints</label>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="Search by API name, endpoint (e.g. purchaseOrders, itemsV2), or folder..."
+            autocomplete="off"
+          >
+          <span class="kbd-hint" aria-hidden="true">/</span>
+        </div>
+
+        <label for="methodSelect" class="sr-only">Filter by HTTP method</label>
+        <select id="methodSelect" class="method-select">
+          <option value="ALL">All HTTP methods</option>
+          <option value="GET">GET</option>
+          <option value="POST">POST</option>
+          <option value="PATCH">PATCH</option>
+          <option value="PUT">PUT</option>
+          <option value="DELETE">DELETE</option>
+        </select>
+
+        <div class="result-counter" id="resultCounter" aria-live="polite"></div>
+      </div>
+
+      <div class="module-pills" id="modulePills" role="group" aria-label="Filter by Oracle Fusion module"></div>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <section aria-label="Collection results">
+      <div id="collectionList" class="collection-list" role="listbox" aria-label="Postman collections"></div>
+    </section>
+
+    <aside id="inspector" class="inspector" aria-label="Endpoint details">
+      <div class="empty-state">Select a collection to inspect its endpoints and download the Postman JSON.</div>
+    </aside>
+  </main>
+
+  <script src="catalog-data.js"></script>
+  <script>
+    (function () {
+      const data = window.API_CATALOG || { totalCollections: 0, totalRequests: 0, collections: [] };
+      const collections = data.collections || [];
+
+      const modules = ["ALL", ...Array.from(new Set(collections.map(c => c.module))).sort()];
+
+      let activeModule = "ALL";
+      let activeMethod = "ALL";
+      let searchQuery = "";
+      let selectedId = collections.length ? collections[0].id : null;
+
+      const statCols = document.getElementById("statCols");
+      const statReqs = document.getElementById("statReqs");
+      const statMods = document.getElementById("statMods");
+      const searchInput = document.getElementById("searchInput");
+      const methodSelect = document.getElementById("methodSelect");
+      const modulePills = document.getElementById("modulePills");
+      const collectionList = document.getElementById("collectionList");
+      const inspector = document.getElementById("inspector");
+      const resultCounter = document.getElementById("resultCounter");
+
+      statCols.textContent = data.totalCollections;
+      statReqs.textContent = data.totalRequests;
+      statMods.textContent = modules.length - 1;
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function renderPills() {
+        modulePills.innerHTML = modules.map(mod => {
+          const count = mod === "ALL"
+            ? collections.length
+            : collections.filter(c => c.module === mod).length;
+          const label = mod === "ALL" ? `All (${count})` : `${mod} (${count})`;
+          const pressed = activeModule === mod ? "true" : "false";
+          return `<button type="button" class="pill-btn" data-mod="${escapeHtml(mod)}" aria-pressed="${pressed}">${escapeHtml(label)}</button>`;
+        }).join("");
+      }
+
+      function getFiltered() {
+        const q = searchQuery.trim().toLowerCase();
+        return collections.filter(col => {
+          if (activeModule !== "ALL" && col.module !== activeModule) return false;
+          if (activeMethod !== "ALL") {
+            const hasMethod = col.requests.some(r => r.method === activeMethod);
+            if (!hasMethod) return false;
+          }
+          if (!q) return true;
+          const haystack = [
+            col.module,
+            col.category,
+            col.folder,
+            col.title,
+            ...col.requests.map(r => `${r.name} ${r.url}`)
+          ].join(" ").toLowerCase();
+          return haystack.includes(q);
+        });
+      }
+
+      function renderInspector(col) {
+        if (!col) {
+          inspector.innerHTML = '<div class="empty-state">No collection selected.</div>';
+          return;
+        }
+
+        const readmePath = col.path.replace(/[^/]+$/, "README.md");
+        const visibleReqs = activeMethod === "ALL"
+          ? col.requests
+          : col.requests.filter(r => r.method === activeMethod);
+
+        const reqHtml = visibleReqs.length
+          ? visibleReqs.map((r, idx) => {
+              const safeMethod = escapeHtml(r.method);
+              const safeUrl = escapeHtml(r.url || "(No URL configured)");
+              return `
+                <div class="req-card">
+                  <div class="req-top">
+                    <div class="req-name-wrap">
+                      <span class="method-tag m-${safeMethod}">${safeMethod}</span>
+                      <span class="req-name">${escapeHtml(r.name)}</span>
+                    </div>
+                    <button type="button" class="copy-btn" data-url="${escapeHtml(r.url)}" aria-label="Copy endpoint URL for ${escapeHtml(r.name)}">Copy URL</button>
+                  </div>
+                  <div class="req-url">${safeUrl}</div>
+                </div>
+              `;
+            }).join("")
+          : '<div class="empty-state">This collection contains 0 requests.</div>';
+
+        inspector.innerHTML = `
+          <div class="inspector-header">
+            <div class="inspector-path">${escapeHtml(col.module)} / ${escapeHtml(col.category)} / ${escapeHtml(col.folder)}</div>
+            <h2>${escapeHtml(col.title)}</h2>
+            <div class="inspector-actions">
+              <a class="btn-primary" href="${escapeHtml(col.path)}" download="${escapeHtml(col.file)}">Download JSON</a>
+              <a class="btn-secondary" href="${escapeHtml(readmePath)}">Open README</a>
+            </div>
+          </div>
+          <div class="req-list">${reqHtml}</div>
+        `;
+      }
+
+      function render() {
+        const filtered = getFiltered();
+        const reqSum = filtered.reduce((sum, c) => sum + c.requestCount, 0);
+        resultCounter.textContent = `${filtered.length} collections · ${reqSum} endpoints`;
+
+        if (!filtered.length) {
+          collectionList.innerHTML = '<div class="empty-state">No collections match your filter. Clear search or switch module.</div>';
+          renderInspector(null);
+          return;
+        }
+
+        if (!filtered.some(c => c.id === selectedId)) {
+          selectedId = filtered[0].id;
+        }
+
+        collectionList.innerHTML = filtered.map(col => {
+          const isSelected = col.id === selectedId ? "true" : "false";
+          return `
+            <button type="button" class="collection-row" role="option" data-id="${escapeHtml(col.id)}" aria-selected="${isSelected}">
+              <div>
+                <div class="col-meta">${escapeHtml(col.module)} / ${escapeHtml(col.category)}</div>
+                <div class="col-title">${escapeHtml(col.title)}</div>
+                <div class="col-folder">${escapeHtml(col.folder)}</div>
+              </div>
+              <span class="req-badge">${col.requestCount} ${col.requestCount === 1 ? "API" : "APIs"}</span>
+            </button>
+          `;
+        }).join("");
+
+        const activeCol = filtered.find(c => c.id === selectedId);
+        renderInspector(activeCol);
+      }
+
+      modulePills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill-btn");
+        if (!btn) return;
+        activeModule = btn.dataset.mod;
+        renderPills();
+        render();
+      });
+
+      searchInput.addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        render();
+      });
+
+      methodSelect.addEventListener("change", (e) => {
+        activeMethod = e.target.value;
+        render();
+      });
+
+      collectionList.addEventListener("click", (e) => {
+        const row = e.target.closest(".collection-row");
+        if (!row) return;
+        selectedId = row.dataset.id;
+        render();
+      });
+
+      inspector.addEventListener("click", (e) => {
+        const copyBtn = e.target.closest(".copy-btn");
+        if (!copyBtn) return;
+        const url = copyBtn.dataset.url || "";
+        if (!url) return;
+        navigator.clipboard?.writeText(url).then(() => {
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = "Copied";
+          setTimeout(() => { copyBtn.textContent = orig; }, 1400);
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "/" && document.activeElement !== searchInput) {
+          e.preventDefault();
+          searchInput.focus();
+        }
+      });
+
+      renderPills();
+      render();
+    })();
+  </script>
+</body>
+</html>

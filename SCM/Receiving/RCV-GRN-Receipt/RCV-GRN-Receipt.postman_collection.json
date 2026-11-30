@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "271c955f-b114-4d5e-9f9c-d97a9a02b356",
+    "name": "GRN - Receipt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-09-23T09:02:48.000Z",
+    "updatedAt": "2025-09-23T09:02:56.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-271c955f-b114-4d5e-9f9c-d97a9a02b356"
+  },
+  "item": [
+    {
+      "name": "Create PO Inventory GRN - Receipt",
+      "id": "da2798d9-9c1a-4542-969a-cd788f93ba22",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ReceiptSourceCode\": \"VENDOR\",\r\n    \"OrganizationCode\": \"EMN\",\r\n    \"VendorName\": \"4M Building Materials Trading\",\r\n    \"VendorSiteCode\": \"DXB\",\r\n    \"BusinessUnit\": \"Emicool North\",\r\n    \"EmployeeName\": \"Fusion Support\",\r\n    \"lines\": [\r\n        {\r\n            \"ReceiptSourceCode\": \"VENDOR\",\r\n            \"SourceDocumentCode\": \"PO\",\r\n            \"TransactionType\": \"RECEIVE\",\r\n            \"AutoTransactCode\": \"RECEIVE\",\r\n            \"OrganizationCode\": \"EMN\",\r\n            \"DocumentNumber\": \"EMN-PO-25-00028\",\r\n            \"DocumentLineNumber\": 4,\r\n            \"ItemNumber\": \"04-07-0629\",\r\n            \"Quantity\": 1,\r\n            \"UnitOfMeasure\": \"Each\",\r\n            \"SoldtoLegalEntity\": \"Emicool North District Cooling L.L.C\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "receivingReceiptRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-23T09:02:56.000Z",
+      "updatedAt": "2025-09-23T09:02:56.000Z",
+      "uid": "29798274-da2798d9-9c1a-4542-969a-cd788f93ba22"
+    }
+  ]
+}

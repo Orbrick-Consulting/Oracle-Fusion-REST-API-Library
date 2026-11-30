@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "9430247b-ca19-478d-987c-64f1a63538a9",
+    "name": "Sub Inv Transfer for Blank Locator",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2023-09-18T09:34:31.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-9430247b-ca19-478d-987c-64f1a63538a9"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+      "id": "56604c0e-f688-44c2-b4cc-600bbd8133ed",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationId\": 300000004819645,\r\n    \"TransactionTypeName\": \"Subinventory Transfer\",\r\n    \"SourceCode\": \"Inventory\",\r\n    \"TransactionMode\": \"1\",\r\n    \"SourceHeaderId\": \"165514219265\",\r\n    \"TransactionDate\": \"2022-07-21T00:00:00Z\",\r\n    \"SourceLineId\": \"1\",\r\n    \"SubinventoryCode\": \"SPARES\",\r\n    \"TransferSubinventory\": \"SPARES\",\r\n    \"LocatorId\": 1000004000,\r\n    \"UseCurrentCostFlag\": \"Y\",\r\n    \"TransferLocatorName\": \"MIS\",\r\n    \"ItemNumber\": \"390410100\",\r\n    \"TransactionQuantity\": \"3\",\r\n    \"TransactionUOM\": \"EA\",\r\n    \"lots\": [\r\n        {\r\n            \"TransactionQuantity\": \"3\",\r\n            \"LotNumber\": \"HSS201-305622695\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-56604c0e-f688-44c2-b4cc-600bbd8133ed"
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "info": {
+    "_postman_id": "90755d93-c9a5-444f-a544-81a8f41c9ccb",
+    "name": "Item Structure",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-03-25T13:48:30.000Z",
+    "updatedAt": "2026-07-12T12:30:48.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-90755d93-c9a5-444f-a544-81a8f41c9ccb"
+  },
+  "item": [
+    {
+      "name": "Create Item Structure",
+      "id": "4e842a7e-bda9-4ab4-a845-6e1fb9fd06ec",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"PTX018-21062611561\",\r\n    // \"Organization\": \"HSA101\",\r\n    \"StructureName\": \"Deviation Structure 1\",\r\n    \"OrganizationId\": 300000004819449,\r\n    \"EffectivityControl\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-12T12:21:14.000Z",
+      "updatedAt": "2026-07-12T12:21:22.000Z",
+      "uid": "29798274-4e842a7e-bda9-4ab4-a845-6e1fb9fd06ec"
+    },
+    {
+      "name": "Create Item Structure DFF",
+      "id": "6c9b4ab7-768d-481d-b32d-a2cf28fd788c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"pullsheetReleaseDate\": \"2026-07-12\",\r\n    \"salesOrderNumber\": \"Quote -747114900\",\r\n    \"fulfilmentlineid\": 747114900001,\r\n    \"__FLEX_Context\": null,\r\n    \"__FLEX_Context_DisplayValue\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures/300004128330848/child/StructureDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures",
+            "300004128330848",
+            "child",
+            "StructureDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-12T12:12:42.000Z",
+      "updatedAt": "2026-07-12T12:13:10.000Z",
+      "uid": "29798274-6c9b4ab7-768d-481d-b32d-a2cf28fd788c"
+    },
+    {
+      "name": "Add items to Item Structure",
+      "id": "7648be91-6c84-4747-9b5b-6bcd843a83a1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"ComponentItemNumber\": \"173810001\",\r\n \"Quantity\": -10,\r\n  \"ItemSequenceNumber\": 60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures/300004128330848/child/Component",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures",
+            "300004128330848",
+            "child",
+            "Component"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-12T12:18:47.000Z",
+      "updatedAt": "2026-07-12T12:18:52.000Z",
+      "uid": "29798274-7648be91-6c84-4747-9b5b-6bcd843a83a1"
+    },
+    {
+      "name": "Add Item Structure to DG",
+      "id": "46a4bf0d-d825-4e16-9ba1-d503564c50ce",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"PTX018-21062611561\",\r\n    // \"Organization\": \"HSA101\",\r\n    \"StructureName\": \"Deviation Structure 1\",\r\n    \"OrganizationId\": 300000004819449,\r\n    \"EffectivityControl\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-25T13:53:28.000Z",
+      "updatedAt": "2026-07-12T12:21:25.000Z",
+      "uid": "29798274-46a4bf0d-d825-4e16-9ba1-d503564c50ce"
+    },
+    {
+      "name": "Add Item Structure to Delete Group",
+      "id": "40e9469c-82ed-4b8e-80f8-ac8bef400b39",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Component\": \"111610018\",\r\n    \"Organization\": \"ZIM000\",\r\n    \"Structure\": \"Primary\",\r\n    \"ParentItem\": \"PTX018-01032614551\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/300001090367166/child/components",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "300001090367166",
+            "child",
+            "components"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-12T10:09:48.000Z",
+      "updatedAt": "2026-07-12T12:13:16.000Z",
+      "uid": "29798274-40e9469c-82ed-4b8e-80f8-ac8bef400b39"
+    },
+    {
+      "name": "Update Item Structure Dff",
+      "id": "d0e11432-4b98-44dc-aa5b-36d05a838a4d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"epnAutomationUserName\": \"Orbrick1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures/300004117440560/child/StructureDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures",
+            "300004117440560",
+            "child",
+            "StructureDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-26T10:31:51.000Z",
+      "updatedAt": "2026-07-12T12:13:05.000Z",
+      "uid": "29798274-d0e11432-4b98-44dc-aa5b-36d05a838a4d"
+    },
+    {
+      "name": "Update Item Component Quantity",
+      "id": "11eefb17-fea9-411b-9af3-77c0e3c0d5a9",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"Quantity\": 5,\r\n\"Comments\": \"TEST\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures/300004021165714/child/Component/300004022045118",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures",
+            "300004021165714",
+            "child",
+            "Component",
+            "300004022045118"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-25T13:48:53.000Z",
+      "updatedAt": "2026-03-25T13:48:53.000Z",
+      "uid": "29798274-11eefb17-fea9-411b-9af3-77c0e3c0d5a9"
+    },
+    {
+      "name": "Get Primary Item Structure",
+      "id": "ebc41c6a-5f32-49e1-b915-a8c6e1a71fa2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures/300004066769447/child/Component?onlyData=true",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures",
+            "300004066769447",
+            "child",
+            "Component"
+          ],
+          "query": [
+            {
+              "key": "onlyData",
+              "value": "true",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-07T07:31:17.000Z",
+      "updatedAt": "2026-04-07T07:31:17.000Z",
+      "uid": "29798274-ebc41c6a-5f32-49e1-b915-a8c6e1a71fa2"
+    },
+    {
+      "name": "Create Item Structure with Structure DFF",
+      "id": "ecc4968a-9358-4f93-8ad7-b6718e22d7ef",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"PTX018-21062611561\",\r\n    \"StructureName\": \"Deviation Structure 2\",\r\n    \"OrganizationId\": 300000004819449,\r\n    \"EffectivityControl\": 1,\r\n    \"StructureDFF\": [\r\n        {\r\n            \"pullsheetReleaseDate\": \"2026-07-12\",\r\n            \"salesOrderNumber\": \"Quote -747114900\",\r\n            \"fulfilmentlineid\": 747114900001,\r\n            \"__FLEX_Context\": null,\r\n            \"__FLEX_Context_DisplayValue\": null\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-12T12:26:17.000Z",
+      "updatedAt": "2026-07-12T12:26:17.000Z",
+      "uid": "29798274-ecc4968a-9358-4f93-8ad7-b6718e22d7ef"
+    },
+    {
+      "name": "Create Item Structure with Structure DFF and Components",
+      "id": "efe368fe-6688-43cc-bda7-d010f23dbaaf",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"PTX018-21062611561\",\r\n    \"StructureName\": \"Deviation Structure 3\",\r\n    \"OrganizationId\": 300000004819449,\r\n    \"EffectivityControl\": 1,\r\n    \"StructureDFF\": [\r\n        {\r\n            \"pullsheetReleaseDate\": \"2026-07-14\",\r\n            \"salesOrderNumber\": \"Quote -747114900\",\r\n            \"fulfilmentlineid\": \"747114900002\",\r\n            \"__FLEX_Context\": null,\r\n            \"__FLEX_Context_DisplayValue\": null\r\n        }\r\n    ],\r\n    \"Component\": [\r\n        {\r\n            \"ComponentItemNumber\": \"173810001\",\r\n            \"Quantity\": 8\r\n        },\r\n         {\r\n            \"ComponentItemNumber\": \"392010013\",\r\n            \"Quantity\": -11\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemStructures",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemStructures"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-12T12:30:48.000Z",
+      "updatedAt": "2026-07-12T12:30:48.000Z",
+      "uid": "29798274-efe368fe-6688-43cc-bda7-d010f23dbaaf"
+    }
+  ]
+}

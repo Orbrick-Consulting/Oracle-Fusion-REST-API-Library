@@ -1,0 +1,389 @@
+{
+  "info": {
+    "_postman_id": "c6d08688-d89c-45cf-a246-dc61ea4a70e0",
+    "name": "Item Delete Group",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-03-26T06:48:59.000Z",
+    "updatedAt": "2026-08-30T11:05:10.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-c6d08688-d89c-45cf-a246-dc61ea4a70e0"
+  },
+  "item": [
+    {
+      "name": "Get Delete Group",
+      "id": "ae4128e3-895d-4f0c-8208-d98ebe40c70c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Component\": \"111610018\",\r\n    \"Organization\": \"ZIM000\",\r\n    \"Structure\": \"Primary\",\r\n    \"ParentItem\": \"PTX018-01032614551\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/300001090367166/child/components",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "300001090367166",
+            "child",
+            "components"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-12T10:06:23.000Z",
+      "updatedAt": "2026-05-12T10:06:38.000Z",
+      "uid": "29798274-ae4128e3-895d-4f0c-8208-d98ebe40c70c"
+    },
+    {
+      "name": "Add Component to Delete Group",
+      "id": "4b454f7a-13ba-4672-9066-263df1f8a4eb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Component\": \"111610018\",\r\n    \"Organization\": \"ZIM000\",\r\n    \"Structure\": \"Primary\",\r\n    \"ParentItem\": \"PTX018-01032614551\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/300001090367166/child/components",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "300001090367166",
+            "child",
+            "components"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-26T06:49:10.000Z",
+      "updatedAt": "2026-03-26T06:49:10.000Z",
+      "uid": "29798274-4b454f7a-13ba-4672-9066-263df1f8a4eb"
+    },
+    {
+      "name": "Submit for Delete",
+      "id": "c3f8b8f2-afc1-4e40-8452-e2fd3ef564c5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"deleteGroupName\": \"RP7769\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/action/submitForDelete",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "action",
+            "submitForDelete"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-26T06:52:17.000Z",
+      "updatedAt": "2026-05-12T10:45:23.000Z",
+      "uid": "29798274-c3f8b8f2-afc1-4e40-8452-e2fd3ef564c5"
+    },
+    {
+      "name": "Check Status of Components",
+      "id": "c0af4972-d90a-47c1-afc9-9afd979c1c1b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/300001090367166/child/components",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "300001090367166",
+            "child",
+            "components"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-26T07:03:21.000Z",
+      "updatedAt": "2026-05-12T10:39:12.000Z",
+      "uid": "29798274-c0af4972-d90a-47c1-afc9-9afd979c1c1b"
+    },
+    {
+      "name": "Create Delete Group",
+      "id": "b422cd94-594c-4829-a49f-099347df912c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"DeleteGroupName\": \"CPQ-D86531-1\",\r\n    \"Description\": \"Delete group created to delete the Primary structure from CPQ\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-08-30T10:13:12.000Z",
+      "updatedAt": "2026-08-30T11:02:41.000Z",
+      "uid": "29798274-b422cd94-594c-4829-a49f-099347df912c"
+    },
+    {
+      "name": "Add Item to Delete Group",
+      "id": "3764ff53-be10-48f6-b072-386783f5e659",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Organization\": \"ZIM000\",\r\n    \"Structure\": \"Primary\",\r\n    \"Item\": \"PTX035-27082611051\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/300004130913695/child/structures",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "300004130913695",
+            "child",
+            "structures"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-08-30T10:27:42.000Z",
+      "updatedAt": "2026-08-30T11:04:51.000Z",
+      "uid": "29798274-3764ff53-be10-48f6-b072-386783f5e659"
+    },
+    {
+      "name": "Submit Delete Group for Delete",
+      "id": "a61e49e8-ac56-47af-98fa-fe8b91b67e96",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"deleteGroupName\": \"CPQ-D86531-1\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/deleteGroups/action/submitForDelete",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "deleteGroups",
+            "action",
+            "submitForDelete"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-08-30T11:05:10.000Z",
+      "updatedAt": "2026-08-30T11:05:10.000Z",
+      "uid": "29798274-a61e49e8-ac56-47af-98fa-fe8b91b67e96"
+    }
+  ]
+}

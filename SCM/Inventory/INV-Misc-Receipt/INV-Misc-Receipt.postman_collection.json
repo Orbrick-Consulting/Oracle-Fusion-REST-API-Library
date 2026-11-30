@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "0ea1eee3-03cc-4d3b-bbeb-35da0805297f",
+    "name": "Misc Receipt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-0ea1eee3-03cc-4d3b-bbeb-35da0805297f"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryTransactions",
+      "id": "197ef674-8cfe-45da-9519-6144655a3647",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"transactionLines\": [\r\n        {\r\n            \"OrganizationId\": 300000004819449,\r\n            \"Item\": \"7900007568\",\r\n            \"Subinventory\": \"FG\",\r\n            \"TransactionType\": \"Miscellaneous Receipt\",\r\n            \"TransactionUnitOfMeasure\": \"Each\",\r\n            \"TransactionQuantity\": 10,\r\n            \"TransactionDate\": \"2021-11-16\",\r\n            \"serialItemSerials\": [\r\n                {\r\n                    \"FromSerialNumber\": \"HSA101-00006809\",\r\n                    \"ToSerialNumber\": \"HSA101-00006818\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-197ef674-8cfe-45da-9519-6144655a3647"
+    }
+  ]
+}

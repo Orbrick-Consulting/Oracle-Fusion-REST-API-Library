@@ -1,0 +1,182 @@
+{
+  "info": {
+    "_postman_id": "3e0a2f14-d8bb-4e56-a635-a422b1d00993",
+    "name": "Shipment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-04-08T06:23:08.000Z",
+    "updatedAt": "2025-04-08T14:00:11.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-3e0a2f14-d8bb-4e56-a635-a422b1d00993"
+  },
+  "item": [
+    {
+      "name": "Create Shipment",
+      "id": "8eb0a3a3-1f16-4b93-9825-8751bdf5910a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "r4WWy^2%",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_IMPL",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ActionCode\": \"ShipmentCreate\",\r\n    \"shipments\": [\r\n        {\r\n            \"Shipment\": \"08042025-03\",\r\n            \"ShipFromOrganizationCode\": \"001\",\r\n            \"ShipToPartySiteNumber\": \"1053\",\r\n            \"SoldToCustomerNumber\": \"80010\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/shipmentTransactionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "shipmentTransactionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-04-08T06:23:14.000Z",
+      "updatedAt": "2025-04-08T06:23:14.000Z",
+      "uid": "29798274-8eb0a3a3-1f16-4b93-9825-8751bdf5910a"
+    },
+    {
+      "name": "Autocreate Shipment",
+      "id": "a9270061-394c-40bd-8d79-24940fe7a508",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "r4WWy^2%",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_IMPL",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"details\": [\r\n        {\r\n            \"ShipmentLine\": 127389\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/shipmentLineChangeRequests/action/autoCreate",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "shipmentLineChangeRequests",
+            "action",
+            "autoCreate"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-04-08T13:56:05.000Z",
+      "updatedAt": "2025-04-08T13:56:05.000Z",
+      "uid": "29798274-a9270061-394c-40bd-8d79-24940fe7a508"
+    },
+    {
+      "name": "Add to Shipment",
+      "id": "17137f34-569c-4863-bea0-8b61995f081d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "r4WWy^2%",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_IMPL",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    // {\r\n    \"shipment\": \"91203\",\r\n    // },\r\n    // {\r\n    \"unassignFromExistingShipmentFlag\": true,\r\n    // },\r\n    // {\r\n    \"details\": [\r\n        {\r\n            \"EntityType\": \"Line\",\r\n            \"ShipmentLine\": 128390\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/shipmentLineChangeRequests/action/assign",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "shipmentLineChangeRequests",
+            "action",
+            "assign"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-04-08T14:00:11.000Z",
+      "updatedAt": "2025-04-08T14:00:11.000Z",
+      "uid": "29798274-17137f34-569c-4863-bea0-8b61995f081d"
+    }
+  ]
+}

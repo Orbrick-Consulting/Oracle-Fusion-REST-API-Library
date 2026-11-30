@@ -1,0 +1,301 @@
+{
+  "info": {
+    "_postman_id": "f7de844b-1ca3-49d9-b3e2-52c5c032c4d7",
+    "name": "Item Class Security",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-10-09T14:50:05.000Z",
+    "updatedAt": "2025-10-30T10:47:04.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-f7de844b-1ca3-49d9-b3e2-52c5c032c4d7"
+  },
+  "item": [
+    {
+      "name": "Upload Roles and Organization",
+      "id": "9d9a321d-e786-46d1-8b16-dbd78e994262",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Principal\": \"Group\",\r\n    \"ObjectName\": \"Item\",\r\n    \"Name\": \"Manufacturing Engineer\",\r\n    \"StartDate\": \"2025-10-09\",\r\n    \"OrganizationCode\": \"HSC151\",\r\n    \"ItemClass\": \"Root Item Class\",\r\n    \"Actions\": \"View Item Basic\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-09T14:50:27.000Z",
+      "updatedAt": "2025-10-09T14:50:27.000Z",
+      "uid": "29798274-9d9a321d-e786-46d1-8b16-dbd78e994262"
+    },
+    {
+      "name": "Upload Users and Organization",
+      "id": "0dbafc90-5e30-4aad-89ad-d81a3866a6ba",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Principal\": \"Person\",\r\n    \"ObjectName\": \"Item\",\r\n    \"Name\": \"Orbrick1\",\r\n    \"StartDate\": \"2025-10-09\",\r\n    \"OrganizationCode\": \"HSA112\",\r\n    \"ItemClass\": \"Root Item Class\",\r\n    \"Actions\": \"View Item Basic\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-09T14:50:43.000Z",
+      "updatedAt": "2025-10-09T14:50:43.000Z",
+      "uid": "29798274-0dbafc90-5e30-4aad-89ad-d81a3866a6ba"
+    },
+    {
+      "name": "Item Role Security Bulk Uplaod",
+      "id": "5edc2c34-ccd2-48c2-b79e-e72be8ae45a6",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Principal\": \"Group\",\r\n    \"ObjectName\": \"Item\",\r\n    \"Name\": \"{{Role}}\",\r\n    \"StartDate\": \"2025-10-10\",\r\n    \"OrganizationCode\": \"{{Org}}\",\r\n    \"ItemClass\": \"Root Item Class\",\r\n    \"Actions\": \"View Item Basic\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-10T08:49:41.000Z",
+      "updatedAt": "2025-10-10T08:49:41.000Z",
+      "uid": "29798274-5edc2c34-ccd2-48c2-b79e-e72be8ae45a6"
+    },
+    {
+      "name": "Get Item Class Security ",
+      "id": "e0632643-37d1-4c7b-95fb-f717daee9f9b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "REST-Framework-Version",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities/?q=ObjectName=Item;Principal=Group;Name=Cost Accountant;ItemClass=Root Item Class;",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities",
+            ""
+          ],
+          "query": [
+            {
+              "key": "fields",
+              "value": "GrantId",
+              "disabled": true
+            },
+            {
+              "key": "limit",
+              "value": "50",
+              "disabled": true
+            },
+            {
+              "key": "finder",
+              "value": "PrimaryKey;ObjectName=Group",
+              "disabled": true
+            },
+            {
+              "key": "q",
+              "value": "ObjectName=Item;Principal=Group;Name=Cost Accountant;ItemClass=Root Item Class;"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-30T10:46:51.000Z",
+      "updatedAt": "2025-10-30T10:46:51.000Z",
+      "uid": "29798274-e0632643-37d1-4c7b-95fb-f717daee9f9b"
+    },
+    {
+      "name": "Delete Item Class Security",
+      "id": "b10edc49-4864-4982-ba19-9731b7898c6e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "REST-Framework-Version",
+            "value": "1",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Principal\": \"Group\",\r\n    \"Name\": \"Product Design Engineer\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities/0003000000044974656D0000002034323338323433343935323836453946453036333230353634313041323346350000003D34323338323433343935323836453946453036333230353634313041323346353A6E756C6C3A526F6F74204974656D20436C6173733A4853413130313A",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities",
+            "0003000000044974656D0000002034323338323433343935323836453946453036333230353634313041323346350000003D34323338323433343935323836453946453036333230353634313041323346353A6E756C6C3A526F6F74204974656D20436C6173733A4853413130313A"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-30T10:47:04.000Z",
+      "updatedAt": "2025-10-30T10:47:04.000Z",
+      "uid": "29798274-b10edc49-4864-4982-ba19-9731b7898c6e"
+    }
+  ]
+}

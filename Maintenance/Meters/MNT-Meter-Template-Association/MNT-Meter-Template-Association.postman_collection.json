@@ -1,0 +1,262 @@
+{
+  "info": {
+    "_postman_id": "fecff853-28b2-44ab-b849-a563875039ae",
+    "name": "Maintenance Meter Template Association",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-09-06T21:17:15.000Z",
+    "updatedAt": "2024-09-24T06:48:05.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-fecff853-28b2-44ab-b849-a563875039ae"
+  },
+  "item": [
+    {
+      "name": "Get Meter Template",
+      "id": "aeed7bee-1518-45cb-91b6-6e48f0f9832a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterTemplates/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterTemplates",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-06T21:17:29.000Z",
+      "updatedAt": "2024-09-06T21:17:29.000Z",
+      "uid": "29798274-aeed7bee-1518-45cb-91b6-6e48f0f9832a"
+    },
+    {
+      "name": "Get MeterApplicability",
+      "id": "6805d046-049a-4b87-8266-a1d800fb9c93",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterTemplates/300000012566362/child/MeterApplicability",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterTemplates",
+            "300000012566362",
+            "child",
+            "MeterApplicability"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-06T21:17:41.000Z",
+      "updatedAt": "2024-09-06T21:17:41.000Z",
+      "uid": "29798274-6805d046-049a-4b87-8266-a1d800fb9c93"
+    },
+    {
+      "name": "Post Associate Items to Template",
+      "id": "758ab944-c360-4c30-bc38-6b413ea74155",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"MasterOrganizationId\": 300000007579132,\r\n\"ActiveStartDate\": \"2024-08-27T07:09:25.609+00:00\",\r\n\"ItemNumber\": \"02-22-0002\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterTemplates/300000012566362/child/MeterApplicability",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterTemplates",
+            "300000012566362",
+            "child",
+            "MeterApplicability"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-06T21:20:09.000Z",
+      "updatedAt": "2024-09-06T21:20:09.000Z",
+      "uid": "29798274-758ab944-c360-4c30-bc38-6b413ea74155"
+    },
+    {
+      "name": "Meter Template Bulk Upload using Excel",
+      "id": "3745be41-a1f4-4b23-ac23-a5b0baff4226",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"MasterOrganizationId\": 300000007579132,\r\n\"ActiveStartDate\": \"2024-08-27T07:09:25.609+00:00\",\r\n\"ItemNumber\": \"{{Item}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterTemplates/300000012566362/child/MeterApplicability",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterTemplates",
+            "300000012566362",
+            "child",
+            "MeterApplicability"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-06T21:23:53.000Z",
+      "updatedAt": "2024-09-06T21:23:53.000Z",
+      "uid": "29798274-3745be41-a1f4-4b23-ac23-a5b0baff4226"
+    },
+    {
+      "name": "POST Maintenance Meter Reading",
+      "id": "7e7a8be8-0c33-4e62-a13b-3989c238a6b8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "erpsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"AssetNumber\": \"100000013780022\",\r\n    \"MeterCode\": \"MTR_READ\",\r\n    \"ReadingDate\": \"2024-09-24 06:45:00\",\r\n    \"ReadingTypeCode\": \"ORA_ABSOLUTE\",\r\n    \"MeterUsageCode\": \"ORA_ASSET\",\r\n    \"ReadingValue\": 20,\r\n    \"Comments\": \"REST POST\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterReadings",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterReadings"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-24T06:48:05.000Z",
+      "updatedAt": "2024-09-24T06:48:05.000Z",
+      "uid": "29798274-7e7a8be8-0c33-4e62-a13b-3989c238a6b8"
+    }
+  ]
+}

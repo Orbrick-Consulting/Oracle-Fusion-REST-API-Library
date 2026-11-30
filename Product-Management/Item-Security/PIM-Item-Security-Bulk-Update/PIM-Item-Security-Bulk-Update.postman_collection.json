@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "6d664929-5f8f-4cf7-ac18-36a45a1c920e",
+    "name": "Zamil Prod Item Security Update",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-11-07T08:41:03.000Z",
+    "updatedAt": "2025-11-07T08:41:25.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-6d664929-5f8f-4cf7-ac18-36a45a1c920e"
+  },
+  "item": [
+    {
+      "name": "Post Zamil Prod Item Security Update",
+      "id": "eb216018-4c17-4f6b-92df-de78a871f02d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Principal\": \"Group\",\r\n    \"ObjectName\": \"Item\",\r\n    \"Name\": \"{{Role}}\",\r\n    \"StartDate\": \"2025-11-07\",\r\n    \"OrganizationCode\": \"{{Org}}\",\r\n    \"ItemClass\": \"Root Item Class\",\r\n    \"Actions\": \"View Item Basic\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/productManagementDataSecurities",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "productManagementDataSecurities"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-07T08:41:25.000Z",
+      "updatedAt": "2025-11-07T08:41:25.000Z",
+      "uid": "29798274-eb216018-4c17-4f6b-92df-de78a871f02d"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "info": {
+    "_postman_id": "eca9b513-f5d4-447f-ae53-0b1aa20a4847",
+    "name": "Get Asset",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-11-06T11:35:38.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-eca9b513-f5d4-447f-ae53-0b1aa20a4847"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets?q=OperatingOrganizationCode=ISP616&fields=AssetNumber&expand=all&onlyData=true",
+      "id": "3909b230-d9a5-44de-a02e-b46f2dc14fe8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets?q=OperatingOrganizationCode=ISP616&fields=AssetNumber&expand=all&onlyData=true",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OperatingOrganizationCode=ISP616"
+            },
+            {
+              "key": "fields",
+              "value": "AssetNumber"
+            },
+            {
+              "key": "expand",
+              "value": "all"
+            },
+            {
+              "key": "onlyData",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-3909b230-d9a5-44de-a02e-b46f2dc14fe8"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets?q=OperatingOrganizationCode=HSA102",
+      "id": "7a7c6825-24ad-49b7-a616-7126f9560ac7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "EVO.INV",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets?q=OperatingOrganizationCode=HSA102",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OperatingOrganizationCode=HSA102"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-11-06T11:35:38.000Z",
+      "updatedAt": "2023-11-06T11:35:38.000Z",
+      "uid": "29798274-7a7c6825-24ad-49b7-a616-7126f9560ac7"
+    }
+  ]
+}

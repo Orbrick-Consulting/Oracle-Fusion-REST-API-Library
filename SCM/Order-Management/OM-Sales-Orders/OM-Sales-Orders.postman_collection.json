@@ -1,0 +1,363 @@
+{
+  "info": {
+    "_postman_id": "18a57a6e-01fe-478b-a608-e74e162618c0",
+    "name": "Get Sales Order",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2026-07-12T12:13:10.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-18a57a6e-01fe-478b-a608-e74e162618c0"
+  },
+  "item": [
+    {
+      "name": "Get Sales Order",
+      "id": "4b5c893f-3131-4267-a4e1-a12a2c85a1e2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "107480@ziic.net",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub?q=OrderNumber=10494090225",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrderNumber=10494090225"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-4b5c893f-3131-4267-a4e1-a12a2c85a1e2"
+    },
+    {
+      "name": "Get Sales Order Lines",
+      "id": "e590120b-9673-4516-a511-ffd55da8253a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/OPS:140043915115636/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "OPS:140043915115636",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-e590120b-9673-4516-a511-ffd55da8253a"
+    },
+    {
+      "name": "Get Additional Information",
+      "id": "cf324909-a8e5-4bb5-a077-93f3b216b709",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/300000904580482/child/additionalInformation/300000904580482/child/HeaderEffBSO__Header__InformationprivateVO",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "300000904580482",
+            "child",
+            "additionalInformation",
+            "300000904580482",
+            "child",
+            "HeaderEffBSO__Header__InformationprivateVO"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-cf324909-a8e5-4bb5-a077-93f3b216b709"
+    },
+    {
+      "name": "Create Revision of Sales Order",
+      "id": "d97f71c0-095f-41c3-954d-5ae840a97599",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"Comments\":\"Resubmit from REST API\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/100000808333204",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "100000808333204"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-d97f71c0-095f-41c3-954d-5ae840a97599"
+    },
+    {
+      "name": "Cancel Sales Order",
+      "id": "f43f734d-2ee3-4852-8d02-96659cca137f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CanceledFlag\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/OPS%3ASO-22713-1",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "OPS%3ASO-22713-1"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-26T12:13:52.000Z",
+      "updatedAt": "2023-09-26T12:13:52.000Z",
+      "uid": "29798274-f43f734d-2ee3-4852-8d02-96659cca137f"
+    },
+    {
+      "name": "Add Attachment on Sales Order",
+      "id": "b57de123-df9c-4349-896e-946bfb19f6cf",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"DatatypeCode\": \"FILE\",\r\n    \"FileName\": \"Nobill.txt\",\r\n    \"CategoryName\": \"MISC\",\r\n    \"UploadedText\": null,\r\n    \"UploadedFileContentType\": \"text/xml\",\r\n    \"UploadedFileName\": \"TEST1.txt\",\r\n    \"ContentRepositoryFileShared\": \"false\",\r\n    \"Title\": \"TEST1\",\r\n    \"Description\": \"Sigma Filter\",\r\n    \"FileContents\": \"Tm8gQmlsbA==\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/OPS%3A241216160/child/attachments",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "OPS%3A241216160",
+            "child",
+            "attachments"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-02-10T13:49:06.000Z",
+      "updatedAt": "2026-02-10T13:49:06.000Z",
+      "uid": "29798274-b57de123-df9c-4349-896e-946bfb19f6cf"
+    },
+    {
+      "name": "Create Sales Order",
+      "id": "67b0ae8d-8d80-4153-9582-bbcae7a966a0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceTransactionNumber\": \"SO-06072026-03\",\r\n    \"SourceTransactionSystem\": \"OPS\",\r\n    \"SourceTransactionId\": \"SO-06072026-03\",\r\n    \"RequestedFulfillmentOrganizationCode\": \"HSA101\",\r\n    \"TransactionalCurrencyCode\": \"SAR\",\r\n    \"BusinessUnitId\": \"300000003264943\",\r\n    \"BuyingPartyNumber\": \"35399\",\r\n    \"TransactionTypeCode\": \"SODAR\",\r\n    \"RequestedShipDate\": \"2026-07-05T09:07:24+00:00\",\r\n    \"SubmittedFlag\": \"true\",\r\n    \"FreezePriceFlag\": \"true\",\r\n    \"FreezeShippingChargeFlag\": \"true\",\r\n    \"FreezeTaxFlag\": \"true\",\r\n    \"RequestingBusinessUnitId\": \"300000003264943\",\r\n    \"PaymentTermsCode\": \"5\",\r\n    \"billToCustomer\": [\r\n        {\r\n            \"CustomerAccountId\": \"300000016077539\"\r\n        }\r\n    ],\r\n    \"shipToCustomer\": [\r\n        {\r\n            \"PartyId\": \"300000016077537\"\r\n        }\r\n    ],\r\n    \"lines\": [\r\n        {\r\n            \"SourceTransactionLineId\": \"1\",\r\n            \"SourceTransactionLineNumber\": \"1\",\r\n            \"SourceScheduleNumber\": \"1\",\r\n            \"SourceTransactionScheduleId\": \"1\",\r\n            \"OrderedUOMCode\": \"EA\",\r\n            \"OrderedQuantity\": 5,\r\n            \"ScheduleArrivalDate\": \"2026-07-05T09:07:24+00:00\",\r\n            \"ScheduleShipDate\": \"2026-07-05T09:07:24+00:00\",\r\n            \"ProductNumber\": \"200410045\",\r\n            \"PaymentTermsCode\": \"5\",\r\n            \"charges\": [\r\n                {\r\n                    \"SourceChargeId\": \"C1\",\r\n                    \"ApplyTo\": \"Price\",\r\n                    \"PricedQuantity\": 5,\r\n                    \"GSAUnitPrice\": \"0\",\r\n                    \"PriceType\": \"One time\",\r\n                    \"ChargeType\": \"Sale\",\r\n                    \"ChargeSubType\": \"Price\",\r\n                    \"ChargeCurrencyCode\": \"SAR\",\r\n                    \"SequenceNumber\": \"1\",\r\n                    \"ChargeDefinitionCode\": \"QP_SALE_PRICE\",\r\n                    \"PrimaryFlag\": \"true\",\r\n                    \"RollupFlag\": \"false\",\r\n                    \"chargeComponents\": [\r\n                        {\r\n                            \"SourceChargeComponentId\": \"C1-CC1\",\r\n                            \"PriceElementCode\": \"QP_LIST_PRICE\",\r\n                            \"PriceElementUsageCode\": \"LIST_PRICE\",\r\n                            \"HeaderCurrencyUnitPrice\": \"0\",\r\n                            \"HeaderCurrencyExtendedAmount\": \"0\",\r\n                            \"RollupFlag\": \"false\",\r\n                            \"SequenceNumber\": \"1\"\r\n                        },\r\n                        {\r\n                            \"SourceChargeComponentId\": \"C1-CC2\",\r\n                            \"PriceElementCode\": \"QP_NET_PRICE\",\r\n                            \"PriceElementUsageCode\": \"NET_PRICE\",\r\n                            \"HeaderCurrencyUnitPrice\": \"0\",\r\n                            \"HeaderCurrencyExtendedAmount\": \"0\",\r\n                            \"RollupFlag\": \"false\",\r\n                            \"SequenceNumber\": \"2\"\r\n                        }\r\n                    ]\r\n                }\r\n            ]\r\n        },\r\n        {\r\n            \"SourceTransactionLineId\": \"2\",\r\n            \"SourceTransactionLineNumber\": \"2\",\r\n            \"SourceScheduleNumber\": \"2\",\r\n            \"SourceTransactionScheduleId\": \"2\",\r\n            \"OrderedUOMCode\": \"EA\",\r\n            \"OrderedQuantity\": 5,\r\n            \"ScheduleArrivalDate\": \"2026-06-25T09:07:24+00:00\",\r\n            \"ScheduleShipDate\": \"2026-06-25T09:07:24+00:00\",\r\n            \"ProductNumber\": \"273210656\",\r\n            \"PaymentTermsCode\": \"5\",\r\n            \"charges\": [\r\n                {\r\n                    \"SourceChargeId\": \"C1\",\r\n                    \"ApplyTo\": \"Price\",\r\n                    \"PricedQuantity\": 5,\r\n                    \"GSAUnitPrice\": \"0\",\r\n                    \"PriceType\": \"One time\",\r\n                    \"ChargeType\": \"Sale\",\r\n                    \"ChargeSubType\": \"Price\",\r\n                    \"ChargeCurrencyCode\": \"SAR\",\r\n                    \"SequenceNumber\": \"1\",\r\n                    \"ChargeDefinitionCode\": \"QP_SALE_PRICE\",\r\n                    \"PrimaryFlag\": \"true\",\r\n                    \"RollupFlag\": \"false\",\r\n                    \"chargeComponents\": [\r\n                        {\r\n                            \"SourceChargeComponentId\": \"C1-CC1\",\r\n                            \"PriceElementCode\": \"QP_LIST_PRICE\",\r\n                            \"PriceElementUsageCode\": \"LIST_PRICE\",\r\n                            \"HeaderCurrencyUnitPrice\": \"0\",\r\n                            \"HeaderCurrencyExtendedAmount\": \"0\",\r\n                            \"RollupFlag\": \"false\",\r\n                            \"SequenceNumber\": \"1\"\r\n                        },\r\n                        {\r\n                            \"SourceChargeComponentId\": \"C1-CC2\",\r\n                            \"PriceElementCode\": \"QP_NET_PRICE\",\r\n                            \"PriceElementUsageCode\": \"NET_PRICE\",\r\n                            \"HeaderCurrencyUnitPrice\": \"0\",\r\n                            \"HeaderCurrencyExtendedAmount\": \"0\",\r\n                            \"RollupFlag\": \"false\",\r\n                            \"SequenceNumber\": \"2\"\r\n                        }\r\n                    ]\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-07-08T11:59:13.000Z",
+      "updatedAt": "2026-07-08T11:59:13.000Z",
+      "uid": "29798274-67b0ae8d-8d80-4153-9582-bbcae7a966a0"
+    }
+  ]
+}

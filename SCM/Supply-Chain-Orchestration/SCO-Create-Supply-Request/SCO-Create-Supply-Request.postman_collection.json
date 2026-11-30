@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "f2c2b3e0-2284-4960-aa88-09d07e8c1784",
+    "name": "Create Supply Request",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-f2c2b3e0-2284-4960-aa88-09d07e8c1784"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/supplyRequests",
+      "id": "e7d69853-b93a-45b9-855d-e8c7c57857ca",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"InterfaceSourceCode\": \"DOS\",\r\n    \"InterfaceBatchNumber\": \"INV_646019\",\r\n    \"SupplyRequestStatus\": \"NEW\",\r\n    \"SupplyRequestDate\": \"2021-11-21T00:00:00.000+03:00\",\r\n    \"SupplyOrderSource\": \"INV\",\r\n    \"SupplyOrderReferenceNumber\": \"INV_646019\",\r\n    \"SupplyOrderReferenceId\": 1,\r\n    \"ProcessRequestFlag\": \"Y\",\r\n    \"supplyRequestLines\": [\r\n        {\r\n            \"InterfaceBatchNumber\": \"INV_646019\",\r\n            \"SupplyOrderReferenceLineNumber\": \"1\",\r\n            \"SupplyOrderReferenceLineId\": \"1\",\r\n            \"NeedByDate\": \"2021-11-21\",\r\n            \"DestinationOrganizationCode\": \"HSA101\",\r\n            \"SourceOrganizationCode\": \"HSA101\",\r\n            \"ItemNumber\": \"391410158\",\r\n            \"InterfaceSourceCode\": \"DOS\",\r\n            \"SupplyOrderSource\": \"INV\",\r\n            \"BackToBackFlag\": \"N\",\r\n            \"Quantity\": 10,\r\n            \"UOMCode\": \"EA\",\r\n            \"DestinationTypeCode\": \"INVENTORY\",\r\n            \"SupplyType\": \"TRANSFER\",\r\n            \"PreparerName\": \"107480@ziic.net\",\r\n            \"PreparerEmail\": \"Kutubuddeen@ziic.com\",\r\n            \"SourceSubinventoryCode\": \"TEMP-HOLD\",\r\n            \"DestinationSubinventoryCode\": \"RM\",\r\n            \"DeliverToRequesterEmail\": \"Kutubuddeen@ziic.com\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/supplyRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "supplyRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-e7d69853-b93a-45b9-855d-e8c7c57857ca"
+    }
+  ]
+}

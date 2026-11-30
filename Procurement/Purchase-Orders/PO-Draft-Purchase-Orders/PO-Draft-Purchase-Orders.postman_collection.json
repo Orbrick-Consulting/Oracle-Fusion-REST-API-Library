@@ -1,0 +1,318 @@
+{
+  "info": {
+    "_postman_id": "72622d80-873d-44dd-a3be-821f7f7832b5",
+    "name": "Purchase Orders",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-08-07T04:50:17.000Z",
+    "updatedAt": "2025-10-31T09:45:50.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-72622d80-873d-44dd-a3be-821f7f7832b5"
+  },
+  "item": [
+    {
+      "name": "Get Draft Purchase Order",
+      "id": "6461eae9-baa9-46b5-b446-9533352ba1e7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/?q=OrderNumber=AQC-PO-24-00024",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrderNumber=AQC-PO-24-00024"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-07T04:50:33.000Z",
+      "updatedAt": "2024-08-07T04:50:33.000Z",
+      "uid": "29798274-6461eae9-baa9-46b5-b446-9533352ba1e7"
+    },
+    {
+      "name": "Get Draft Purchase Orderline",
+      "id": "af06e6f5-94fc-4594-949a-222a4a566511",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/45003/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            "45003",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-07T04:53:08.000Z",
+      "updatedAt": "2024-08-07T04:53:08.000Z",
+      "uid": "29798274-af06e6f5-94fc-4594-949a-222a4a566511"
+    },
+    {
+      "name": "Get Draft Purchase Order Schedule",
+      "id": "7856bbb8-a15b-4535-8928-bf5df0f3e2de",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/45003/child/lines/41006/child/schedules",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            "45003",
+            "child",
+            "lines",
+            "41006",
+            "child",
+            "schedules"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-07T04:56:28.000Z",
+      "updatedAt": "2024-08-07T04:56:28.000Z",
+      "uid": "29798274-7856bbb8-a15b-4535-8928-bf5df0f3e2de"
+    },
+    {
+      "name": "PATCH Draft Purchase Order Schedule",
+      "id": "aad02739-4cc2-4856-bbd9-615edc2c6aee",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"RequestedDeliveryDate\": \"2024-11-08\",\r\n    \"PromisedDeliveryDate\": \"2024-10-08\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/45003/child/lines/41006/child/schedules/36006",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            "45003",
+            "child",
+            "lines",
+            "41006",
+            "child",
+            "schedules",
+            "36006"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-07T04:59:36.000Z",
+      "updatedAt": "2024-08-07T04:59:36.000Z",
+      "uid": "29798274-aad02739-4cc2-4856-bbd9-615edc2c6aee"
+    },
+    {
+      "name": "Draft Requested Delivery Date",
+      "id": "2ca69be4-d143-4267-8048-5468f8e29096",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"RequestedDeliveryDate\": \"2025-10-30\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/300000024451646/child/lines/300000024451648/child/schedules/300000024451649",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            "300000024451646",
+            "child",
+            "lines",
+            "300000024451648",
+            "child",
+            "schedules",
+            "300000024451649"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-19T18:41:29.000Z",
+      "updatedAt": "2025-10-19T18:41:29.000Z",
+      "uid": "29798274-2ca69be4-d143-4267-8048-5468f8e29096"
+    },
+    {
+      "name": "Get Purchase Order Dffs",
+      "id": "dc23ef2a-2c5c-4844-aad0-b087c2ec8356",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/draftPurchaseOrders/11002/child/DFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "draftPurchaseOrders",
+            "11002",
+            "child",
+            "DFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-10-31T09:45:50.000Z",
+      "updatedAt": "2025-10-31T09:45:50.000Z",
+      "uid": "29798274-dc23ef2a-2c5c-4844-aad0-b087c2ec8356"
+    }
+  ]
+}

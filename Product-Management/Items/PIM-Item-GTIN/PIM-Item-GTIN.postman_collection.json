@@ -1,0 +1,71 @@
+{
+  "info": {
+    "_postman_id": "b393bdbd-ce0d-43ff-a113-e66ba1906c25",
+    "name": "Item GTIN",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-09-18T10:30:44.000Z",
+    "updatedAt": "2026-09-18T10:30:56.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-b393bdbd-ce0d-43ff-a113-e66ba1906c25"
+  },
+  "item": [
+    {
+      "name": "Create Item GTIN",
+      "id": "01b6bd27-4ca8-428b-9a38-e2f7806f717e",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "abhishek.palan@ionios.io",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "disabled": true
+          },
+          {
+            "key": "REST-Framework-Version",
+            "value": "9"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"BOHIMO\",\r\n    \"Item\": \"BOH_000058\",\r\n    \"UOM\": \"Pieces\",\r\n    \"GTIN\": \"67867867847781\"\r\n    // \"RelationshipDescription\": \"Trade GTIN\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/GTINRelationships",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "GTINRelationships"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-09-18T10:30:56.000Z",
+      "updatedAt": "2026-09-18T10:30:56.000Z",
+      "uid": "29798274-01b6bd27-4ca8-428b-9a38-e2f7806f717e"
+    }
+  ]
+}

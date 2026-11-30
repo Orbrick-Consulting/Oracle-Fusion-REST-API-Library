@@ -1,0 +1,121 @@
+{
+  "info": {
+    "_postman_id": "c4933772-6f07-4de3-9433-33cc52c34a86",
+    "name": "Inspection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-c4933772-6f07-4de3-9433-33cc52c34a86"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/linesToInspect?q=ToOrganizationCode=HSA101;DocumentNumber=HSA-PO-7401",
+      "id": "5efcc5df-3279-48fa-84da-14853afd6a29",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/linesToInspect?q=ToOrganizationCode=HSA101;DocumentNumber=HSA-PO-7401",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "linesToInspect"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ToOrganizationCode=HSA101;DocumentNumber=HSA-PO-7401"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-5efcc5df-3279-48fa-84da-14853afd6a29"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/latest/receivingReceiptTransactionRequests",
+      "id": "601fed97-878f-4f81-9107-290c3f05437b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"DestinationTypeCode\": \"RECEIVING\",\r\n    \"TransactionType\": \"ACCEPT\",\r\n    \"VendorName\": \"DANFOSS FZCO\",\r\n    \"InspectionQualityCode\": \"Average\",\r\n    \"Quantity\": \"5\",\r\n    \"ReceiptSourceCode\": \"VENDOR\",\r\n    \"ItemNumber\": \"174010020\",\r\n    \"DocumentLineNumber\": \"1\",\r\n    \"OrganizationCode\": \"HSA101\",\r\n    \"ParentTransactionId\": \"2491007\",\r\n    \"EmployeeId\": \"300000234612084\",\r\n    \"SourceDocumentCode\": \"PO\",\r\n    \"UOMCode\": \"EA\",\r\n    \"VendorSiteCode\": \"UAE-DAN-1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/receivingReceiptTransactionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "receivingReceiptTransactionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2025-09-23T07:05:11.000Z",
+      "uid": "29798274-601fed97-878f-4f81-9107-290c3f05437b"
+    }
+  ]
+}

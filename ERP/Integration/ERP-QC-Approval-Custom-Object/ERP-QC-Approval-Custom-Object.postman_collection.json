@@ -1,0 +1,61 @@
+{
+  "info": {
+    "_postman_id": "327b1201-113c-4e16-a2c5-88bc31ed03aa",
+    "name": "QCVR-IPR PaaS Page Payload",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-327b1201-113c-4e16-a2c5-88bc31ed03aa"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/latest/QCApprovalFlow_c?q=ManufacturingPlant_c=HSA101;Type_c=QCVR;Action_c=Accept;AreaProcess_c=CAC1;ProductFamily_c=Applied;AmountLinit_c=0;CurrentStatus_c=QC Engineer",
+      "id": "2590f2f9-b5b3-415d-9d6d-8de4625a8db8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/QCApprovalFlow_c?q=ManufacturingPlant_c=HSA101;Type_c=QCVR;Action_c=Accept;AreaProcess_c=CAC1;ProductFamily_c=Applied;AmountLinit_c=0;CurrentStatus_c=QC Engineer",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "QCApprovalFlow_c"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ManufacturingPlant_c=HSA101;Type_c=QCVR;Action_c=Accept;AreaProcess_c=CAC1;ProductFamily_c=Applied;AmountLinit_c=0;CurrentStatus_c=QC Engineer"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-2590f2f9-b5b3-415d-9d6d-8de4625a8db8"
+    }
+  ]
+}

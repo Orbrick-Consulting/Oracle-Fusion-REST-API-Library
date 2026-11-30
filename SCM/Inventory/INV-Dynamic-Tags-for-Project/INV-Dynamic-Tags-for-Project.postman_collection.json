@@ -1,0 +1,115 @@
+{
+  "info": {
+    "_postman_id": "d4260e2b-1cd0-4075-856b-5349a25ba1e3",
+    "name": "Create Dynamic Tags for Project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2024-01-10T09:20:58.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-d4260e2b-1cd0-4075-856b-5349a25ba1e3"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/physicalInventoryTags",
+      "id": "abd229e3-8410-4d58-bd69-68acbbb998de",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"PhysicalInventoryName\": \"Test RM\",\r\n    \"OrganizationCode\": \"ISP615\",\r\n    \"TagNumber\": \"REST3\",\r\n    \"ItemNumber\": \"109010004\",\r\n    \"TagQuantity\": 1,\r\n    \"TagUnitOfMeasure\": \"Each\",\r\n    \"LotNumber\": \"TEST REST3\",\r\n    \"Subinventory\": \"RM\",\r\n    \"CountedByEmployeeName\": \"evo scm\",\r\n    \"inventoryAttributesDFF\": [\r\n        {\r\n            \"projectId_Display\": \"SPPI016\",\r\n            \"taskId_Display\": \"10570\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/physicalInventoryTags",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "physicalInventoryTags"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-abd229e3-8410-4d58-bd69-68acbbb998de"
+    },
+    {
+      "name": "Lot Expiry Enabled Dynamic Tag",
+      "id": "98e0546f-7b61-4e64-b34a-6760836e2072",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"PhysicalInventoryName\": \"10 Jan 24 RM Count\",\r\n    \"OrganizationCode\": \"HSA101\",\r\n    \"TagNumber\": \"REST1\",\r\n    \"ItemNumber\": \"104910008\",\r\n    \"TagQuantity\": 100,\r\n    \"TagUnitOfMeasure\": \"Gallon\",\r\n    \"Subinventory\": \"RM\",\r\n    \"Locator\": \"HUB04\",\r\n    \"LotNumber\": \"HSA101-REST1\",\r\n    \"LotExpirationDate\": \"2025-12-12\",\r\n    \"CountedByEmployeeName\": \"evo inv\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/physicalInventoryTags",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "physicalInventoryTags"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-01-10T09:20:58.000Z",
+      "updatedAt": "2024-01-10T09:20:58.000Z",
+      "uid": "29798274-98e0546f-7b61-4e64-b34a-6760836e2072"
+    }
+  ]
+}

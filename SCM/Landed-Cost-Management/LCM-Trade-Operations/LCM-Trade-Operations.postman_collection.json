@@ -1,0 +1,340 @@
+{
+  "info": {
+    "_postman_id": "95085969-2120-4fbc-93d4-89eded438a69",
+    "name": "LCM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-11-21T07:33:28.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-95085969-2120-4fbc-93d4-89eded438a69"
+  },
+  "item": [
+    {
+      "name": "Create Trade Operation",
+      "id": "d3ff0b02-0c1b-4d05-859a-259a11782360",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ProcurementBU\": \"HVAC Centralized Procurement\",\r\n    \"CurrencyConversionRateType\": \"Corporate\",\r\n    \"TradeOperationName\": \"REST_21112023_01\",\r\n    \"TradeOperationCurrency\": \"SAR\",\r\n    \"AllocationQuantityTypeCode\": \"SHIP_QTY\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-11-21T07:16:44.000Z",
+      "uid": "29798274-d3ff0b02-0c1b-4d05-859a-259a11782360"
+    },
+    {
+      "name": "Create Charge",
+      "id": "67d4cf7f-5eff-48ab-89ad-f33b81b62dbb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"ChargeBasis\" : \"PC_ITEM_PRICE\",\r\n\"ChargeCurrencyConversionDate\" : \"2021-12-16\",\r\n\"ChargeCurrencyConversionType\" : \"Corporate\",\r\n\"Rate\" : \"5\" ,\r\n\"ChargeCurrency\" : \"SAR\",\r\n\"ChargeName\" : \"Other Handling Cost\",\r\n\"ChargeBU\" : \"KSA ZAC Central Air Conditioners\",\r\n\"SupplierSiteforCharge\" : \"CHN-ESS-1\",\r\n\"ChargeSupplier\" : \"ESSENTEC INDUSTRIES CO. LTD.\",\r\n\"ChargeAllocationBasis\" : \"EQUALLY\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000186090601/child/charges",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300000186090601",
+            "child",
+            "charges"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-67d4cf7f-5eff-48ab-89ad-f33b81b62dbb"
+    },
+    {
+      "name": "Create Charge Reference",
+      "id": "46ca92b3-2ab2-45e3-a7d2-ecdf993757b2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "107480",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"ChargeReferenceName\": \"Ref\",\r\n\"ReferenceValueNumber\": \"124\"\r\n\"AutoAssociateFlag\": true\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000053739058/child/charges/300000053593850/child/chargeReferences\n\n",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300000053739058",
+            "child",
+            "charges",
+            "300000053593850",
+            "child",
+            "chargeReferences\n\n"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-46ca92b3-2ab2-45e3-a7d2-ecdf993757b2"
+    },
+    {
+      "name": "Create Schedules",
+      "id": "7ea20b2b-5afa-41c4-a2b2-e675177e1df4",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "107480",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000053739058/child/charges/300000053593850/child/chargePurchaseOrderSchedules\n\n",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300000053739058",
+            "child",
+            "charges",
+            "300000053593850",
+            "child",
+            "chargePurchaseOrderSchedules\n\n"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-7ea20b2b-5afa-41c4-a2b2-e675177e1df4"
+    },
+    {
+      "name": "Create Trade Operation Charge",
+      "id": "ab1cdadf-9d50-4a3b-9116-7755140deee0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"ChargeBasis\" : \"PC_ITEM_PRICE\",\r\n\"ChargeCurrencyConversionDate\" : \"2023-11-21\",\r\n\"ChargeCurrencyConversionType\" : \"Corporate\",\r\n\"EstimatedAmountinChargeCurrency\" : 100,\r\n\"ChargeCurrency\" : \"SAR\",\r\n\"ChargeName\" : \"Customs\",\r\n\"ChargeBU\" : \"KSA ZAC Central Air Conditioners\",\r\n\"SupplierSiteforCharge\" : \"dammam, null\",\r\n\"ChargeSupplier\" : \"evomast\",\r\n\"ChargeAllocationBasis\" : \"EQUALLY\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300001073790691/child/charges",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300001073790691",
+            "child",
+            "charges"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-11-21T07:21:47.000Z",
+      "updatedAt": "2023-11-21T07:21:47.000Z",
+      "uid": "29798274-ab1cdadf-9d50-4a3b-9116-7755140deee0"
+    },
+    {
+      "name": "Trade Operation Shipment Association",
+      "id": "edf931c4-f520-44db-985d-e3a30d3c19ca",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ShipmentNumber\": \"3382011\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300001073790691/child/tradeOperationShipments",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300001073790691",
+            "child",
+            "tradeOperationShipments"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-11-21T07:33:28.000Z",
+      "updatedAt": "2023-11-21T07:33:28.000Z",
+      "uid": "29798274-edf931c4-f520-44db-985d-e3a30d3c19ca"
+    }
+  ]
+}

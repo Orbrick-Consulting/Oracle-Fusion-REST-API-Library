@@ -1,0 +1,65 @@
+{
+  "info": {
+    "_postman_id": "86bb052e-0011-445d-8bba-60b109840ce7",
+    "name": "Maintenance Excel Upload",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-86bb052e-0011-445d-8bba-60b109840ce7"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "22da94eb-d905-4352-b038-4c1301ebe0f1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"AssetEO_VehicleCategory_c\": \"{{AssetEO_VehicleCategory_c}}\",\r\n    \"AssetEO_Make_c\": \"{{AssetEO_Make_c}}\",\r\n    \"AssetEO_PresentPlateNo_c\": \"{{AssetEO_PresentPlateNo_c}}\",\r\n    \"AssetEO_ChassisNo_c\": \"{{AssetEO_ChassisNo_c}}\",\r\n    \"AssetEO_OldPlateNo_c\": \"{{AssetEO_OldPlateNo_c}}\",\r\n    \"AssetEO_MakeYear_c\": \"{{AssetEO_MakeYear_c}}\",\r\n    \"AssetEO_SequenceNo_c\": \"{{AssetEO_SequenceNo_c}}\",\r\n    \"AssetEO_Seats_c\": \"{{AssetEO_Seats_c}}\",\r\n    \"AssetEO_NajmUpload_c\": \"{{AssetEO_NajmUpload_c}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetId}}",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetId}}"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-22da94eb-d905-4352-b038-4c1301ebe0f1"
+    }
+  ]
+}

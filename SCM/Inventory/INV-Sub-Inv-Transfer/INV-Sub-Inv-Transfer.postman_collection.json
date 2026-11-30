@@ -1,0 +1,167 @@
+{
+  "info": {
+    "_postman_id": "03f3102f-1e79-4fab-86f5-d488260dfa21",
+    "name": "Sub inv transfer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2025-05-30T07:48:19.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-03f3102f-1e79-4fab-86f5-d488260dfa21"
+  },
+  "item": [
+    {
+      "name": "Sub inventory Transfer",
+      "id": "a2c66fb3-6498-4bbe-91a9-0441cf33b11e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"transactionLines\":[\r\n    {\r\n\"TransactionType\":\"Subinventory Transfer\",\r\n\"Item\":\"173810071\",\r\n\"OrganizationId\": 300000004819635,\r\n\"TransactionQuantity\":20,\r\n\"TransactionUnitOfMeasure\":\"Each\",\r\n\"TransactionDate\":\"2021-10-12\",\r\n\"Subinventory\":\"SPARES\",\r\n\"LocatorId\":1000001001,\r\n\"TransferSubinventory\":\"SPARES\",\r\n\"TransferLocatorName\":\"MIS\",\r\n\"lotItemLots\" : [{\r\n\"LotNumber\":\"HSP-PO-2004-3-554\",\r\n\"TransactionQuantity\":20\r\n             }]\r\n    }]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-a2c66fb3-6498-4bbe-91a9-0441cf33b11e"
+    },
+    {
+      "name": "Get On Hand",
+      "id": "eb80689a-8498-4dc9-9e44-d44d78aeba32",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?q=OrganizationCode=HSM262&q=ItemNumber=281210014",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryOnhandBalances"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrganizationCode=HSM262"
+            },
+            {
+              "key": "q",
+              "value": "ItemNumber=281210014"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-eb80689a-8498-4dc9-9e44-d44d78aeba32"
+    },
+    {
+      "name": "Post Subinventory Transfer",
+      "id": "d9bd80f5-e214-4175-b64e-db3c81280f8a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Orbrick@081198",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Kushal.Rami",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationName\": \"HVAC Applied Dammam MFG\",\r\n    \"TransactionTypeName\": \"Subinventory Transfer\",\r\n    \"dFFs\": [\r\n        {\r\n            \"mobileApplicationUser\": \"TEST REST\"\r\n        }\r\n    ],\r\n    \"SourceCode\": \"Inventory\",\r\n    \"TransactionMode\": \"1\",\r\n    \"SourceHeaderId\": \"16551421912\",\r\n    \"TransactionDate\": \"2025-05-30T00:00:00Z\",\r\n    \"SourceLineId\": \"1\",\r\n    \"SubinventoryCode\": \"SF\",\r\n    \"TransferSubinventory\": \"FG\",\r\n    \"UseCurrentCostFlag\": \"Y\",\r\n    \"ItemNumber\": \"129110004\",\r\n    \"TransactionQuantity\": \"1\",\r\n    \"TransactionUOM\": \"EA\",\r\n    \"lots\": [\r\n        {\r\n            \"TransactionQuantity\": \"1\",\r\n            \"LotNumber\": \"HSA101-15038-2-540\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-05-30T07:48:19.000Z",
+      "updatedAt": "2025-05-30T07:48:19.000Z",
+      "uid": "29798274-d9bd80f5-e214-4175-b64e-db3c81280f8a"
+    }
+  ]
+}

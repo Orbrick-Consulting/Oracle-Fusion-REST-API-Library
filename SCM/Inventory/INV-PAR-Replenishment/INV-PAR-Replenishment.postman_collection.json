@@ -1,0 +1,116 @@
+{
+  "info": {
+    "_postman_id": "f961e05e-4333-4816-acc9-5b04a02b3f8e",
+    "name": "PAR",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-10-08T13:07:31.000Z",
+    "updatedAt": "2023-11-06T06:56:11.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-f961e05e-4333-4816-acc9-5b04a02b3f8e"
+  },
+  "item": [
+    {
+      "name": "TO Creation from PAR",
+      "id": "a029ac2a-af88-40f4-a738-dc0d83322540",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Mayank.Tripathi",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SubmitForProcessing\": \"Yes\",\r\n    \"replenishRequestLines\": [\r\n        {\r\n            \"ItemNumber\": \"48070\",\r\n            \"OrganizationCode\": \"CCAD_KANBAN_N\",\r\n            \"Quantity\": 10,\r\n            \"Subinventory\": \"A0319\",\r\n            \"LocatorName\": \"050C200\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReplenishRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryReplenishRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-10-08T13:07:44.000Z",
+      "updatedAt": "2023-10-08T13:07:44.000Z",
+      "uid": "29798274-a029ac2a-af88-40f4-a738-dc0d83322540"
+    },
+    {
+      "name": "PR Creation from PAR",
+      "id": "27bc79b3-a3af-485b-a00b-734c9a67b71b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2023",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SubmitForProcessing\": \"Yes\",\r\n    \"replenishRequestLines\": [\r\n        {\r\n            \"ItemNumber\": \"PAR1\",\r\n            \"OrganizationCode\": \"HSM257\",\r\n            \"Quantity\" : 0,\r\n            \"Subinventory\": \"PAR1\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryReplenishRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryReplenishRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-11-06T06:56:11.000Z",
+      "updatedAt": "2023-11-06T06:56:11.000Z",
+      "uid": "29798274-27bc79b3-a3af-485b-a00b-734c9a67b71b"
+    }
+  ]
+}

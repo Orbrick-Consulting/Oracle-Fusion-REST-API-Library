@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "3a8eb405-012a-4839-bfc5-b7299fc17c35",
+    "name": "FinderKey",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-08-12T11:21:52.000Z",
+    "updatedAt": "2025-08-19T05:37:42.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-3a8eb405-012a-4839-bfc5-b7299fc17c35"
+  },
+  "item": [
+    {
+      "name": "Use with Finder",
+      "id": "c14a4c9d-4291-47d7-959e-5b4ea5966581",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "V4Vs2%T#",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_impl",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?finder=PrimaryKey;InventoryItemId=100000209829059,OrganizationId=300000047274447,SubinventoryCode=WIP",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryOnhandBalances"
+          ],
+          "query": [
+            {
+              "key": "finder",
+              "value": "PrimaryKey;InventoryItemId=100000209829059,OrganizationId=300000047274447,SubinventoryCode=WIP"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-08-12T11:21:55.000Z",
+      "updatedAt": "2025-08-12T11:21:55.000Z",
+      "uid": "29798274-c14a4c9d-4291-47d7-959e-5b4ea5966581"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/?finder=WorkOrderByComponent;WorkOrderStatusId=10004,OrganizationId=300000047274447",
+      "id": "93638af0-10e3-45df-87e0-05099748beda",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "J8^2%KpN",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_impl",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/?finder=WorkOrderByComponent;WorkOrderStatusId=10004,OrganizationId=300000047274447",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workOrders",
+            ""
+          ],
+          "query": [
+            {
+              "key": "finder",
+              "value": "WorkOrderByComponent;WorkOrderStatusId=10004,OrganizationId=300000047274447"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-08-19T05:37:42.000Z",
+      "updatedAt": "2025-08-19T05:37:42.000Z",
+      "uid": "29798274-93638af0-10e3-45df-87e0-05099748beda"
+    }
+  ]
+}

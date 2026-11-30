@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "175a73da-2006-482c-92e7-a45acc885384",
+    "name": "Shipment DFFs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-175a73da-2006-482c-92e7-a45acc885384"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/shipmentTransactionRequests",
+      "id": "c8a7679c-959e-4d4b-8dc0-4ff58a45f42b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ActionCode\": \"ShipmentUpdate\",\r\n    \"shipments\": [\r\n        {\r\n            \"Shipment\": \"1000002\",\r\n            \"shipmentDFF\": [\r\n                {\r\n                    \"__FLEX_Context\": \"INS Transporter Details\",\r\n                    \"__FLEX_Context_DisplayValue\": \"INS Transporter Details\",\r\n                    \"transporterName\": \"ABC Ltd.\",\r\n                    \"driverName\": \"ABC\",\r\n                    \"vehicleNumber\": \"SA001\",\r\n                    \"driverMobileNumber\": \"+966 0000\",\r\n                    \"iqamaNumber\": \"1234567890\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/shipmentTransactionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "shipmentTransactionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-c8a7679c-959e-4d4b-8dc0-4ff58a45f42b"
+    }
+  ]
+}

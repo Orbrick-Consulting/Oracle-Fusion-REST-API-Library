@@ -1,0 +1,544 @@
+{
+  "info": {
+    "_postman_id": "c82aceaf-411f-4867-9c54-22f46e7599da",
+    "name": "Movement Request Transfer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2025-06-13T09:31:43.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-c82aceaf-411f-4867-9c54-22f46e7599da"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests",
+      "id": "cf9947c5-871d-40ae-b4d7-ef435fbdff80",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\t\"OrganizationCode\" : \"ISP615\",\r\n\t\"Status\" : \"Incomplete\",\r\n\t\"TransactionType\" : \"Movement Request Transfer\",\r\n\t\"SourceSubinventory\" : \"RM\",\r\n\t\"DestinationSubinventory\" : \"SF\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-cf9947c5-871d-40ae-b4d7-ef435fbdff80"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/2799097/child/lines",
+      "id": "abaf5665-cf14-4ab2-b4c2-a2b373fcd71e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"109010009\",\r\n    \"TransactionType\": \"Movement Request Transfer\",\r\n    \"RequiredDate\": \"2022-07-25T01:01:46+00:00\",\r\n    \"RequestedQuantity\": 5,\r\n    \"UOMName\": \"Each\",\r\n    \"SourceSubinventory\": \"RM\",\r\n    \"DestinationSubinventory\": \"SF\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/2799097/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "2799097",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-abaf5665-cf14-4ab2-b4c2-a2b373fcd71e"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/2799097/child/lines/1680191/child/inventoryStripingDFF",
+      "id": "d851b498-a60c-47d7-bfde-2365f00449da",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"projectId\": 300000295139884,\r\n    \"taskId\": 300000298176003,\r\n    \"__FLEX_Context\": null,\r\n    \"__FLEX_Context_DisplayValue\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/2799097/child/lines/1680191/child/inventoryStripingDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "2799097",
+            "child",
+            "lines",
+            "1680191",
+            "child",
+            "inventoryStripingDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-d851b498-a60c-47d7-bfde-2365f00449da"
+    },
+    {
+      "name": "Close Movement Request",
+      "id": "b3d102b3-6227-426b-8fdb-8a2ab1d75c4c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"Status\": \"Closed\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/320037/child/lines/344157",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "320037",
+            "child",
+            "lines",
+            "344157"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-12-30T12:52:56.000Z",
+      "updatedAt": "2024-12-30T12:52:56.000Z",
+      "uid": "29798274-b3d102b3-6227-426b-8fdb-8a2ab1d75c4c"
+    },
+    {
+      "name": "Emicool Test Movement Request Header Create with DFF",
+      "id": "73f75e23-6e95-464d-be36-3b753cf34fb2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"AQC\",\r\n    \"Status\": \"Incomplete\",\r\n    \"TransactionType\": \"Movement Request Transfer\",\r\n    \"SourceSubinventory\": \"IDC\",\r\n    \"DestinationSubinventory\": \"Staging\",\r\n      \"DFF\": [\r\n        {\r\n         //   \"HeaderId\": 379020,\r\n            \"department\": \"Infra and Data control\",\r\n            \"__FLEX_Context\": \"Movement Request Transfer\",\r\n            \"__FLEX_Context_DisplayValue\": \"Movement Request Transfer\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T07:48:45.000Z",
+      "updatedAt": "2025-06-13T07:48:45.000Z",
+      "uid": "29798274-73f75e23-6e95-464d-be36-3b753cf34fb2"
+    },
+    {
+      "name": "Emicool Test Movement Request Line Create",
+      "id": "4cf0cfe6-6687-4370-8de7-1250f01257ae",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n   // \"LineNumber\": 1,\r\n    \"InventoryItemId\": 100000006810038,\r\n    \"ItemNumber\": \"02-22-0016\",\r\n    \"TransactionType\": \"Movement Request Transfer\",\r\n    \"RequiredDate\": \"2025-07-30T09:43:55+00:00\",\r\n   // \"RequesterName\": \"erpsupport\",\r\n    \"RequestedQuantity\": 2,\r\n    \"UOMCode\": \"Ea\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/395024/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "395024",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T07:54:30.000Z",
+      "updatedAt": "2025-06-13T07:54:30.000Z",
+      "uid": "29798274-4cf0cfe6-6687-4370-8de7-1250f01257ae"
+    },
+    {
+      "name": "Emicool Test Movement Request Header Submit for Approval",
+      "id": "7d5062a8-ec07-4f51-be02-8e76db3f156b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SubmitApprovalFlag\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/395024",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "395024"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T07:57:29.000Z",
+      "updatedAt": "2025-06-13T07:57:29.000Z",
+      "uid": "29798274-7d5062a8-ec07-4f51-be02-8e76db3f156b"
+    },
+    {
+      "name": "Emicool Test Movement Request Issue Header with DFF",
+      "id": "c37e7bc8-c877-426f-9676-26121512af5f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"AQC\",\r\n    \"Status\": \"Incomplete\",\r\n    \"TransactionType\": \"Movement Request Issue\",\r\n    \"SourceSubinventory\": \"IDC\",\r\n    \"DestinationAccount\": \"1601-0000-0000-0000-0000-000000-11010204-0000-000000\",\r\n    \"DFF\": [\r\n        {\r\n            //   \"HeaderId\": 379020,\r\n            \"department\": \"Infra and Data control\",\r\n            \"__FLEX_Context\": \"Movement Request Issue\",\r\n            \"__FLEX_Context_DisplayValue\": \"Movement Request Transfer\",\r\n               \"naturalAccount\": \"91010105\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T09:31:06.000Z",
+      "updatedAt": "2025-06-13T09:31:06.000Z",
+      "uid": "29798274-c37e7bc8-c877-426f-9676-26121512af5f"
+    },
+    {
+      "name": "Emicool Test Movement Request Line Create",
+      "id": "79afb346-dafb-4ead-9a0b-37a9a9283dd0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n   // \"LineNumber\": 1,\r\n   // \"InventoryItemId\": 100000006810038,\r\n    \"ItemNumber\": \"02-22-0016\",\r\n    //\"TransactionType\": \"Movement Request Issue\",\r\n    \"RequiredDate\": \"2025-07-30T09:43:55+00:00\",\r\n   \"RequesterName\": \"erpsupport\",\r\n    \"RequestedQuantity\": 2,\r\n    \"UOMCode\": \"Ea\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/395028/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "395028",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T09:31:23.000Z",
+      "updatedAt": "2025-06-13T09:31:23.000Z",
+      "uid": "29798274-79afb346-dafb-4ead-9a0b-37a9a9283dd0"
+    },
+    {
+      "name": "Emicool Movement Request Issue Submit for Approval",
+      "id": "c042cdfa-fed7-4717-9e6a-b1a77ee0de25",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SubmitApprovalFlag\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryMovementRequests/395028",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryMovementRequests",
+            "395028"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-06-13T09:31:43.000Z",
+      "updatedAt": "2025-06-13T09:31:43.000Z",
+      "uid": "29798274-c042cdfa-fed7-4717-9e6a-b1a77ee0de25"
+    }
+  ]
+}

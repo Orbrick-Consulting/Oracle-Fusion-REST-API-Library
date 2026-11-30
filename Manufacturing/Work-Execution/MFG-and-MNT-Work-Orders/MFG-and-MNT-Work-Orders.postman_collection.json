@@ -1,0 +1,368 @@
+{
+  "info": {
+    "_postman_id": "4a52315e-ae8d-4d73-82fe-4402d8652d08",
+    "name": "Work Order",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2026-05-25T10:33:35.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-4a52315e-ae8d-4d73-82fe-4402d8652d08"
+  },
+  "item": [
+    {
+      "name": "Get Work Order",
+      "id": "db35b959-4f4e-481d-ab67-47f94330543e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/?q=OrganizationCode=ISR612;WorkOrderNumber=WR-001181",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrganizationCode=ISR612;WorkOrderNumber=WR-001181"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-db35b959-4f4e-481d-ab67-47f94330543e"
+    },
+    {
+      "name": "Get Work Order DFF",
+      "id": "2dfd6a4c-f639-496d-b5ee-4374c27119f8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000886018165//child/WorkOrderDFF/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000886018165",
+            "",
+            "child",
+            "WorkOrderDFF",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-2dfd6a4c-f639-496d-b5ee-4374c27119f8"
+    },
+    {
+      "name": "Create Manufacturing Work Order",
+      "id": "b937063c-de73-4b36-821e-4ce3e6154c05",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "ConvertOrbrick.User",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"US_MAIN\",\r\n    \"WorkOrderNumber\": \"12471007\",\r\n    \"WorkOrderType\": \"STANDARD\",\r\n    \"WorkOrderSubType\": \"ORA_STANDARD\",\r\n    \"ItemNumber\": \"IEEHA463\",\r\n    \"WorkDefinitionCode\": \"ORA_MAIN\",\r\n    \"WorkOrderStatusCode\": \"ORA_UNRELEASED\",\r\n    \"SchedulingMethod\": \"DEFAULT_SCHEDULER\",\r\n    \"PlannedStartQuantity\": 10,\r\n    \"ExplosionFlag\": true,\r\n    \"FirmPlannedFlag\": false,\r\n    \"PlannedStartDate\": \"2025-07-09T14:46:00+00:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workOrders",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-09T19:29:42.000Z",
+      "updatedAt": "2026-05-10T07:19:00.000Z",
+      "uid": "29798274-b937063c-de73-4b36-821e-4ce3e6154c05"
+    },
+    {
+      "name": "Update Work Order Work Definition Date",
+      "id": "f59ea864-633c-488b-8256-7e9856749f0d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkDefinitionAsOfDate\": \"2026-03-12T09:51:34.408+00:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/300004021619201",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workOrders",
+            "300004021619201"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-12T10:37:50.000Z",
+      "updatedAt": "2026-03-12T10:37:50.000Z",
+      "uid": "29798274-f59ea864-633c-488b-8256-7e9856749f0d"
+    },
+    {
+      "name": "Create Rework Work Order",
+      "id": "0183d92c-f5e3-4b8e-b976-bf46ab08d43c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"HSA101\",\r\n    \"WorkOrderType\": \"REWORK\",\r\n    \"ItemNumber\": \"COOLINE DAQ 24-7202056\",\r\n    \"WorkDefinitionCode\": \"ORA_REWORK\",\r\n    \"WorkOrderStatusCode\": \"ORA_UNRELEASED\",\r\n    \"SchedulingMethod\": \"DEFAULT_SCHEDULER\",\r\n    \"PlannedStartQuantity\": 10,\r\n    \"ExplosionFlag\": true,\r\n    \"FirmPlannedFlag\": false,\r\n    \"SerialTrackingFlag\": true,\r\n    \"PlannedStartDate\": \"2026-11-25T14:46:00+00:00\",\r\n    \"WorkOrderAssemblyComponent\": [\r\n        {\r\n            \"SupplySubinventory\": \"SF\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workOrders",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-11T06:58:10.000Z",
+      "updatedAt": "2026-07-10T10:17:37.000Z",
+      "uid": "29798274-0183d92c-f5e3-4b8e-b976-bf46ab08d43c"
+    },
+    {
+      "name": "Create Transform Work Order",
+      "id": "6b977791-f7d5-4cc6-af7e-e510f7d547ea",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"HSA101\",\r\n    // \"WorkOrderNumber\": \"12471007\",\r\n    \"WorkOrderType\": \"TRANSFORM\",\r\n    // \"WorkOrderSubType\": \"ORA_STANDARD\",\r\n    \"ItemNumber\": \"PY090-20042612161\",\r\n    // \"WorkDefinitionCode\": \"ORA_TRANSFORM\",\r\n    \"WorkOrderStatusCode\": \"ORA_UNRELEASED\",\r\n    \"SchedulingMethod\": \"DEFAULT_SCHEDULER\",\r\n    \"PlannedStartQuantity\": 1,\r\n    \"ExplosionFlag\": true,\r\n    \"FirmPlannedFlag\": false,\r\n    \"SerialTrackingFlag\": true,\r\n    \"TransformFromItemNumber\": \"PTX016-20042611001\",\r\n    \"PlannedStartDate\": \"2026-05-11T14:46:00+00:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workOrders/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workOrders",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-11T06:59:44.000Z",
+      "updatedAt": "2026-05-11T07:08:18.000Z",
+      "uid": "29798274-6b977791-f7d5-4cc6-af7e-e510f7d547ea"
+    },
+    {
+      "name": "Work Order Operation Start and End Time",
+      "id": "10f1badc-4382-4113-b439-17b1198d91de",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "Shankar.Parab@orbrick.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Onami123@",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    // \"WoOperationStartStopId\": 300000223878314,\r\n    \"OperationStartTime\": \"2026-05-24T14:00:00.873+00:00\",\r\n    \"OperationStopTime\": \"2026-05-24T15:00:00.873+00:00\",\r\n    \"OrganizationId\": 300000004156053,\r\n    // \"WoOperationId\": 204000,\r\n    \"WoProductSerialId\": null,\r\n    \"WorkOrderNumber\": \"WO_CNC_12226\",\r\n    \"OrganizationCode\": \"SMI1_CNC\",\r\n    \"SerialNumber\": null,\r\n    \"OperationSequenceNumber\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/operationStartStops",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "operationStartStops"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-25T10:33:35.000Z",
+      "updatedAt": "2026-05-25T10:33:35.000Z",
+      "uid": "29798274-10f1badc-4382-4113-b439-17b1198d91de"
+    }
+  ]
+}

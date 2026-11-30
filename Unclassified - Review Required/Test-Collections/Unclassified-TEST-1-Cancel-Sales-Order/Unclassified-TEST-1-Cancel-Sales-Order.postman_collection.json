@@ -1,0 +1,65 @@
+{
+  "info": {
+    "_postman_id": "96e24e98-2c53-4228-ba86-23b7ee6de0df",
+    "name": "TEST 1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-04-14T14:42:42.000Z",
+    "updatedAt": "2025-04-14T14:42:55.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-96e24e98-2c53-4228-ba86-23b7ee6de0df"
+  },
+  "item": [
+    {
+      "name": "Cancel Sales Order in Bulk",
+      "id": "a3f73bdc-5639-412e-994a-4b0a267f0197",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "x8As9?F#",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_IMPL",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"CanceledFlag\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/salesOrdersForOrderHub/{{OrderKey}}",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "salesOrdersForOrderHub",
+            "{{OrderKey}}"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-04-14T14:42:55.000Z",
+      "updatedAt": "2025-04-14T14:46:16.000Z",
+      "uid": "29798274-a3f73bdc-5639-412e-994a-4b0a267f0197"
+    }
+  ]
+}

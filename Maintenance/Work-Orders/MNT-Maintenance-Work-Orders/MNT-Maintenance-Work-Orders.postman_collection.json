@@ -1,0 +1,1135 @@
+{
+  "info": {
+    "_postman_id": "d3cbd930-5c31-4eaf-9512-5e4c17c08a21",
+    "name": "Maintenance Work Orders",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-09-08T09:19:46.000Z",
+    "updatedAt": "2025-12-12T09:52:24.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-d3cbd930-5c31-4eaf-9512-5e4c17c08a21"
+  },
+  "item": [
+    {
+      "name": "Complete WO Operation",
+      "id": "81dafde8-885c-46f1-9c28-6003f2a2bf1f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemCode\": \"OUCCS\",\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"OperationTransactionDetail\": [\r\n        {\r\n            \"OrganizationCode\": \"AQC\",\r\n            \"WoOperationSequenceNumber\": 10,\r\n            \"TransactionDate\": \"2025-09-08 01:00:49\",\r\n            \"TransactionNote\": \"REST Testing Maintenance Operation Txn\",\r\n            \"WorkOrderNumber\": \"AQC-25-14682\",\r\n            \"FromDispatchState\": \"READY\",\r\n            \"ToDispatchState\": \"COMPLETE\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceOperationTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceOperationTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-08T09:20:04.000Z",
+      "updatedAt": "2025-09-08T09:20:04.000Z",
+      "uid": "29798274-81dafde8-885c-46f1-9c28-6003f2a2bf1f"
+    },
+    {
+      "name": "Add Meter Reading in Work Order",
+      "id": "42b31869-0026-4865-9018-5ee2126701e5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"AssetNumber\": 100000013174264,\r\n    \"WorkOrderNumber\": \"AQC-25-14682\",\r\n    \"MeterCode\": \"MTR_READ\",\r\n    \"ReadingDate\": \"2025-09-08\",\r\n    \"ReadingTypeCode\": \"ORA_ABSOLUTE\",\r\n    \"MeterUsageCode\": \"ORA_ASSET\",\r\n    \"ReadingValue\": 1100,\r\n    \"Comments\": \"REST TEST\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/meterReadings",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "meterReadings"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-08T09:30:04.000Z",
+      "updatedAt": "2025-09-08T09:30:04.000Z",
+      "uid": "29798274-42b31869-0026-4865-9018-5ee2126701e5"
+    },
+    {
+      "name": "Corrective Maintenance Work Order (MR)",
+      "id": "35cb7e07-c477-4a72-8c09-d20bbb36843b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"WorkOrderNumber\": \"MR-01-0908\",\r\n\"WorkOrderTypeCode\":\"CORRECTIVE\",\r\n\"WorkOrderSubTypeCode\" : \"DCT_EMERGENCY\",\r\n\"WorkOrderDescription\": \"Issue Description\",\r\n\"AssetNumber\" :\"100000013172733\",\r\n\"WorkOrderPriority\": 2,\r\n\"OrganizationCode\":\"AQC\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-08T10:43:11.000Z",
+      "updatedAt": "2025-09-08T10:43:11.000Z",
+      "uid": "29798274-35cb7e07-c477-4a72-8c09-d20bbb36843b"
+    },
+    {
+      "name": "Preventive Maintenance Work Order",
+      "id": "79d089c1-09eb-43fe-b2b1-b8400c580654",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderNumber\": \"MR-03-1109\",\r\n    \"WorkOrderTypeCode\": \"PREVENTIVE\",\r\n    \"WorkOrderSubTypeCode\": \"DCT_EMERGENCY\",\r\n    \"WorkOrderDescription\": \"Issue Description\",\r\n    \"AssetNumber\": \"100000013172733\",\r\n    \"WorkOrderPriority\": 2,\r\n    \"OrganizationCode\": \"AQC\",\r\n    \"MntWorkDefinitionCode\": \"IDC Close Valve\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-11T06:55:30.000Z",
+      "updatedAt": "2025-09-11T06:55:37.000Z",
+      "uid": "29798274-79d089c1-09eb-43fe-b2b1-b8400c580654"
+    },
+    {
+      "name": "Add Operation (Without Code)",
+      "id": "8353c103-3059-4c9b-a849-93465e321ce6",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OperationSequenceNumber\": 30,\r\n    \"OperationName\": \"REST TEST1\",\r\n    \"CountPointOperationFlag\": \"Y\",\r\n    \"OperationType\": \"IN_HOUSE\",\r\n    \"WorkCenterCode\": \"IDC_WorkCenter\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000064094081/child/WorkOrderOperation",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000064094081",
+            "child",
+            "WorkOrderOperation"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-11T06:14:22.000Z",
+      "updatedAt": "2025-09-11T11:14:47.000Z",
+      "uid": "29798274-8353c103-3059-4c9b-a849-93465e321ce6"
+    },
+    {
+      "name": "Add Operation (With Code)",
+      "id": "0ba5478a-eb18-49f6-b35f-40cf2b46753b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OperationSequenceNumber\": 20,\r\n    \"StandardOperationCode\": \"Close Valve Status\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000064094081/child/WorkOrderOperation",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000064094081",
+            "child",
+            "WorkOrderOperation"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-11T06:51:42.000Z",
+      "updatedAt": "2025-09-11T06:55:34.000Z",
+      "uid": "29798274-0ba5478a-eb18-49f6-b35f-40cf2b46753b"
+    },
+    {
+      "name": "Associate Items to WO Operation",
+      "id": "5b7aa103-0889-461a-aa77-4b601d7e4df7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"InventoryItemNumber\": \"02-22-0022\",\r\n    \"Quantity\": \"1\",\r\n    \"MaterialSequenceNumber\": 50,\r\n    \"SupplyType\": \"3\",\r\n    \"SupplySubinventory\": \"IDC\",\r\n    \"RequiredDate\": \"2025-09-11T06:09:00+00:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000064094081/child/WorkOrderOperation/300000064094088/child/WorkOrderOperationMaterial",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000064094081",
+            "child",
+            "WorkOrderOperation",
+            "300000064094088",
+            "child",
+            "WorkOrderOperationMaterial"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-09-11T06:48:58.000Z",
+      "updatedAt": "2025-09-11T06:48:58.000Z",
+      "uid": "29798274-5b7aa103-0889-461a-aa77-4b601d7e4df7"
+    },
+    {
+      "name": "Get Maintenance Work Order",
+      "id": "1de1d099-2c52-4f55-b6a8-8f9f73002624",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/?q=WorkOrderNumber=DCT-WO-0001",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "WorkOrderNumber=DCT-WO-0001"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T07:32:09.000Z",
+      "updatedAt": "2025-11-03T07:32:09.000Z",
+      "uid": "29798274-1de1d099-2c52-4f55-b6a8-8f9f73002624"
+    },
+    {
+      "name": "Cancel Work Order",
+      "id": "3c83bdd1-c8f2-4ca6-8870-fb987cdb67dc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderStatusCode\": \"ORA_CANCELED\",\r\n    \"CanceledReason\": \"REST TEST\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000076813765",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000076813765"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "WorkOrderNumber=DCT-WO-0001",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T07:57:01.000Z",
+      "updatedAt": "2025-11-03T07:57:01.000Z",
+      "uid": "29798274-3c83bdd1-c8f2-4ca6-8870-fb987cdb67dc"
+    },
+    {
+      "name": "Release Work Order",
+      "id": "333eb8c4-0651-4aa1-87c6-a4266b082162",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderStatusCode\": \"ORA_RELEASED\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T09:59:17.000Z",
+      "updatedAt": "2025-11-03T09:59:17.000Z",
+      "uid": "29798274-333eb8c4-0651-4aa1-87c6-a4266b082162"
+    },
+    {
+      "name": "Unrelease Work Order",
+      "id": "649072ab-4d5d-43de-8e2e-6e5086527b93",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderStatusCode\": \"ORA_UNRELEASED\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T10:01:36.000Z",
+      "updatedAt": "2025-11-03T10:01:36.000Z",
+      "uid": "29798274-649072ab-4d5d-43de-8e2e-6e5086527b93"
+    },
+    {
+      "name": "Update one Material assigned at Work Order Operation",
+      "id": "2caa4b45-cdf7-44f1-a633-32d99a818a3a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SupplySubinventory\": \"Reuse\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897/child/WorkOrderOperation/300000085602638/child/WorkOrderOperationMaterial/300000085602658",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897",
+            "child",
+            "WorkOrderOperation",
+            "300000085602638",
+            "child",
+            "WorkOrderOperationMaterial",
+            "300000085602658"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T14:22:14.000Z",
+      "updatedAt": "2025-11-03T14:22:14.000Z",
+      "uid": "29798274-2caa4b45-cdf7-44f1-a633-32d99a818a3a"
+    },
+    {
+      "name": "Delete Assigned Item",
+      "id": "daa10c47-b9c2-4ec6-a069-eb993eb3fc65",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897/child/WorkOrderOperation/300000085602638/child/WorkOrderOperationMaterial/300000085602658",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897",
+            "child",
+            "WorkOrderOperation",
+            "300000085602638",
+            "child",
+            "WorkOrderOperationMaterial",
+            "300000085602658"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T14:29:37.000Z",
+      "updatedAt": "2025-11-03T14:29:37.000Z",
+      "uid": "29798274-daa10c47-b9c2-4ec6-a069-eb993eb3fc65"
+    },
+    {
+      "name": "Edit Work Order Standard Operation",
+      "id": "986a34a1-fc64-4954-8e79-405f877a544f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OperationName\": \"CD\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897/child/WorkOrderOperation/300000085602638",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897",
+            "child",
+            "WorkOrderOperation",
+            "300000085602638"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-03T14:37:27.000Z",
+      "updatedAt": "2025-11-03T14:37:27.000Z",
+      "uid": "29798274-986a34a1-fc64-4954-8e79-405f877a544f"
+    },
+    {
+      "name": "Edit Work Order Dffs",
+      "id": "dd5558eb-6f17-49f4-894b-34a7d2450a69",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderId\": 300000020298897,\r\n    \"belongsTo\": null,\r\n    \"AppointmentDate\": \"2024-11-02T00:00:00+00:00\",\r\n    \"CustomerContact\": null,\r\n    \"CustomerName\": null,\r\n    \"extworkorderid\": \"83619544773838\",\r\n    \"meterstatus\": \"CONNECTED\",\r\n    \"note\": null,\r\n    \"oldMeter\": null,\r\n    \"premiseid\": \"3990559603\",\r\n    \"replacementType\": null,\r\n    \"servicepointid\": \"353576996411\",\r\n    \"workdefinitioncode\": \"IDC Close Valve\",\r\n    \"idcComments\": null,\r\n    \"oldMeterSerialNumber\": null,\r\n    \"oldMeterReading\": null,\r\n    \"oldMeterReadingDate\": null,\r\n    \"newMeterReading\": null,\r\n    \"newMeterReadingDate\": null,\r\n    \"__FLEX_Context\": null,\r\n    \"__FLEX_Context_DisplayValue\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298897/child/WorkOrderDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298897",
+            "child",
+            "WorkOrderDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-04T05:19:44.000Z",
+      "updatedAt": "2025-11-04T05:19:44.000Z",
+      "uid": "29798274-dd5558eb-6f17-49f4-894b-34a7d2450a69"
+    },
+    {
+      "name": "Reschedule one Work Order",
+      "id": "de092edb-de1a-469e-af02-420a41bab0cc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"PlannedStartDate\": \"2024-11-27T07:55:00+00:00\",\r\n    \"PlannedCompletionDate\": \"2024-11-27T07:55:00+00:00\"\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000020298904",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000020298904"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "WorkOrderNumber=AQC-25-14572",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-04T06:03:06.000Z",
+      "updatedAt": "2025-11-04T06:03:06.000Z",
+      "uid": "29798274-de092edb-de1a-469e-af02-420a41bab0cc"
+    },
+    {
+      "name": "Complete One Operation (Without Backflush)",
+      "id": "67a751f0-d186-439e-b4a3-ca0bda8b08d1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemCode\": \"FUSION\",\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"OperationTransactionDetail\": [\r\n        {\r\n            \"OrganizationCode\": \"AQC\",\r\n            \"WoOperationSequenceNumber\": 10,\r\n            \"TransactionDate\": \"2025-11-01 01:00:49\",\r\n            \"TransactionNote\": \"REST Testing Maintenance VBCS\",\r\n            \"WorkOrderNumber\": \"AQC-25-14574\",\r\n            \"FromDispatchState\": \"READY\",\r\n            \"ToDispatchState\": \"COMPLETE\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceOperationTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceOperationTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-04T10:14:22.000Z",
+      "updatedAt": "2025-11-04T10:14:22.000Z",
+      "uid": "29798274-67a751f0-d186-439e-b4a3-ca0bda8b08d1"
+    },
+    {
+      "name": "Report Material Transaction in Work Order Operation",
+      "id": "3d27f48f-bae4-4376-994b-9c399464e359",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemCode\": \"FUSION\",\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"InterfaceBatchStatus\": \"VALID\",\r\n    \"MaterialTransactionDetail\": [\r\n        {\r\n            \"OrganizationCode\": \"AQC\",\r\n            \"SubinventoryCode\": \"IDC\",\r\n            \"Locator\": \"\",\r\n            \"TransactionDate\": \"2025-11-04 08:45:45\",\r\n            \"TransactionQuantity\": 1,\r\n            \"TransactionTypeCode\": \"MATERIAL_ISSUE\",\r\n            \"WoOperationSequenceNumber\": 10,\r\n            \"WorkOrderNumber\": \"AQC-25-14572\",\r\n            \"InventoryItemNumber\": \"02-24-0011\",\r\n            \"TransactionSerial\": [\r\n                {\r\n                    \"SerialNumber\": \"C-22068482\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceMaterialTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceMaterialTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-04T18:04:56.000Z",
+      "updatedAt": "2025-11-04T18:04:56.000Z",
+      "uid": "29798274-3d27f48f-bae4-4376-994b-9c399464e359"
+    },
+    {
+      "name": "Create Work Order (PPM)",
+      "id": "61bc4d39-6c94-44f3-9789-58d06c639b73",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WorkOrderNumber\": \"DCT-WO-0006\",\r\n    \"WorkOrderStatusCode\": \"ORA_RELEASED\",\r\n    \"WorkOrderTypeCode\": \"CORRECTIVE\",\r\n    \"WorkOrderSubTypeCode\": \"DCT_EMERGENCY\",\r\n    \"WorkOrderDescription\": \"PPM\",\r\n    \"MntWorkDefinitionCode\": \"OM-PPM-018\",\r\n    \"AssetNumber\": \"100000013172733\",\r\n    \"WorkOrderPriority\": 3,\r\n    \"OrganizationCode\": \"EMI\",\r\n    \"PlannedStartDate\": \"2025-12-11 10:30:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-13T07:38:12.000Z",
+      "updatedAt": "2026-03-06T09:52:32.000Z",
+      "uid": "29798274-61bc4d39-6c94-44f3-9789-58d06c639b73"
+    },
+    {
+      "name": "POST Assign one Item to Work Order Operation",
+      "id": "d48603a4-8ee1-41ea-aa9c-5071bfcef597",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"InventoryItemNumber\": \"02-22-0023\",\r\n    \"Quantity\": \"1\",\r\n    \"MaterialSequenceNumber\": 20,\r\n    \"SupplyType\": \"3\",\r\n    \"SupplySubinventory\": \"IDC\",\r\n    \"SupplyLocatorId\": 300000007726161,\r\n    \"RequiredDate\": \"2025-10-31T09:55:00+00:00\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenanceWorkOrders/300000091898583/child/WorkOrderOperation/300000092168243/child/WorkOrderOperationMaterial",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenanceWorkOrders",
+            "300000091898583",
+            "child",
+            "WorkOrderOperation",
+            "300000092168243",
+            "child",
+            "WorkOrderOperationMaterial"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-11-26T13:31:01.000Z",
+      "updatedAt": "2025-11-26T13:31:01.000Z",
+      "uid": "29798274-d48603a4-8ee1-41ea-aa9c-5071bfcef597"
+    },
+    {
+      "name": "Get On Hand Non Serial",
+      "id": "d0d5805a-c98d-4143-ae23-2e0c7ac66949",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?q=ItemNumber=04-15-0035;OrganizationCode=EMI;SubinventoryCode=Store A;Locator=24.E.0",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryOnhandBalances"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=04-15-0035;OrganizationCode=EMI;SubinventoryCode=Store A;Locator=24.E.0"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-12-12T09:52:24.000Z",
+      "updatedAt": "2025-12-12T09:52:24.000Z",
+      "uid": "29798274-d0d5805a-c98d-4143-ae23-2e0c7ac66949"
+    }
+  ]
+}

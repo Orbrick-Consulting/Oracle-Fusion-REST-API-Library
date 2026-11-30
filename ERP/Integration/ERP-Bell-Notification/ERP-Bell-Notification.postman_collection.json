@@ -1,0 +1,129 @@
+{
+  "info": {
+    "_postman_id": "74028f74-3689-4cf3-bc3b-34db1ec9e8b3",
+    "name": "Fusion Bell Notification",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-02-23T15:08:00.000Z",
+    "updatedAt": "2026-02-23T15:08:42.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-74028f74-3689-4cf3-bc3b-34db1ec9e8b3"
+  },
+  "item": [
+    {
+      "name": "Get GUID",
+      "id": "19662d02-d44a-464b-97df-cab9623631f3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Jan@#$2026HS",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "hcmsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "OnlyData",
+            "value": "true",
+            "type": "text"
+          },
+          {
+            "key": "fields",
+            "value": "GUID",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "{{fusion_host}}/hcmRestApi/resources/11.13.18.05/userAccounts?q=Username=rajdeep.bodar@ionios.io&fields=GUID",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "hcmRestApi",
+            "resources",
+            "11.13.18.05",
+            "userAccounts"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Username=rajdeep.bodar@ionios.io"
+            },
+            {
+              "key": "fields",
+              "value": "GUID"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-02-23T15:08:11.000Z",
+      "updatedAt": "2026-02-23T15:08:11.000Z",
+      "uid": "29798274-19662d02-d44a-464b-97df-cab9623631f3"
+    },
+    {
+      "name": "Create Notification",
+      "id": "87e6f8d9-5eec-45f4-881c-4ccb780838fb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@2025",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Rajdeep.Bodar@ionios.io",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"UserGUID\": \"1D8A03F3A07AB83DE063710512AC80E4\",\r\n    \"MessageSummary\": \"Work Order 0010011 needs your attention\",\r\n    \"Status\": \"UNREAD\",\r\n    \"TaskDetailsAvailableFlag\": \"true\",\r\n    \"TaskDisplayURL\": \"{{fusion_host}}/fscmUI/redwood/main-home/main/main-home?\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/atkPopupItems/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "atkPopupItems",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-02-23T15:08:42.000Z",
+      "updatedAt": "2026-02-23T15:08:42.000Z",
+      "uid": "29798274-87e6f8d9-5eec-45f4-881c-4ccb780838fb"
+    }
+  ]
+}

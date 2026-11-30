@@ -1,0 +1,217 @@
+{
+  "info": {
+    "_postman_id": "0e5ac34b-8195-455c-9993-e1b7ed7d1432",
+    "name": "Manufacturing WO Operation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2026-05-20T12:11:00.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-0e5ac34b-8195-455c-9993-e1b7ed7d1432"
+  },
+  "item": [
+    {
+      "name": "Operation Reversal",
+      "id": "1ad8b3ed-91ca-492b-88ef-806dac51f8e9",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Evosys@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Paras760021@mastek.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"SourceSystemType\": \"EXTERNAL\",\r\n  \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n  \"OperationTransactionDetail\": [\r\n    {\r\n      \"TransactionLot\": [\r\n        {\r\n          \"TransactionQuantity\": \"5\",\r\n          \"LotExpirationDate\": \"2023-06-27T00:00:00.108+00:00\",\r\n          \"LotNumber\": \"LOT160049\"\r\n        }\r\n      ],\r\n      \"CompletionLocator\": \"\",\r\n      \"ComplSubinventoryCode\": \"Completed\",\r\n      \"OperationTransactionDFF\": [\r\n        {\r\n          \"mobileApplicationUser\": \"prodware\"\r\n        }\r\n      ],\r\n      \"TransactionQuantity\": \"5\",\r\n      \"WorkOrderNumber\": \"WO-001-1001\",\r\n      \"OrganizationCode\": \"001\",\r\n      \"WoOperationSequenceNumber\": \"20\",\r\n      \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n      \"TransactionUnitOfMeasure\": \"Each\",\r\n      \"ToDispatchState\": \"READY\",\r\n      \"FromDispatchState\": \"COMPLETE\"\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/operationTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "operationTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-1ad8b3ed-91ca-492b-88ef-806dac51f8e9"
+    },
+    {
+      "name": "Operation Reversal",
+      "id": "469e04c3-6939-4936-8602-90131c3b2737",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Evo.user",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"SourceSystemType\": \"EXTERNAL\",\r\n  \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n  \"OperationTransactionDetail\": [\r\n    {\r\n      \"OperationTransactionDFF\": [\r\n        {\r\n          \"mobileApplicationUser\": \"AASAWARI\"\r\n        }\r\n      ],\r\n      \"TransactionQuantity\": \"46966\",\r\n      \"WorkOrderNumber\": \"U1O-104822\",\r\n      \"OrganizationCode\": \"U1O\",\r\n      \"WoOperationSequenceNumber\": \"20\",\r\n      \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n      \"TransactionUnitOfMeasure\": \"Vials\",\r\n      \"ToDispatchState\": \"READY\",\r\n      \"FromDispatchState\": \"COMPLETE\"\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/operationTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "operationTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-469e04c3-6939-4936-8602-90131c3b2737"
+    },
+    {
+      "name": "Material Reversal",
+      "id": "1d09eeaa-2a3e-46a7-8836-f95ade6a18ae",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Evo.user",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"MaterialTransactionDetail\": [\r\n    {\r\n      \"InventoryItemNumber\": \"400952\",\r\n      \"TransactionUnitOfMeasure\": \"Vials\",\r\n      \"SubinventoryCode\": \"U1-FG\",\r\n      \"TransactionLot\": [\r\n        {\r\n          \"TransactionQuantity\": \"46966\",\r\n          \"LotExpirationDate\": \"2025-04-30\",\r\n          \"LotNumber\": \"U1O-104822\"\r\n        }\r\n      ],\r\n      \"Locator\": \"QA REL...\",\r\n      \"TransactionQuantity\": \"46966\",\r\n      \"WorkOrderNumber\": \"U1O-104822\",\r\n      \"TransactionTypeCode\": \"PRODUCT_RETURN\",\r\n      \"OrganizationCode\": \"U1O\",\r\n      \"WoOperationSequenceNumber\": \"30\",\r\n      \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n      \"OutputTypeCode\": \"PRODUCT\"\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/materialTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "materialTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-1d09eeaa-2a3e-46a7-8836-f95ade6a18ae"
+    },
+    {
+      "name": "Operation Completion",
+      "id": "a16e56fb-e351-4461-bda7-62b5be33e9b8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@321",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "wasim@orbrick.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"OperationTransactionDetail\": [\r\n        {\r\n            \"SourceSystemCode\": \"FUSION_MOBILE\",\r\n            \"OrganizationCode\": \"TMCAIB\",\r\n            \"TransactionDate\": \"2026-05-20T11:50:30+00:00\",\r\n            \"TransactionQuantity\": 1,\r\n            \"TransactionUnitOfMeasure\": \"Each\",\r\n            \"WoOperationSequenceNumber\": 10,\r\n            \"WorkOrderNumber\": \"RN1000\",\r\n            \"FromDispatchState\": \"READY\",\r\n            \"ToDispatchState\": \"COMPLETE\",\r\n            \"TransactionSerial\": [\r\n                {\r\n                    \"SerialNumber\": \"00101\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/operationTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "operationTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-05-20T12:11:00.000Z",
+      "updatedAt": "2026-05-20T12:11:00.000Z",
+      "uid": "29798274-a16e56fb-e351-4461-bda7-62b5be33e9b8"
+    }
+  ]
+}

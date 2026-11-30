@@ -1,0 +1,170 @@
+{
+  "info": {
+    "_postman_id": "775fa46d-e54c-4933-9441-2645ee04d973",
+    "name": "Work Confirmation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-07-16T10:20:30.000Z",
+    "updatedAt": "2025-07-16T10:23:29.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-775fa46d-e54c-4933-9441-2645ee04d973"
+  },
+  "item": [
+    {
+      "name": "Create Work Confirmation",
+      "id": "9d0c5940-bdb4-4b73-9f93-f97131af516d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    //\"POHeaderId\": 300100549056643,\r\n    \"OrderNumber\": \"EDC-PO-25-00029\",\r\n  //  \"SoldToLegalEntityId\": 204,\r\n    \"SoldToLegalEntity\": \"Emirates District Cooling (EMICOOL) L.L.C\",\r\n    \"PeriodStartDate\": \"2025-01-01\",\r\n    \"PeriodEndDate\": \"2025-01-30\",\r\n    \"WorkConfirmationRequestDate\": \"2025-06-15\",\r\n    \"Comments\": \"Sample Work Confirmation\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workConfirmations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workConfirmations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-16T10:20:40.000Z",
+      "updatedAt": "2025-07-16T10:20:40.000Z",
+      "uid": "29798274-9d0c5940-bdb4-4b73-9f93-f97131af516d"
+    },
+    {
+      "name": "Create Work Confirmation Line",
+      "id": "f12251b2-15fb-4740-9782-18e05ae7be53",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"POLineNumber\": 1,\r\n    \"POScheduleNumber\": 1,\r\n    \"Amount\": 5000\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workConfirmations/300000024820647/child/lines",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workConfirmations",
+            "300000024820647",
+            "child",
+            "lines"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-16T10:22:30.000Z",
+      "updatedAt": "2025-07-16T10:22:30.000Z",
+      "uid": "29798274-f12251b2-15fb-4740-9782-18e05ae7be53"
+    },
+    {
+      "name": "Submit Work Confirmation",
+      "id": "5631e80e-16b4-4a39-bc07-ad6074f97e73",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workConfirmations/300000024820647/action/submit",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workConfirmations",
+            "300000024820647",
+            "action",
+            "submit"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-07-16T10:23:29.000Z",
+      "updatedAt": "2025-07-16T10:23:29.000Z",
+      "uid": "29798274-5631e80e-16b4-4a39-bc07-ad6074f97e73"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "info": {
+    "_postman_id": "fbb76b05-614f-40a6-b14f-47c38828cdd0",
+    "name": "Price List",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-fbb76b05-614f-40a6-b14f-47c38828cdd0"
+  },
+  "item": [
+    {
+      "name": "Get Price List",
+      "id": "5a1d5b97-8c26-4ee3-aa2c-33af0c0884f3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "EVO.SCM",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2022",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/priceLists/300000189657051/child/items/300000189377565/child/charges",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "priceLists",
+            "300000189657051",
+            "child",
+            "items",
+            "300000189377565",
+            "child",
+            "charges"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-5a1d5b97-8c26-4ee3-aa2c-33af0c0884f3"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/priceLists/300000189622448/child/items/",
+      "id": "246e1e12-80ee-4fd8-9fd8-44077793b100",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "EVO.SCM",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2022",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/priceLists/300000189622448/child/items/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "priceLists",
+            "300000189622448",
+            "child",
+            "items",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-246e1e12-80ee-4fd8-9fd8-44077793b100"
+    }
+  ]
+}

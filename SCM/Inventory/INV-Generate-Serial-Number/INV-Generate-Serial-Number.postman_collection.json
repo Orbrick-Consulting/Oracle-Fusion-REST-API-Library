@@ -1,0 +1,258 @@
+{
+  "info": {
+    "_postman_id": "2d36c529-7434-45e3-90ee-0feda4c93c7d",
+    "name": "Generate Serial Number",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-2d36c529-7434-45e3-90ee-0feda4c93c7d"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/generateSerialNumbers",
+      "id": "2e734040-4717-48ae-8ffc-b28586462c20",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationId\": 300000004819449,\r\n    \"ItemNumber\": \"7900007568\",\r\n\"NumberOfSerials\": 11\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/generateSerialNumbers",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "generateSerialNumbers"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-2e734040-4717-48ae-8ffc-b28586462c20"
+    },
+    {
+      "name": "Get Serial Number",
+      "id": "83a77ada-9dd8-4d6c-bf1d-b22334c8b6b7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/?q=OrganizationCode=HSC154;SerialNumber=PH151-05877",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrganizationCode=HSC154;SerialNumber=PH151-05877"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-83a77ada-9dd8-4d6c-bf1d-b22334c8b6b7"
+    },
+    {
+      "name": "Get Serial Number DFF",
+      "id": "06f4c4c0-c50f-4def-bdfd-f39aadd69e9b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/00030000000EACED00057708000110D931B84A8F0000000EACED0005770800005AF31100BC8C0000000B50483135312D3035383737/child/serialStandardDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            "00030000000EACED00057708000110D931B84A8F0000000EACED0005770800005AF31100BC8C0000000B50483135312D3035383737",
+            "child",
+            "serialStandardDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-06f4c4c0-c50f-4def-bdfd-f39aadd69e9b"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/?q=ItemNumber=ZAMIL KRZ 60-71050730;OrganizationCode=HSC151",
+      "id": "cef5abd3-79d2-4989-aee4-c4aacc908b67",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/?q=ItemNumber=ZAMIL KRZ 60-71050730;OrganizationCode=HSC151",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=ZAMIL KRZ 60-71050730;OrganizationCode=HSC151"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-cef5abd3-79d2-4989-aee4-c4aacc908b67"
+    },
+    {
+      "name": "Generate Serial Number",
+      "id": "d666fa69-827a-4653-a244-9c7382c6c096",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationCode\": \"HSC154\",\r\n    \"ItemNumber\": \"ZAMIL KRZ 60-71050730\",\r\n    \"SerialNumber\": \"MGGVB0015M147566511\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-d666fa69-827a-4653-a244-9c7382c6c096"
+    }
+  ]
+}

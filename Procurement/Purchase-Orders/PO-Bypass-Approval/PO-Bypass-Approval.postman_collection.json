@@ -1,0 +1,127 @@
+{
+  "info": {
+    "_postman_id": "89c12cd2-de5a-455b-b0f9-76243fa2a1b8",
+    "name": "PO Bypass Approval",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-10-30T12:15:40.000Z",
+    "updatedAt": "2023-10-30T12:15:53.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-89c12cd2-de5a-455b-b0f9-76243fa2a1b8"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseOrders/?q=OrderNumber=HSA-PO-15046",
+      "id": "7a7e6492-f666-4c27-89d5-c6f27352cbf3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseOrders/?q=OrderNumber=HSA-PO-15046",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseOrders",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrderNumber=HSA-PO-15046"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-10-30T12:15:45.000Z",
+      "updatedAt": "2023-10-30T12:15:45.000Z",
+      "uid": "29798274-7a7e6492-f666-4c27-89d5-c6f27352cbf3"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseOrders/300001070904206",
+      "id": "ebdc1ff2-7397-4418-a18b-2085310241c1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.action+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"submit\",\r\n  \"parameters\": [\r\n    {\r\n      \"bypassApprovalsFlag\": \"true\"\r\n    }\r\n  ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/purchaseOrders/300001070904206",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "purchaseOrders",
+            "300001070904206"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-10-30T12:15:53.000Z",
+      "updatedAt": "2023-10-30T12:15:53.000Z",
+      "uid": "29798274-ebdc1ff2-7397-4418-a18b-2085310241c1"
+    }
+  ]
+}

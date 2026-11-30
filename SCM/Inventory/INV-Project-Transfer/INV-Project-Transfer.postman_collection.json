@@ -1,0 +1,166 @@
+{
+  "info": {
+    "_postman_id": "be340ed4-51d0-408c-acb0-d6d80a8b7b13",
+    "name": "Project Transfer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-be340ed4-51d0-408c-acb0-d6d80a8b7b13"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+      "id": "75444ba2-e813-4a8b-b397-592f793b4eda",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationName\": \"Insulation Saudi Preinsulated Pipes Industries MFG\",\r\n    \"TransactionTypeName\": \"Project Transfer\",\r\n    \"ItemNumber\": \"129010005\",\r\n    \"TransactionQuantity\": \"10\",\r\n    \"TransactionUnitOfMeasure\": \"Each\",\r\n    \"TransactionDate\": \"2022-06-10T00:00:00Z\",\r\n    \"SubinventoryCode\": \"RM\",\r\n    \"SourceCode\": \"RM\",\r\n    \"TransactionMode\": \"1\",\r\n    \"SourceHeaderId\": \"54729203\",\r\n    \"SourceLineId\": \"151627\",\r\n    \"TransferInvProject\": \"SPPI001\",\r\n    \"TransferInvTask\": \"Test001\",\r\n    \"UseCurrentCostFlag\": \"true\",\r\n    \"TransferOrganizationName\": \"Insulation Saudi Preinsulated Pipes Industries MFG\",\r\n    \"TransferSubinventory\": \"RM\",\r\n    \"lots\": [\r\n        {\r\n            \"LotNumber\": \"ISP615-762023\",\r\n            \"TransactionQuantity\": \"10\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-75444ba2-e813-4a8b-b397-592f793b4eda"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+      "id": "9c7f9784-a7d9-4dff-86a2-d4ed5a93be8b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"OrganizationName\": \"Insulation Saudi Preinsulated Pipes Industries Mfg\",\r\n\"TransactionTypeName\": \"Project Transfer\",\r\n\"TransactionActionName\": \"Project Transfer\",\r\n\"TransactionSourceTypeName\":\"Inventory\",\r\n\"ItemNumber\": \"109010007\",\r\n\"TransactionQuantity\": \"20\",\r\n\"TransactionUnitOfMeasure\": \"Each\",\r\n\"TransactionDate\": \"2022-07-28T00:00:00Z\",\r\n\"SubinventoryCode\": \"RM\",\r\n\"SourceCode\": \"RM\",\r\n\"TransactionMode\": \"1\",\r\n\"SourceHeaderId\": \"5416379203\",\r\n\"SourceLineId\": \"15462224\",\r\n\"TransferInvProject\": null,\r\n\"TransferInvTask\": null,\r\n\"UseCurrentCostFlag\": \"Y\",\r\n\"TransferOrganizationName\": \"Insulation Saudi Preinsulated Pipes Industries Mfg\",\r\n\"TransferSubinventory\": \"RM\",\r\n\"lots\": [\r\n{\r\n\"LotNumber\": \"ISP-17-2\",\r\n\"TransactionQuantity\": \"20\"\r\n}\r\n],\r\n\"trackingAttributesDFF\": [\r\n{\r\n\"projectId_Display\": \"SPPI016\",\r\n\"taskId_Display\": \"10401\"\r\n}\r\n]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-9c7f9784-a7d9-4dff-86a2-d4ed5a93be8b"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+      "id": "00acd016-4f11-4db4-be56-89c5f68a0b82",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationId\": \"300000775698785\",\r\n    \"TransactionTypeName\": \"Project Transfer\",\r\n    \"ItemNumber\": \"146710032\",\r\n    \"TransactionQuantity\": \"1\",\r\n    \"TransactionUnitOfMeasure\": \"Each\",\r\n    \"TransactionDate\": \"2023-07-20T00:00:00Z\",\r\n    \"dFFs\": [\r\n        {\r\n            \"mobileApplicationUser\": \"KUSHAL\"\r\n        }\r\n    ],\r\n    \"SubinventoryCode\": \"RM\",\r\n    \"SourceCode\": \"RM\",\r\n    \"TransactionMode\": \"1\",\r\n    \"SourceHeaderId\": \"54729203\",\r\n    \"SourceLineId\": \"151627\",\r\n    \"TransferInvProject\": \"SQ-6408\",\r\n    \"TransferInvTask\": \"44648\",\r\n    \"UseCurrentCostFlag\": \"true\",\r\n    \"TransferSubinventory\": \"RM\",\r\n    \"lots\": [\r\n        {\r\n            \"LotNumber\": \"ISP615-1000520\",\r\n            \"TransactionQuantity\": \"1\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-00acd016-4f11-4db4-be56-89c5f68a0b82"
+    }
+  ]
+}

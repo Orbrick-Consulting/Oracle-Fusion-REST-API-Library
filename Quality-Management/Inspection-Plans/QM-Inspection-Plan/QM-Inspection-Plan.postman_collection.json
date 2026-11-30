@@ -1,0 +1,190 @@
+{
+  "info": {
+    "_postman_id": "fb25902c-a4f4-4729-9a08-c36986d76a6e",
+    "name": "Inspection Plan",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-fb25902c-a4f4-4729-9a08-c36986d76a6e"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "57bd2013-33d3-47c8-9f6b-5765e4b19af3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-57bd2013-33d3-47c8-9f6b-5765e4b19af3"
+    },
+    {
+      "name": "Inspection Plan",
+      "id": "40966598-ca8f-4c4a-b041-7c1467531d3e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"Name\": \"{{Name}}\",\r\n    \"Type\": \"{{Type}}\",\r\n    \"OrganizationCode\": \"{{OrganizationCode}}\",\r\n    \"CatalogName\": \"{{CatalogName}}\",\r\n    \"CategoryId\": {{CategoryId}},\r\n    \"VersionNumber\": {{VersionNumber}},\r\n    \"EffectiveStartDate\": \"{{EffectiveStartDate}}\",\r\n    \"Status\": \"{{Status}}\",\r\n    \"InspectionLevelName\": \"{{InspectionLevelName}}\",\r\n    \"OptionalFlag\": \"{{OptionalFlag}}\",\r\n    \"Owner\": \"{{Owner}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inspectionPlans",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inspectionPlans"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-40966598-ca8f-4c4a-b041-7c1467531d3e"
+    },
+    {
+      "name": "Inspection Specifications",
+      "id": "2a6e15cb-6f84-4f45-bc8d-b68ce5cce50f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"UserSequence\": {{UserSequence}},\r\n    \"CharacteristicName\": \"{{CharacteristicName}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inspectionPlans/{{InspectionPlanId}}/child/specifications",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inspectionPlans",
+            "{{InspectionPlanId}}",
+            "child",
+            "specifications"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-2a6e15cb-6f84-4f45-bc8d-b68ce5cce50f"
+    },
+    {
+      "name": "Inspection Criteria",
+      "id": "229043ad-ac10-4f8a-ae26-076e1e3548ec",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"DocumentType\": \"{{DocumentType}}\",\r\n    \"SourceOrganization\": {{SourceOrganization}},\r\n    \"EnabledFlag\": \"{{EnabledFlag}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inspectionPlans/{{InspectionPlanId}}/child/criteria",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inspectionPlans",
+            "{{InspectionPlanId}}",
+            "child",
+            "criteria"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-229043ad-ac10-4f8a-ae26-076e1e3548ec"
+    }
+  ]
+}

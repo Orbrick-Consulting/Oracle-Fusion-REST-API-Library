@@ -1,0 +1,107 @@
+{
+  "info": {
+    "_postman_id": "2f3149d7-276b-43c0-812e-85637b3fe32f",
+    "name": "CPQ",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-10-05T13:57:58.000Z",
+    "updatedAt": "2026-10-06T09:47:56.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-2f3149d7-276b-43c0-812e-85637b3fe32f"
+  },
+  "item": [
+    {
+      "name": "Get Product Family",
+      "id": "44b25b15-416c-42f4-96d8-31559ec5c4f2",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "Admin.Orbrick",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "jEsDHSS]7e",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://cpqzactest1.bigmachines.com/rest/v19/productFamilies",
+          "protocol": "https",
+          "host": [
+            "cpqzactest1",
+            "bigmachines",
+            "com"
+          ],
+          "path": [
+            "rest",
+            "v19",
+            "productFamilies"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-10-05T13:58:08.000Z",
+      "updatedAt": "2026-10-05T13:58:08.000Z",
+      "uid": "29798274-44b25b15-416c-42f4-96d8-31559ec5c4f2"
+    },
+    {
+      "name": "Get Data Tables",
+      "id": "b78d8e28-3227-4407-973f-8bea0bb4356e",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "Admin.Orbrick",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "jEsDHSS]7e",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://cpqzactest1.bigmachines.com/rest/v19/datatables",
+          "protocol": "https",
+          "host": [
+            "cpqzactest1",
+            "bigmachines",
+            "com"
+          ],
+          "path": [
+            "rest",
+            "v19",
+            "datatables"
+          ],
+          "query": [
+            {
+              "key": "onlyData",
+              "value": "true",
+              "disabled": true
+            },
+            {
+              "key": "fields",
+              "value": "name",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-10-06T09:47:56.000Z",
+      "updatedAt": "2026-10-06T09:47:56.000Z",
+      "uid": "29798274-b78d8e28-3227-4407-973f-8bea0bb4356e"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "b1be5351-5321-4bdf-99c9-cee46d9c80ba",
+    "name": "Direct Organization Transfer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-09-14T11:52:38.000Z",
+    "updatedAt": "2024-09-14T11:52:40.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-b1be5351-5321-4bdf-99c9-cee46d9c80ba"
+  },
+  "item": [
+    {
+      "name": "Create Direct Org Transfer",
+      "id": "655a96dd-bc94-4b59-a40c-f11207dc32fb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OrganizationName\": \"Aquacool\",\r\n    \"ItemNumber\": \"02-22-0017\",\r\n    \"SubinventoryCode\": \"IDC\",\r\n    \"LocatorName\": \"0.0.0\",\r\n    \"TransactionTypeName\": \"Direct Organization Transfer\",\r\n    \"TransactionUnitOfMeasure\": \"Each\",\r\n    \"TransactionQuantity\": \"1\",\r\n    \"SourceCode\": \"348001\",\r\n    \"SourceLineId\": \"01\",\r\n    \"SourceHeaderId\": \"001\",\r\n    \"TransactionMode\": 1,\r\n    \"TransactionDate\": \"2024-09-14\",\r\n    \"TransactionSourceTypeId\": 1100101,\r\n    \"TransactionActionId\": 326,\r\n    \"TransferSubinventory\": \"IDC\",\r\n    \"TransferOrganizationName\": \"Emicool Plus Cooling\",\r\n    \"serials\": [\r\n        {\r\n            \"FmSerialNumber\": \"80966147\",\r\n            \"ToSerialNumber\": \"80966147\"\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryStagedTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryStagedTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-14T11:52:40.000Z",
+      "updatedAt": "2024-09-14T11:52:40.000Z",
+      "uid": "29798274-655a96dd-bc94-4b59-a40c-f11207dc32fb"
+    }
+  ]
+}

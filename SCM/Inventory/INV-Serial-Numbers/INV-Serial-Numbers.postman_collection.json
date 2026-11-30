@@ -1,0 +1,163 @@
+{
+  "info": {
+    "_postman_id": "57a8414d-b5ce-4d2d-8362-fcb95297e680",
+    "name": "Serial Numbers EMICOOL",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-08-23T07:04:42.000Z",
+    "updatedAt": "2024-08-23T09:23:20.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-57a8414d-b5ce-4d2d-8362-fcb95297e680"
+  },
+  "item": [
+    {
+      "name": "Get Serial Number Test",
+      "id": "ad3186bc-b255-4a89-8b31-2a2fb1db7cea",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/?q=SerialNumber=85086205",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "SerialNumber=85086205"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-23T07:04:49.000Z",
+      "updatedAt": "2024-08-23T07:04:49.000Z",
+      "uid": "29798274-ad3186bc-b255-4a89-8b31-2a2fb1db7cea"
+    },
+    {
+      "name": "Get Serial Number DFFs Test",
+      "id": "1eac9eca-7b63-4d1f-98e9-1213ce3d8c54",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/00030000000EACED00057708000110D931E5475F0000000EACED0005770800005AF310E22ACE000000083835303836323035/child/serialStandardDFF/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            "00030000000EACED00057708000110D931E5475F0000000EACED0005770800005AF310E22ACE000000083835303836323035",
+            "child",
+            "serialStandardDFF",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-23T07:05:08.000Z",
+      "updatedAt": "2024-08-23T07:05:08.000Z",
+      "uid": "29798274-1eac9eca-7b63-4d1f-98e9-1213ce3d8c54"
+    },
+    {
+      "name": "PATCH Warranty Update on Serial Number",
+      "id": "26bc0699-64c1-4eb0-bcd6-e697c8dc2835",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"warranty\": \"2025-12-28\",\r\n    \"__FLEX_Context\": null,\r\n    \"__FLEX_Context_DisplayValue\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryItemSerialNumbers/00030000000EACED00057708000110D931E5475F0000000EACED0005770800005AF310E22ACE000000083835303836323139/child/serialStandardDFF/00030000000EACED0005770800005AF310E22ACE0000000838353038363231390000000EACED00057708000110D931E5475F",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryItemSerialNumbers",
+            "00030000000EACED00057708000110D931E5475F0000000EACED0005770800005AF310E22ACE000000083835303836323139",
+            "child",
+            "serialStandardDFF",
+            "00030000000EACED0005770800005AF310E22ACE0000000838353038363231390000000EACED00057708000110D931E5475F"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-08-23T09:23:20.000Z",
+      "updatedAt": "2024-08-23T09:23:20.000Z",
+      "uid": "29798274-26bc0699-64c1-4eb0-bcd6-e697c8dc2835"
+    }
+  ]
+}

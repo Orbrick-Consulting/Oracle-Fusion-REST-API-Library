@@ -1,0 +1,525 @@
+{
+  "info": {
+    "_postman_id": "0f2d3388-89ca-486c-afb9-08756f09877c",
+    "name": "Item PIM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2026-04-21T09:25:50.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-0f2d3388-89ca-486c-afb9-08756f09877c"
+  },
+  "item": [
+    {
+      "name": "Get Item",
+      "id": "4c436937-674c-4394-91a2-cdd9046f5ded",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsLOV/?q=ItemNumber=IJP-29012315536",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsLOV",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=IJP-29012315536"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-4c436937-674c-4394-91a2-cdd9046f5ded"
+    },
+    {
+      "name": "Item Eff Update",
+      "id": "4a2a6862-a17e-43c4-9d52-0ff81ebb645d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ContextCode\": \"Applied Specification- 1A\",\r\n    // \"EffLineId\": 300004020545314,\r\n    // \"InventoryItemId\": 300004020545304,\r\n    // \"OrganizationId\": 300000004531047,\r\n    // \"CategoryCode\": \"HVAC_Finished_Goods_Applied\",\r\n    // \"RaiseEvent\": \"Y\",\r\n    // \"IsPersistentAttributeUpdated\": \"false\",\r\n    // \"IsAddedToChildEntitiesMap\": \"false\",\r\n    // \"IsImportCase\": \"false\",\r\n    // \"BulkloadRecCreated\": null,\r\n    // \"StageIntfTableUniqueId\": null,\r\n    // \"RequestId\": null,\r\n    // \"labelType\": null,\r\n    // \"RedLinelabelType\": null,\r\n    // \"unitType\": null,\r\n    // \"RedLineunitType\": null,\r\n    // \"refrigerantType\": null,\r\n    // \"RedLinerefrigerantType\": null,\r\n     \"refrigerant1\": \"Ref1\",\r\n    // \"RedLinerefrigerant1\": null,\r\n     \"refrigerant2\": \"Ref2\",\r\n    // \"RedLinerefrigerant2\": null,\r\n    // \"compressorVoltage\": null,\r\n    // \"RedLinecompressorVoltage\": null,\r\n    // \"compressor1Fla\": null,\r\n    // \"RedLinecompressor1Fla\": null,\r\n    // \"compressor1LraQty\": null,\r\n    // \"RedLinecompressor1LraQty\": null,\r\n    // \"compressor2Fla\": null,\r\n    // \"RedLinecompressor2Fla\": null,\r\n    // \"compressor2LraQty\": null,\r\n    // \"RedLinecompressor2LraQty\": null,\r\n    // \"mca\": null,\r\n    // \"RedLinemca\": null,\r\n    // \"mocp\": null,\r\n    // \"RedLinemocp\": null,\r\n    // \"t1Capacity\": null,\r\n    // \"RedLinet1Capacity\": null,\r\n    // \"t1PowerInput\": null,\r\n    // \"RedLinet1PowerInput\": null,\r\n    // \"t1CurrentInput\": null,\r\n    // \"RedLinet1CurrentInput\": null,\r\n    // \"t1Eer\": null,\r\n    // \"RedLinet1Eer\": null,\r\n    // \"oilHeaterType1Kw\": null,\r\n    // \"RedLineoilHeaterType1Kw\": null,\r\n    // \"oilHeaterType2Kw\": null,\r\n    // \"RedLineoilHeaterType2Kw\": null,\r\n    // \"fmVoltage\": null,\r\n    // \"RedLinefmVoltage\": null,\r\n    // \"fmFla\": null,\r\n    // \"RedLinefmFla\": null,\r\n    // \"fmLra\": null,\r\n    // \"RedLinefmLra\": null,\r\n    // \"fmHp\": null,\r\n    // \"RedLinefmHp\": null,\r\n    // \"fmKw\": null,\r\n    // \"RedLinefmKw\": null,\r\n    // \"heaterVoltage\": null,\r\n    // \"RedLineheaterVoltage\": null,\r\n    // \"heaterKw\": null,\r\n    // \"RedLineheaterKw\": null,\r\n    // \"heater\": null,\r\n    // \"RedLineheater\": null,\r\n    // \"designPressureHs\": null,\r\n    // \"RedLinedesignPressureHs\": null,\r\n    // \"designPressureLs\": null,\r\n    // \"RedLinedesignPressureLs\": null,\r\n    // \"t3Capacity\": null,\r\n    // \"RedLinet3Capacity\": null,\r\n    // \"t3PowerInput\": null,\r\n    // \"RedLinet3PowerInput\": null,\r\n    // \"t3CurrentInput\": null,\r\n    // \"RedLinet3CurrentInput\": null,\r\n    // \"t3Eer\": null,\r\n    // \"RedLinet3Eer\": null,\r\n    // \"controlVoltage\": null,\r\n    // \"RedLinecontrolVoltage\": null,\r\n    // \"bmVoltage\": null,\r\n    // \"RedLinebmVoltage\": null,\r\n    // \"bmFla\": null,\r\n    // \"RedLinebmFla\": null,\r\n    // \"bmLra\": null,\r\n    // \"RedLinebmLra\": null,\r\n    // \"bmHp\": null,\r\n    // \"RedLinebmHp\": null,\r\n    // \"bmKw\": null,\r\n    // \"RedLinebmKw\": null,\r\n    // \"unitSupplyVolt\": null,\r\n    // \"RedLineunitSupplyVolt\": null,\r\n    // \"annualEnergyConsumption\": null,\r\n    // \"RedLineannualEnergyConsumption\": null,\r\n    // \"dummy\": \"No\",\r\n    // \"RedLinedummy\": null,\r\n    \"TransAttrVLContextInitialized\": \"Y\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E3670000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E3670000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E367/child/AppliedSpecification1a/300004020545314",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E3670000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E3670000000EACED00057708000110DA211367180000000EACED00057708000110D931B3E367",
+            "child",
+            "AppliedSpecification1a",
+            "300004020545314"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-03-20T06:41:53.000Z",
+      "updatedAt": "2026-03-20T06:41:53.000Z",
+      "uid": "29798274-4a2a6862-a17e-43c4-9d52-0ff81ebb645d"
+    },
+    {
+      "name": "AHU Specification 1",
+      "id": "82e59478-5885-4fbf-b6dd-da16bacf705a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"labelType\": null,\r\n    \"unitType\": null,\r\n    \"refrigerantType\": null,\r\n    \"refrigerant1\": 1,\r\n    \"refrigerant2\": 2,\r\n    \"compressorVoltage\": 3,\r\n    \"compressor1Fla\": 4,\r\n    \"compressor1LraQty\": 5,\r\n    \"compressor2Fla\": 6,\r\n    \"compressor2LraQty\": 7,\r\n    \"mca\": 8,\r\n    \"mocp\": 9,\r\n    \"t1Capacity\": 10,\r\n    \"t1PowerInput\": 11,\r\n    \"t1CurrentInput\": 12,\r\n    \"t1Eer\": 13,\r\n    \"oilHeaterType1Kw\": 14,\r\n    \"fmVoltage\": 15,\r\n    \"fmFla\": 16,\r\n    \"fmLra\": 17,\r\n    \"fmHp\": 18,\r\n    \"fmKw\": 19,\r\n    \"heaterVoltage\": 20,\r\n    \"heaterKw\": 21,\r\n    \"heater\": 22,\r\n    \"designPressureHs\": 23,\r\n    \"designPressureLs\": 24,\r\n    \"annualEnergyConsumption\": 25,\r\n    \"dummy\": \"No\",\r\n    \"t3Capacity\": 26,\r\n    \"t3PowerInput\": 27,\r\n    \"t3CurrentInput\": 28,\r\n    \"t3Eer\": 29,\r\n    \"controlVoltage\": 30,\r\n    \"bmVoltage\": 31,\r\n    \"bmFla\": 32,\r\n    \"bmLra\": 33,\r\n    \"bmHp\": 34,\r\n    \"bmKw\": 35,\r\n    \"unitSupplyVolt\": 36,\r\n    \"oilHeaterType2Kw\": 36\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/AppliedSpecification1a/300004117238591",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "AppliedSpecification1a",
+            "300004117238591"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:19:45.000Z",
+      "updatedAt": "2026-04-21T09:19:45.000Z",
+      "uid": "29798274-82e59478-5885-4fbf-b6dd-da16bacf705a"
+    },
+    {
+      "name": "AHU Specification 2",
+      "id": "bb60e43b-3be7-447c-a9dd-e8153d819b0d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"frequency\": \"2\",\r\n    \"phase\": \"3\",\r\n    \"modelSeries\": \"5\",\r\n    \"heatingCapacity\": 1,\r\n    \"heatingPowerInput\": 1,\r\n    \"heatingCurrentInput\": 2,\r\n    \"heatingEer\": 3,\r\n    \"minEsp\": 4,\r\n    \"maxEsp\": 5,\r\n    \"powerFactor\": 6,\r\n    \"humidifierVoltage\": 7,\r\n    \"humidifierCapacity\": 8,\r\n    \"humidifierFla\": 9,\r\n    \"controlBox\": \"IP54\",\r\n    \"saso\": \"Yes\",\r\n    \"esma\": \"Yes\",\r\n    \"ul\": \"Yes\",\r\n    \"productIdentity\": \"Air handing units\",\r\n    \"etl\": \"Yes\",\r\n    \"lSaso\": \"Yes\",\r\n    \"ahri\": \"Yes\",\r\n    \"ahriSmall\": \"Yes\",\r\n    \"toll\": \"Yes\",\r\n    \"templateName\": \"Applied Cooline\",\r\n    \"matchingIndoorModels\": 10,\r\n    \"nsenCOP\": 11\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/AppliedSpecification1b/300004117238589",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "AppliedSpecification1b",
+            "300004117238589"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:20:05.000Z",
+      "updatedAt": "2026-04-21T09:20:05.000Z",
+      "uid": "29798274-bb60e43b-3be7-447c-a9dd-e8153d819b0d"
+    },
+    {
+      "name": "Coil Name Plate Specification",
+      "id": "198bc601-5266-45f6-9fd2-e1189cedb773",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"businessUnit\": \"Applied\",\r\n    \"model\": 1,\r\n    \"coilType\": null,\r\n    \"decoding\": 3,\r\n    \"tubeDiam\": 4,\r\n    \"noOfRows\": 5,\r\n    \"fpi\": 6,\r\n    \"finnedLength\": 7,\r\n    \"finnedHeight\": 8,\r\n    \"finMaterialCoating\": \"Al.\",\r\n    \"casingMaterial\": \"G.I.\",\r\n    \"warrantyPeriod\": \"3 Years\",\r\n    \"namePlateLocation\": 9\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/CoilNamePlateSpecification/300004117676419",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "CoilNamePlateSpecification",
+            "300004117676419"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:20:26.000Z",
+      "updatedAt": "2026-04-21T09:20:26.000Z",
+      "uid": "29798274-198bc601-5266-45f6-9fd2-e1189cedb773"
+    },
+    {
+      "name": "Chiller Specification",
+      "id": "cf581dfb-2511-4b1e-956c-fea9f549a22d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"labelType\": \"CLASSIC\",\r\n    \"designPressureHs\": 1,\r\n    \"designPressureLs\": 2,\r\n    \"engFile\": 3,\r\n    \"volt\": 4,\r\n    \"frequency\": 5,\r\n    \"phase\": 6,\r\n    \"controlVoltage\": 7,\r\n    \"compressorModel1\": 8,\r\n    \"compModel1NoOfCircuits\": 9,\r\n    \"compModel1RefrigerationCharge\": 1,\r\n    \"compModel1RlaEa\": 2,\r\n    \"compModel1LraEa\": 2,\r\n    \"compModel2\": 3,\r\n    \"compModel2NoOfCircuits\": 3,\r\n    \"compModel2RefrigerationCharge\": 4,\r\n    \"compModel2RlaEa\": 5,\r\n    \"compModel2LraEa\": 6,\r\n    \"condenserFanMotor\": 7,\r\n    \"condenserFmUom\": 8,\r\n    \"condenserFanMotorPower\": 9,\r\n    \"condenserFmVoltsPhHz\": 9,\r\n    \"condenserFmFlaEa\": 8,\r\n    \"compModel1OilHeaterW\": 6,\r\n    \"compModel1OilHeaterFlaEa\": 5,\r\n    \"compModel1OilHeaterVoltsPhHz\": 4,\r\n    \"minCircuitAmpacity\": 3,\r\n    \"maxOperatingCurrentProtection\": 3,\r\n    \"refrigerant\": \"R134a\",\r\n    \"powerFactorAtT3\": 3,\r\n    \"typeOfUse\": 2,\r\n    \"nominalCoolingCapacityBtu\": 3,\r\n    \"nominalPowerInputKw\": 1,\r\n    \"nominalEnergyEfficiencyEerBtuW\": 4,\r\n    \"minMaxChillerWaterFlowRateGpm\": 5,\r\n    \"chillerTemplateName\": null,\r\n    \"saso\": \"Yes\",\r\n    \"esma\": \"Yes\",\r\n    \"ul\": \"Yes\",\r\n    \"d\": \"Yes\",\r\n    \"ce\": \"Yes\",\r\n    \"toll\": \"No\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ChillerSpecification/300004117238590",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ChillerSpecification",
+            "300004117238590"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:21:07.000Z",
+      "updatedAt": "2026-04-21T09:21:07.000Z",
+      "uid": "29798274-cf581dfb-2511-4b1e-956c-fea9f549a22d"
+    },
+    {
+      "name": "AHU Specification",
+      "id": "e6f931d6-8427-4a69-b3aa-325e43dc04b9",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"bomSection\": \"4\",\r\n    \"ahuSpecification\": \"Control Box\",\r\n    \"airQuantity\": \"2\",\r\n    \"motorRpm\": \"3\",\r\n    \"motorCapacity\": \"4\",\r\n    \"powerSupply\": \"5\",\r\n    \"exhaustAirQuantity\": \"6\",\r\n    \"supplyAirQuantity\": \"7\",\r\n    \"refrigerantType\": \"8\",\r\n    \"emptySection\": \"9\",\r\n    \"fanRpm\": \"10\",\r\n    \"motorSpeed\": \"11\",\r\n    \"brand\": \"Cooline\",\r\n    \"includeInLabelPrinting\": \"No\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367/child/AhuSpecification",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E3670000000EACED00057708000110DA26D6D3350000000EACED00057708000110D931B3E367",
+            "child",
+            "AhuSpecification"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:21:25.000Z",
+      "updatedAt": "2026-04-21T09:21:25.000Z",
+      "uid": "29798274-e6f931d6-8427-4a69-b3aa-325e43dc04b9"
+    },
+    {
+      "name": "Consumer Specification",
+      "id": "6ee801cf-07b8-49b0-80b0-6eedec9e1895",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"labelType\": \"AKAI\",\r\n    \"unitType\": null,\r\n    \"t1Capacity\": 3,\r\n    \"t1Power\": 4,\r\n    \"t1Current\": 5,\r\n    \"t1Eer\": 6,\r\n    \"t3Capacity\": 7,\r\n    \"t3Power\": 8,\r\n    \"t3Current\": 9,\r\n    \"t3Eer\": 10,\r\n    \"heatingCapacity\": 11,\r\n    \"heatingPower\": 12,\r\n    \"heatingCurrent\": 13,\r\n    \"heatingCOP\": 14,\r\n    \"annualEnergyConsumption\": 15,\r\n    \"matchingIndoorModels\": 16,\r\n    \"refrigerant\": null,\r\n    \"refrigerantWeight\": 18,\r\n    \"maximumAllowedPressureHS\": 19,\r\n    \"maximumAllowedPressureLS\": 20,\r\n    \"ingressProtection\": 21,\r\n    \"saso\": \"Yes\",\r\n    \"esma\": \"Yes\",\r\n    \"skd50Hz\": \"No\",\r\n    \"ul\": \"No\",\r\n    \"d\": \"No\",\r\n    \"gmark\": \"No\",\r\n    \"ce\": \"No\",\r\n    \"toll\": \"No\",\r\n    \"templateName\": null,\r\n    \"frequency\": 23,\r\n    \"maxInput\": 24,\r\n    \"unitSupplyVoltage\": 25,\r\n    \"coolingSsaKw\": 26,\r\n    \"coolingSsaAmp\": 27,\r\n    \"coolingIntLKw\": 28,\r\n    \"coolingIntL\": 29,\r\n    \"ssaBtuh\": 30,\r\n    \"ssaWatts\": 31,\r\n    \"intLBtuh\": 32,\r\n    \"intLWatts\": 33,\r\n    \"heatingSsaKw\": 34,\r\n    \"heatingSsaAmp\": 35,\r\n    \"heatingIntLKw\": 36,\r\n    \"heatingIntL\": 37,\r\n    \"heatingCapcKw\": 38,\r\n    \"heatingCopWW\": 39,\r\n    \"ssaEer\": 40,\r\n    \"intLEer\": 41,\r\n    \"minVoltage\": 42,\r\n    \"gMarkCertificate\": 43,\r\n    \"gMarkNumber\": 44,\r\n    \"compressorVoltage\": 45,\r\n    \"mca\": 46,\r\n    \"mocp\": 47,\r\n    \"fmVoltage\": 48,\r\n    \"fmFla\": 49,\r\n    \"fmLra\": 50\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367/child/ConsumerSpecification/300000021330533",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367",
+            "child",
+            "ConsumerSpecification",
+            "300000021330533"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:21:43.000Z",
+      "updatedAt": "2026-04-21T09:21:43.000Z",
+      "uid": "29798274-6ee801cf-07b8-49b0-80b0-6eedec9e1895"
+    },
+    {
+      "name": "HVAC Consumer General Information",
+      "id": "57fc66d2-2f51-4054-bc26-316ee6e8ffe2",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"unitType\": \"fef\",\r\n    \"esmaNonEsma\": \"fee\",\r\n    \"brand\": \"efef\",\r\n    \"condCoil\": \"fee\",\r\n    \"evapCoil\": \"fee\",\r\n    \"refrigerant\": \"fef\",\r\n    \"evapCoilColor\": \"efe\",\r\n    \"cycles\": \"fe\",\r\n    \"cap\": \"gedv\",\r\n    \"compressorType\": \"fevd\",\r\n    \"compressorPart\": \"efvd\",\r\n    \"motor\": \"fed\",\r\n    \"coolingCapacity\": \"fws\",\r\n    \"heatCoolMode\": \"fws\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367/child/ItemEffCategory/00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367/child/HvacConsumerGeneralInformation/300004117559889",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2",
+            "00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367",
+            "child",
+            "ItemEffCategory",
+            "00040000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E3670000000EACED0005770800005AF31100D15E0000000EACED00057708000110D931B3E367",
+            "child",
+            "HvacConsumerGeneralInformation",
+            "300004117559889"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-21T09:25:50.000Z",
+      "updatedAt": "2026-04-21T09:25:50.000Z",
+      "uid": "29798274-57fc66d2-2f51-4054-bc26-316ee6e8ffe2"
+    }
+  ]
+}

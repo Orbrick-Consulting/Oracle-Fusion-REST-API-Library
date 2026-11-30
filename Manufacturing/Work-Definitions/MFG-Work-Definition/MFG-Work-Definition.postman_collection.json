@@ -1,0 +1,221 @@
+{
+  "info": {
+    "_postman_id": "776d0b16-e83c-4647-9704-4350e2d6950d",
+    "name": "Manufacturing Work Definition",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2026-04-06T12:07:26.000Z",
+    "updatedAt": "2026-04-19T08:23:24.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-776d0b16-e83c-4647-9704-4350e2d6950d"
+  },
+  "item": [
+    {
+      "name": "Get Work Definition by ItemNumber",
+      "id": "6b69c0a3-aca8-4135-a0d2-8539f3548dbc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workDefinitions?q=ItemNumber=PTX100N-01022613291",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workDefinitions"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=PTX100N-01022613291",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-06T12:07:40.000Z",
+      "updatedAt": "2026-04-06T12:07:40.000Z",
+      "uid": "29798274-6b69c0a3-aca8-4135-a0d2-8539f3548dbc"
+    },
+    {
+      "name": "Update Manufacturing Work Definition",
+      "id": "3a160d52-527b-4210-a700-dc368f6cc58a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"workDefinitionHeaders\": [\r\n        {\r\n            \"ActionCode\": \"UPDATE\",\r\n            // \"WorkDefinitionId\": 300004115928044,\r\n            \"ItemNumber\": \"PTX100N-01022613291\",\r\n            \"OrganizationCode\": \"HSA101\",\r\n            \"VersionNumber\": \"1\",\r\n            \"WorkMethodCode\": \"DISCRETE_MANUFACTURING\",\r\n            \"WorkDefinitionCode\": \"ORA_MAIN\",\r\n            \"ProductionPriority\": 1\r\n        },\r\n        {\r\n            \"ActionCode\": \"UPDATE\",\r\n            // \"WorkDefinitionId\": 300004115928044,\r\n            \"ItemNumber\": \"PTX100N-01022613291\",\r\n            \"OrganizationCode\": \"HSA101\",\r\n            \"VersionNumber\": \"1\",\r\n            \"WorkMethodCode\": \"DISCRETE_MANUFACTURING\",\r\n            \"WorkDefinitionCode\": \"ORA_DEV\",\r\n            \"ProductionPriority\": 2\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workDefinitionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workDefinitionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-06T15:31:18.000Z",
+      "updatedAt": "2026-04-06T15:31:18.000Z",
+      "uid": "29798274-3a160d52-527b-4210-a700-dc368f6cc58a"
+    },
+    {
+      "name": "Create Rework Work Definition",
+      "id": "d5608f9f-e530-4672-9bb3-359634da71e7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"workDefinitionHeaders\": [\r\n        {\r\n            \"ActionCode\": \"CREATE\",\r\n            \"ItemNumber\": \"COOLINE DAQ 24-7202056\",\r\n            \"OrganizationCode\": \"HSA101\",\r\n            \"VersionNumber\": 1,\r\n            \"WorkMethodCode\": \"DISCRETE_MANUFACTURING\",\r\n            \"WorkDefinitionCode\": \"ORA_REWORK\",\r\n            \"StartDate\": \"2026-11-24T02:48:41.275+00:00\",\r\n            \"ProductionPriority\": 1,\r\n            \"SerialTrackingFlag\": \"Y\",\r\n            \"operations\": [\r\n                {\r\n                    \"ActionCode\": \"CREATE\",\r\n                    \"OperationSequenceNumber\": 10,\r\n                    \"StandardOperationCode\": \"MATERIAL_CONSUPTION\"\r\n                    // \"OperationType\": \"IN_HOUSE\",\r\n                    // \"CountPointOperationFlag\": \"Y\",\r\n                    // \"AutoTransactFlag\": \"N\",\r\n                    // \"WorkCenterCode\": \"Quality\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workDefinitionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workDefinitionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-19T08:18:50.000Z",
+      "updatedAt": "2026-07-10T10:17:40.000Z",
+      "uid": "29798274-d5608f9f-e530-4672-9bb3-359634da71e7"
+    },
+    {
+      "name": "Create Transform Work Definition",
+      "id": "e70f3039-b31c-4db9-89bb-0529915dba9a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "Orbrick1",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SourceSystemType\": \"EXTERNAL\",\r\n    \"workDefinitionHeaders\": [\r\n        {\r\n            \"ActionCode\": \"CREATE\",\r\n            \"ItemNumber\": \"COOLINE DAQ 24- 72072056\",\r\n            \"OrganizationCode\": \"HSA101\",\r\n            \"VersionNumber\": 1,\r\n            \"TransformFromItemNumber\": \"7900004189\",\r\n            \"WorkMethodCode\": \"DISCRETE_MANUFACTURING\",\r\n            \"WorkDefinitionCode\": \"ORA_TRANSFORM\",\r\n            \"StartDate\": \"2026-11-24T02:48:41.275+00:00\",\r\n            \"ProductionPriority\": 1,\r\n            // \"SerialTrackingFlag\": \"Y\",\r\n            \"operations\": [\r\n                {\r\n                    \"ActionCode\": \"CREATE\",\r\n                    \"OperationSequenceNumber\": 10,\r\n                    \"OperationName\": \"Op1\",\r\n                    \"OperationType\": \"IN_HOUSE\",\r\n                    \"CountPointOperationFlag\": \"Y\",\r\n                    \"AutoTransactFlag\": \"N\",\r\n                    \"WorkCenterCode\": \"Quality\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/workDefinitionRequests",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "workDefinitionRequests"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2026-04-19T08:23:24.000Z",
+      "updatedAt": "2026-04-19T08:23:24.000Z",
+      "uid": "29798274-e70f3039-b31c-4db9-89bb-0529915dba9a"
+    }
+  ]
+}

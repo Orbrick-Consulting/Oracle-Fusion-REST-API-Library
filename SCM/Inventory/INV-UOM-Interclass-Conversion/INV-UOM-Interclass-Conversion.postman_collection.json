@@ -1,0 +1,67 @@
+{
+  "info": {
+    "_postman_id": "4fb7788e-4c15-4ee8-ab1b-54f5c15a6892",
+    "name": "UOM Interclass Conversion",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2023-09-18T09:34:31.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-4fb7788e-4c15-4ee8-ab1b-54f5c15a6892"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/unitOfMeasureClasses/Area/child/interclassConversions",
+      "id": "95297a75-5f7d-4d85-be9a-ea9885cdd60f",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2022",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"MBD-072-F2KW-WGFW-025X1200X03000\",\r\n    \"FromUOMCode\": \"SQM\",\r\n    \"ToUOMClassId\": \"1008\",\r\n    \"ToUOMCode\": \"KG\",\r\n    \"InterclassConversion\": 1.692\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/unitOfMeasureClasses/Area/child/interclassConversions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "unitOfMeasureClasses",
+            "Area",
+            "child",
+            "interclassConversions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-95297a75-5f7d-4d85-be9a-ea9885cdd60f"
+    }
+  ]
+}

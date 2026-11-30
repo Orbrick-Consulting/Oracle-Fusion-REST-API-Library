@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "ba2ac43a-3653-4c07-a5f6-29320366a359",
+    "name": "Pick Confirm Project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-ba2ac43a-3653-4c07-a5f6-29320366a359"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/latest/pickTransactions",
+      "id": "27900af6-d384-46c9-a36c-5fcd2770a06b",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "type": "default"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"pickLines\": [\r\n        {\r\n            \"dffs\": [\r\n                {\r\n                    \"reason\": \"\",\r\n                    \"actualLotAndQuantity\": \"ISP615-1034~1.0\",\r\n                    \"mobileApplicationUser\": \"KUSHAL\",\r\n                    \"suggestedLotAndQuantity\": \"ISP615-1034~1.0\"\r\n                }\r\n            ],\r\n            \"inventoryAttributesDFF\": [\r\n                {\r\n                    \"projectId_Display\": \"SPPI016\",\r\n                    \"taskId_Display\": \"10570\"\r\n                }\r\n            ],\r\n            \"Locator\": \"\",\r\n            \"PickedQuantity\": \"1.0\",\r\n            \"PickSlip\": \"1761217\",\r\n            \"PickSlipLine\": \"1\",\r\n            \"lotItemLots\": [\r\n                {\r\n                    \"Lot\": \"ISP615-1034\",\r\n                    \"Quantity\": \"1.0\"\r\n                }\r\n            ],\r\n            \"SubinventoryCode\": \"FG\",\r\n            \"pickExceptions\": [\r\n                {\r\n                    \"Reason\": \"\"\r\n                }\r\n            ]\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/pickTransactions",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "pickTransactions"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-27900af6-d384-46c9-a36c-5fcd2770a06b"
+    }
+  ]
+}

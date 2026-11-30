@@ -1,0 +1,61 @@
+{
+  "info": {
+    "_postman_id": "c983fb73-5373-48d9-92c4-db707d1ab501",
+    "name": "Item EFF Category",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-c983fb73-5373-48d9-92c4-db707d1ab501"
+  },
+  "item": [
+    {
+      "name": "Get Item EFF Category",
+      "id": "456d2c54-5d1e-4cd2-ab8a-cfde8084714e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2?q=ItemNumber=CPNA0-030X080-0060X060",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemNumber=CPNA0-030X080-0060X060"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-456d2c54-5d1e-4cd2-ab8a-cfde8084714e"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "info": {
+    "_postman_id": "2e6044db-4262-4dcb-9382-e4764f289ea6",
+    "name": "Get Project Details",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-2e6044db-4262-4dcb-9382-e4764f289ea6"
+  },
+  "item": [
+    {
+      "name": "Get Project Details",
+      "id": "67e3aed6-6b1d-447b-a274-18f58cd887e3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/projectsLOV?onlyData=true&q=ProjectStartDate<=2022-06-16;ProjectFinishDate>=2022-06-16",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "projectsLOV"
+          ],
+          "query": [
+            {
+              "key": "onlyData",
+              "value": "true"
+            },
+            {
+              "key": "q",
+              "value": "ProjectStartDate<=2022-06-16;ProjectFinishDate>=2022-06-16"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-67e3aed6-6b1d-447b-a274-18f58cd887e3"
+    },
+    {
+      "name": "Get Task Details",
+      "id": "46fefaef-8fa4-4709-a0e9-c18d1447e9dc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/projectTasksLOV?onlyData=true&q=TransactionStartDate<=2022-06-16;TransactionCompletionDate>=2022-06-16;ProjectId=300000192361074",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "projectTasksLOV"
+          ],
+          "query": [
+            {
+              "key": "onlyData",
+              "value": "true"
+            },
+            {
+              "key": "q",
+              "value": "TransactionStartDate<=2022-06-16;TransactionCompletionDate>=2022-06-16;ProjectId=300000192361074"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-46fefaef-8fa4-4709-a0e9-c18d1447e9dc"
+    }
+  ]
+}

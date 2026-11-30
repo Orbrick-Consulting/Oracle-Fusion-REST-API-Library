@@ -1,0 +1,65 @@
+{
+  "info": {
+    "_postman_id": "e46b8c04-51f2-4c03-8aaf-b88aabd6f555",
+    "name": "Get Project On Hand",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-09-18T09:34:30.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-e46b8c04-51f2-4c03-8aaf-b88aabd6f555"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?q=OrganizationCode=ISP615;ItemNumber=109010008&expand=all",
+      "id": "f8c0e1b6-bc39-48f7-ba82-1271a35bef0d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.scm",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/inventoryOnhandBalances?q=OrganizationCode=ISP615;ItemNumber=109010008&expand=all",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "inventoryOnhandBalances"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "OrganizationCode=ISP615;ItemNumber=109010008"
+            },
+            {
+              "key": "expand",
+              "value": "all"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-f8c0e1b6-bc39-48f7-ba82-1271a35bef0d"
+    }
+  ]
+}

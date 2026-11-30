@@ -1,0 +1,64 @@
+{
+  "info": {
+    "_postman_id": "eb20788d-730a-4130-b7a1-a7229a062384",
+    "name": "SUbmit ESS Job",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-04-04T06:44:50.000Z",
+    "updatedAt": "2025-04-04T06:44:56.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-eb20788d-730a-4130-b7a1-a7229a062384"
+  },
+  "item": [
+    {
+      "name": "POST Submit ESS Job",
+      "id": "59d8096d-15aa-402f-a511-067a198a57bd",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "I4^nD5u*",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "SCM_IMPL",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"OperationName\":\"submitESSJobRequest\",\r\n  \"JobPackageName\":\"/oracle/apps/ess/scm/shipping/shipConfirm/deliveries/\",\r\n  \"JobDefName\":\"WshPerformShippingTxnJob\",\r\n  \"ESSParameters\":\"04042025-01\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/erpintegrations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "erpintegrations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-04-04T06:44:56.000Z",
+      "updatedAt": "2025-04-04T06:44:56.000Z",
+      "uid": "29798274-59d8096d-15aa-402f-a511-067a198a57bd"
+    }
+  ]
+}

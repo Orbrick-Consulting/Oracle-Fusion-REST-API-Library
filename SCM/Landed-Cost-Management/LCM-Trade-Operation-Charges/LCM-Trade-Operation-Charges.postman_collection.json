@@ -1,0 +1,155 @@
+{
+  "info": {
+    "_postman_id": "99cd0720-b91c-4ffe-b7e1-10cd25aab95b",
+    "name": "Trade Operation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2023-09-18T09:34:31.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-99cd0720-b91c-4ffe-b7e1-10cd25aab95b"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/?q=TradeOperationName=HSA-PO-7361",
+      "id": "8e0d137f-f151-4324-97a2-b0256e4ed086",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/?q=TradeOperationName=HSA-PO-7361",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "TradeOperationName=HSA-PO-7361"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-8e0d137f-f151-4324-97a2-b0256e4ed086"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000236576492/child/charges",
+      "id": "31692b4f-5444-4757-9840-c35ee26a91dc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000236576492/child/charges",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300000236576492",
+            "child",
+            "charges"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-31692b4f-5444-4757-9840-c35ee26a91dc"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000236955073/child/charges/300000236955075/child/chargePurchaseOrderSchedules",
+      "id": "1eede37b-cefa-4e76-8a92-dd5d422e70d1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/tradeOperations/300000236955073/child/charges/300000236955075/child/chargePurchaseOrderSchedules",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "tradeOperations",
+            "300000236955073",
+            "child",
+            "charges",
+            "300000236955075",
+            "child",
+            "chargePurchaseOrderSchedules"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-1eede37b-cefa-4e76-8a92-dd5d422e70d1"
+    }
+  ]
+}

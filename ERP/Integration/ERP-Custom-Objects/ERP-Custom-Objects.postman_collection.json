@@ -1,0 +1,112 @@
+{
+  "info": {
+    "_postman_id": "700f1bc1-6e6d-45d0-b69a-89e1dfad2706",
+    "name": "Custom Object API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-10-05T07:07:44.000Z",
+    "updatedAt": "2024-02-15T05:47:19.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-700f1bc1-6e6d-45d0-b69a-89e1dfad2706"
+  },
+  "item": [
+    {
+      "name": "CFM Request Form",
+      "id": "d52e8673-7775-4e49-89fb-bc9c16340a70",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/CFMRequestForm_c?q=RecordName=CFM-REQ-0000481",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "CFMRequestForm_c"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "RecordName=CFM-REQ-0000481"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-10-05T07:07:56.000Z",
+      "updatedAt": "2023-10-05T07:07:56.000Z",
+      "uid": "29798274-d52e8673-7775-4e49-89fb-bc9c16340a70"
+    },
+    {
+      "name": "Maintenance Work Request",
+      "id": "296a95bf-01e9-4971-a3b7-d5b6d01a9dce",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"AssetNumber_c\": \"ARCW-001\",\r\n    \"IssueDescription_c\": \"REST\",\r\n    \"WorkOrderSubTypeCode_c\": \"ORA_EMERGENCY\",\r\n    \"WorkOrderTypeCode_c\": \"PREVENTIVE\",\r\n    \"MaintenanceOrganization_c\": \"HSA102\",\r\n    \"Priority_c\": 1,\r\n    \"Department_c\": \"Instrumentation\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/latest/WorkRequest_c",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "latest",
+            "WorkRequest_c"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-02-15T05:47:19.000Z",
+      "updatedAt": "2024-02-15T05:47:19.000Z",
+      "uid": "29798274-296a95bf-01e9-4971-a3b7-d5b6d01a9dce"
+    }
+  ]
+}

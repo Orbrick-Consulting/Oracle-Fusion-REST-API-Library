@@ -1,23 +1,13 @@
-[← Back to Library](../../README.md)
+[<- Back to Library](../../README.md)
 
-# ERP — Integration
-
-Postman collections for **cross-module** Oracle Fusion ERP integration orchestration (FBDI, ERP Integration Service, and business events).
-
-> **Note:** Single-module integrations belong in their own functional folder (for example, AP Invoice imports go under `Financials/Accounts-Payable/`).
-
-**Naming:** `ERP-[Process-Name]` (e.g. `ERP-Integration-Service-FBDI`)
+# ERP: Integration
 
 ## Collections
 
-| Collection | Description | Owner | Status |
-|---|---|---|---|
-| *(None yet)* | *Submit a PR to add the first collection* | — | — |
-
-## Key Resources
-
-* `/fscmRestApi/resources/11.13.18.05/erpintegrations` — Bulk FBDI import/export orchestration
-* Cross-domain ESS job submission, status polling, and callback patterns
-* Business event subscriptions and webhook triggers
-
-
+| Folder | Collection Name | Requests |
+|---|---|---:|
+| [ERP-Bell-Notification](./ERP-Bell-Notification/) | Fusion Bell Notification | 2 |
+| [ERP-BPM-Worklist-Approval](./ERP-BPM-Worklist-Approval/) | BPM | 1 |
+| [ERP-Custom-Objects](./ERP-Custom-Objects/) | Custom Object API | 2 |
+| [ERP-QC-Approval-Custom-Object](./ERP-QC-Approval-Custom-Object/) | QCVR-IPR PaaS Page Payload | 1 |
+| [ERP-Submit-ESS-Job](./ERP-Submit-ESS-Job/) | SUbmit ESS Job | 1 |

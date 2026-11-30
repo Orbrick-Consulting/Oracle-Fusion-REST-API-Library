@@ -1,0 +1,56 @@
+{
+  "info": {
+    "_postman_id": "71980b4a-cf90-46bc-a8a8-2f3d70f63a7d",
+    "name": "Supply Order Line",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:31.000Z",
+    "updatedAt": "2023-09-18T09:34:31.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-71980b4a-cf90-46bc-a8a8-2f3d70f63a7d"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/supplyRequests/INV_649001",
+      "id": "4206bd48-1c48-4bb8-a373-f83dbac3d361",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/supplyRequests/INV_649001",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "supplyRequests",
+            "INV_649001"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-4206bd48-1c48-4bb8-a373-f83dbac3d361"
+    }
+  ]
+}

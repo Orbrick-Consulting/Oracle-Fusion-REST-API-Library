@@ -1,0 +1,62 @@
+{
+  "info": {
+    "_postman_id": "29529131-f7e7-4e96-86d3-a195019bc6b6",
+    "name": "Like Search",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-12-09T09:20:34.000Z",
+    "updatedAt": "2025-12-09T09:20:44.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-29529131-f7e7-4e96-86d3-a195019bc6b6"
+  },
+  "item": [
+    {
+      "name": "Like search Item Description",
+      "id": "2c5e9bf7-bd26-49fe-bd9a-3ef409fddf37",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024&",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/itemsV2?q=ItemDescription LIKE 'BTU Meter Kamstrup Ultrasonic MC-603E RS-232 qp 60 DN100 x 360mm 230 VAC  Set of pt500%'",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "itemsV2"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "ItemDescription LIKE 'BTU Meter Kamstrup Ultrasonic MC-603E RS-232 qp 60 DN100 x 360mm 230 VAC  Set of pt500%'"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-12-09T09:20:44.000Z",
+      "updatedAt": "2025-12-09T09:20:44.000Z",
+      "uid": "29798274-2c5e9bf7-bd26-49fe-bd9a-3ef409fddf37"
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "info": {
+    "_postman_id": "d7e050ab-9c59-4eb6-882b-7db8cccaf17c",
+    "name": "Maintenance Asset",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-09-07T04:42:00.000Z",
+    "updatedAt": "2025-02-11T07:38:53.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-d7e050ab-9c59-4eb6-882b-7db8cccaf17c"
+  },
+  "item": [
+    {
+      "name": "EMICOOL Maintenance Asset Creation",
+      "id": "8ac8fb4b-0700-4132-93c0-f3c1b9c793d7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"02-22-0009\",\r\n    \"SerialNumber\": \"72432796\",\r\n    \"UOMCode\": \"Ea\",\r\n    \"Description\": \"BTU Meter Kamstrup Ultrasonic MC-403 Wired M-Bus qp 2.5 G1B (R¾) x 130 mm Battery Set of pt500, 5.8 mm pocket sensors with 1.5 m cable 2 sensor pockets 65 mm x ½” in stainless steel\",\r\n    \"CurrentLocationContextCode\": \"ORA_UNKNOWN\",\r\n    \"MaintainableFlag\": true,\r\n    \"NewWoAllowedFlag\": true,\r\n    \"Quantity\": 1,\r\n    \"OperatingOrganizationCode\": \"EMN\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-07T04:42:03.000Z",
+      "updatedAt": "2024-09-07T04:42:03.000Z",
+      "uid": "29798274-8ac8fb4b-0700-4132-93c0-f3c1b9c793d7"
+    },
+    {
+      "name": "Maintenance Asset Upload Excel",
+      "id": "794f00fa-8b1f-4ea5-949d-b5dbbce783f0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Welcome@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"ItemNumber\": \"{{ItemNumber}}\",\r\n    \"SerialNumber\": \"{{SerialNumber}}\",\r\n    \"UOMCode\": \"Ea\",\r\n    \"Description\": \"{{Description}}\",\r\n    \"CurrentLocationContextCode\": \"ORA_UNKNOWN\",\r\n    \"MaintainableFlag\": true,\r\n    \"NewWoAllowedFlag\": true,\r\n    \"Quantity\": 1,\r\n    \"OperatingOrganizationCode\": \"{{OperatingOrganizationCode}}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-07T05:37:26.000Z",
+      "updatedAt": "2024-09-07T05:38:24.000Z",
+      "uid": "29798274-794f00fa-8b1f-4ea5-949d-b5dbbce783f0"
+    },
+    {
+      "name": "GET ASSET NUMBER",
+      "id": "3e6e1162-f851-4135-b242-742369931103",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "erpsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/?q=AssetNumber=100000010833764",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "",
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "AssetNumber=100000010833764"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-27T09:07:16.000Z",
+      "updatedAt": "2024-09-27T09:07:16.000Z",
+      "uid": "29798274-3e6e1162-f851-4135-b242-742369931103"
+    },
+    {
+      "name": "PATCH SERIAL NUMBER",
+      "id": "deb462ba-542e-403f-acdb-2465fe18b21e",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "erpsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SerialNumber\": \"IDC1000-1\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/100000010833762",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "100000010833762"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-09-27T09:07:28.000Z",
+      "updatedAt": "2024-09-27T09:07:28.000Z",
+      "uid": "29798274-deb462ba-542e-403f-acdb-2465fe18b21e"
+    },
+    {
+      "name": "GET Maintenance Asset DFFs EMICOOL PROD",
+      "id": "f582aa9b-9209-424b-87c5-ccdbd0e8ebc6",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/100000013254350/child/assetDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "100000013254350",
+            "child",
+            "assetDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-10-02T05:29:24.000Z",
+      "updatedAt": "2024-10-02T05:29:24.000Z",
+      "uid": "29798274-f582aa9b-9209-424b-87c5-ccdbd0e8ebc6"
+    },
+    {
+      "name": "PATCH Maintenance Asset DFFs EMICOOL PROD",
+      "id": "0a691459-b8de-4ea5-8a47-c386731291b0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"supplierWarranty\": \"{{WarrantyDate}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetID}}/child/assetDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetID}}",
+            "child",
+            "assetDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-10-02T06:07:53.000Z",
+      "updatedAt": "2024-10-12T08:11:16.000Z",
+      "uid": "29798274-0a691459-b8de-4ea5-8a47-c386731291b0"
+    },
+    {
+      "name": "POST 12th Oct Maintenance Asset supplier Warranty update emicool prod",
+      "id": "289c5542-1a47-4e63-bb9d-73527f506ed7",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"supplierWarranty\": \"{{WarrantyDate}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetID}}/child/assetDFF",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetID}}",
+            "child",
+            "assetDFF"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-10-12T08:25:59.000Z",
+      "updatedAt": "2024-10-12T08:38:04.000Z",
+      "uid": "29798274-289c5542-1a47-4e63-bb9d-73527f506ed7"
+    },
+    {
+      "name": "Maintenance Asset Serial Number and Asset End Date",
+      "id": "f2b823b1-71b2-4677-832b-f38928ae8db4",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SerialNumber\": \"Do not Use\",\r\n   \"ActiveEndDate\": \"2025-02-06\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/100000013551269",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "100000013551269"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-02-05T12:49:44.000Z",
+      "updatedAt": "2025-02-05T12:49:44.000Z",
+      "uid": "29798274-f2b823b1-71b2-4677-832b-f38928ae8db4"
+    },
+    {
+      "name": "Asset End Date Emicool Prod",
+      "id": "c576d434-b9e6-42aa-81e2-afa1f0f1dbf0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SerialNumber\": \"Do Not Use\",\r\n   \"ActiveEndDate\": \"2025-02-12\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetId}}",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetId}}"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-02-11T06:59:16.000Z",
+      "updatedAt": "2025-02-11T07:33:37.000Z",
+      "uid": "29798274-c576d434-b9e6-42aa-81e2-afa1f0f1dbf0"
+    },
+    {
+      "name": "New Asset End Date Emicool Prod",
+      "id": "3fa1561f-32af-479d-83d9-514fff475d4d",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "fusionsupport@emicool.com",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "IONIOS@2024$",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"SerialNumber\": \"{{SerialNumber}}\",\r\n    \"ActiveEndDate\": \"2025-02-12\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/{{AssetId}}",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "{{AssetId}}"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2025-02-11T07:38:53.000Z",
+      "updatedAt": "2025-02-11T07:49:56.000Z",
+      "uid": "29798274-3fa1561f-32af-479d-83d9-514fff475d4d"
+    }
+  ]
+}

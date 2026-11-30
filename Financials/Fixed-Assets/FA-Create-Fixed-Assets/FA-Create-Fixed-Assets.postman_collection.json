@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "8439ff9c-6f58-4885-bcda-526746efec26",
+    "name": "Create Fixed Assets",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2024-10-03T18:54:11.000Z",
+    "updatedAt": "2024-10-03T18:54:22.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-8439ff9c-6f58-4885-bcda-526746efec26"
+  },
+  "item": [
+    {
+      "name": "Post Create Fixed Assets",
+      "id": "bc8acca6-9ff8-41f9-b1bb-923e06ca5794",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Emicool@123!@",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "integrationuser@emicool.com",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.oracle.adf.resourceitem+json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"OperationName\": \"processTransaction-addAsset\",\r\n    \"ParameterList\": \"{P_BOOK_TYPE_CODE:AQC_ASSET_BOOK,P_SERIAL_NUMBER:24-YZ003,P_DESCRIPTION:DIP|1114|MM-189|MM,P_MANUFACTURER_NAME:null,P_MODEL_NUMBER:null,P_ASSET_TYPE:CAPITALIZED,P_CATEGORY_ID:300000007860603,P_DATE_PLACED_IN_SERVICE:2024-09-27,P_TRX_ATTRIBUTE1:AQC-24-1020,P_COST :150,P_UNITS_ASSIGNED_TBL:'1',P_TRANSACTION_UNITS_TBL:'1',P_EXPENSE_CCID_TBL:49062,P_LOCATION_CCID_TBL:300000008896524}\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/erpintegrations",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "erpintegrations"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2024-10-03T18:54:22.000Z",
+      "updatedAt": "2024-10-03T18:54:22.000Z",
+      "uid": "29798274-bc8acca6-9ff8-41f9-b1bb-923e06ca5794"
+    }
+  ]
+}

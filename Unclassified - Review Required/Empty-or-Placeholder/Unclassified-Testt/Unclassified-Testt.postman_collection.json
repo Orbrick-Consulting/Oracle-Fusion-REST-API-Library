@@ -1,0 +1,43 @@
+{
+  "info": {
+    "_postman_id": "21dfd704-5cf1-48d5-8344-2b166d13ba89",
+    "name": "Testt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2025-06-23T09:52:20.000Z",
+    "updatedAt": "2025-06-23T09:59:44.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-21dfd704-5cf1-48d5-8344-2b166d13ba89"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "63a03c99-1e59-4aed-931d-bf69b619e1cc",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [],
+      "createdAt": "2025-06-23T09:52:33.000Z",
+      "updatedAt": "2025-06-23T09:52:33.000Z",
+      "uid": "29798274-63a03c99-1e59-4aed-931d-bf69b619e1cc"
+    },
+    {
+      "name": "New Request",
+      "id": "b3a9d859-f772-48cd-869c-7a2d7a054373",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [],
+      "createdAt": "2025-06-23T09:59:44.000Z",
+      "updatedAt": "2025-06-23T09:59:44.000Z",
+      "uid": "29798274-b3a9d859-f772-48cd-869c-7a2d7a054373"
+    }
+  ]
+}

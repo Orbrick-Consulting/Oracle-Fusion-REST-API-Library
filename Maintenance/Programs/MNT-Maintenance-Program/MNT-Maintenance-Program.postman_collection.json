@@ -1,0 +1,275 @@
+{
+  "info": {
+    "_postman_id": "30dda0c5-d42f-4fd5-a0f9-32988f1a8dfe",
+    "name": "Maintenance Program",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "createdAt": "2023-09-18T09:34:30.000Z",
+    "updatedAt": "2023-10-19T10:41:40.000Z",
+    "lastUpdatedBy": "29798274",
+    "uid": "29798274-30dda0c5-d42f-4fd5-a0f9-32988f1a8dfe"
+  },
+  "item": [
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/?q=Name=SRW BRPT Maintenance Program",
+      "id": "785b2ae6-23e2-4e2b-8d8c-52e818dffee1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/?q=Name=SRW BRPT Maintenance Program",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenancePrograms",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Name=SRW BRPT Maintenance Program"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-785b2ae6-23e2-4e2b-8d8c-52e818dffee1"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/?q=Name=SRW COMP4 Utility-001 Monthly",
+      "id": "1b4fb529-84ef-434a-829d-9f188ee91abb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/?q=Name=SRW COMP4 Utility-001 Monthly",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenancePrograms",
+            "300000793081342",
+            "child",
+            "workRequirements",
+            ""
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Name=SRW COMP4 Utility-001 Monthly"
+            }
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-1b4fb529-84ef-434a-829d-9f188ee91abb"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/300000793081360/child/workDefinitions/",
+      "id": "348341ff-c319-479b-915d-24f7ef4519f8",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/300000793081360/child/workDefinitions/",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenancePrograms",
+            "300000793081342",
+            "child",
+            "workRequirements",
+            "300000793081360",
+            "child",
+            "workDefinitions",
+            ""
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-348341ff-c319-479b-915d-24f7ef4519f8"
+    },
+    {
+      "name": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/300000793081360/child/workDefinitions/300000793081362",
+      "id": "367ec52d-575f-40ad-8f8e-ad7d57291d36",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Zamil@2021",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "10000",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"RepeatsInCycleFlag\": true,\r\n    \"DisabledFlag\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/maintenancePrograms/300000793081342/child/workRequirements/300000793081360/child/workDefinitions/300000793081362",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "maintenancePrograms",
+            "300000793081342",
+            "child",
+            "workRequirements",
+            "300000793081360",
+            "child",
+            "workDefinitions",
+            "300000793081362"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-09-18T09:34:31.000Z",
+      "updatedAt": "2023-09-18T09:34:31.000Z",
+      "uid": "29798274-367ec52d-575f-40ad-8f8e-ad7d57291d36"
+    },
+    {
+      "name": "Parent Child Asset Association",
+      "id": "2cdd3f10-3afb-48d9-8525-664f8072b6ce",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "Kushal@123",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "evo.inv",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"AssetId\":300001071563279\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{fusion_host}}/fscmRestApi/resources/11.13.18.05/installedBaseAssets/300001071563243/child/relationships",
+          "host": [
+            "{{fusion_host}}"
+          ],
+          "path": [
+            "fscmRestApi",
+            "resources",
+            "11.13.18.05",
+            "installedBaseAssets",
+            "300001071563243",
+            "child",
+            "relationships"
+          ]
+        }
+      },
+      "response": [],
+      "createdAt": "2023-10-19T10:41:40.000Z",
+      "updatedAt": "2023-10-19T10:41:40.000Z",
+      "uid": "29798274-2cdd3f10-3afb-48d9-8525-664f8072b6ce"
+    }
+  ]
+}
