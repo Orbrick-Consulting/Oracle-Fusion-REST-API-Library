@@ -48,11 +48,9 @@ Every collection lives in its own folder under `Module/Category/`:
 
 ---
 
-## Contributing
+## Requests & Updates
 
-1. **Branch & PR only** — Never push directly to `main`. All changes require a Pull Request and one maintainer approval.
-2. **Use the templates** — Copy [_templates/COLLECTION-README-TEMPLATE.md](./_templates/COLLECTION-README-TEMPLATE.md) and [_templates/COLLECTION-ENVIRONMENT-TEMPLATE.json](./_templates/COLLECTION-ENVIRONMENT-TEMPLATE.json) into your collection folder.
-3. **Zero secrets** — Strip all passwords, tokens, client hostnames (`{{fusion_host}}` only), and real customer data before uploading.
+This repository is maintained centrally by the repository administrator (`@Kuldip092`). Colleagues have read-only access to browse, download, and import collections into Postman.
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for the step-by-step guide, or open the [Training Manual](./docs/Oracle-Fusion-REST-API-Library-Training-Manual.docx).
+If you need a new collection added or an existing one updated, share your sanitized Postman export (with passwords, tokens, and client URLs removed) directly with the administrator.
 
