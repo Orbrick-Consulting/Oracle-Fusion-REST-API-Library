@@ -2,7 +2,8 @@
 
 Shared Postman collections for Orbrick Oracle Fusion Cloud consultants, organized by functional module.
 
-**Interactive Offline Catalog:** Click **Code -> Download ZIP** (or clone the repo), extract it, and double-click `index.html` in Chrome or Edge to search all **71 collections** and **220 REST endpoints** by module, HTTP method, or keyword. *(Clicking `index.html` inside GitHub shows source code; always open it locally from your downloaded folder.)*
+### [Open the API Catalog (`API-Catalog.md`)](./API-Catalog.md)
+Expand any of the **71 collections** and **220 endpoints** right inside GitHub with 1-click JSON downloads, or [Download Full Library ZIP](https://github.com/Orbrick-Consulting/Oracle-Fusion-REST-API-Library/archive/refs/heads/main.zip) and open `index.html` locally for live search and filtering.
 
 ---
 
@@ -64,8 +65,8 @@ Every collection lives in its own folder under `<Module>/<Category>/`:
 
 ## Quick Start
 
-1. **Browse or Search** — Click any category in the Directory table above on GitHub, or download the repo ZIP and open `index.html` locally in your browser.
-2. **Download & Import** — Open the collection folder, click **Download raw file** on the `.postman_collection.json` file (or use **Code -> Download ZIP** for the full library), and import it into Postman (**File > Import**).
+1. **Browse** — Open [API-Catalog.md](./API-Catalog.md) to expand collections and inspect endpoints directly on GitHub.
+2. **Download & Import** — Click **Download Postman JSON** on any collection (or download the full ZIP) and import it into Postman (**File > Import**).
 3. **Configure Environment** — Set `{{fusion_host}}` and your instance credentials in your Postman environment before sending requests.
 
 ---
